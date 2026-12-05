@@ -17,7 +17,7 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 - Read-only: rows come from `feature_weights` as `score()` reads them; a value with no claim shows "·" and counts 0.
 - Checked: each column's rows add up to that entity's score in Sumbu B; scoring parity 0 mismatches on 3000 random
   inputs; no console errors or sideways overflow at 400 px and 1366 px; keyboard focus stays in the sheet.
-  Not yet published (prototype artifact is still version 21).
+  Published 2026-12-05 as prototype artifact version 22 (public).
 
 ### Added / Changed (2026-12-05) — web prototype UI and build only (KB, weights, scoring and schema unchanged)
 - **One place for the version strings.** New `KB_VERSION` file (0.6.4) and `tools/kbversion.py`; `build_web.py` no
