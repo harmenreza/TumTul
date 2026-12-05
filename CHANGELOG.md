@@ -5,6 +5,20 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Fixed (2026-12-05) — web prototype UI only (KB, weights, scoring and schema unchanged)
+- Sumbu B rows did not collapse: `.row-body { display: grid }` overrode the `hidden` attribute, so every row in the
+  top list stayed open and tapping the header only toggled `aria-expanded`. Added `.row-body[hidden] { display: none }`.
+- With no feature entered, Sumbu B still listed about ten entities ranked by prior alone ("1 seri: Aneurysmal bone
+  cyst") under the "Belum ada fitur yang diisi" message. The ranked list, near-misses, lower list, excluded list and
+  next-question hints are now empty until at least one feature is entered.
+- A dependent value cleared by the UI rules (longitudinal position when the bone is not a long bone; Lodwick margin
+  when density is sclerotic or the lesion is on the surface) now shows a notice instead of disappearing silently.
+- Bottom sheets (feature picker, location map, image gallery) now keep keyboard focus inside while open (`aria-modal`).
+- About page said "Skema data v1.1.0"; corrected to v1.2.0.
+- Checked: `validate_kb.py` OK; `score_smoke.py` 20/20; JS `score()` from `web/template.html` matches
+  `tools/score_smoke.py` on 3000 random inputs × 37 entities (0 mismatches); no console errors at 400 px and 1280 px.
+  `web/index.html` rebuilt; the published artifact has not been republished.
+
 ### Changed (2026-11-22) — KB 0.6.1, sources only (owner-approved; every weight, rule and prior identical to 0.6.0)
 - **Chondromyxoid fibroma re-cited from S-06 to S-18** (proposal A below, approved by the owner on 2026-11-22).
   `data/entities/chondromyxoid_fibroma.json`: S-06 removed from the 44 claims that cited it and from the entity's

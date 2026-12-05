@@ -176,6 +176,7 @@ h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font
 .bar { height: 4px; background: var(--line); border-radius: 2px; margin: 0 2px 6px 2.4rem; overflow: hidden; } .bar i { display: block; height: 100%; background: var(--accent); }
 .row.excluded { background: repeating-linear-gradient(135deg, transparent 0 6px, var(--surface-2) 6px 8px); }
 .row-body { padding: 2px 2px 14px; display: grid; gap: 12px; }
+.row-body[hidden] { display: none; }
 .row-body .def { font-size: .92rem; }
 .reasons { display: grid; gap: 5px; font-size: .86rem; }
 .reason { display: grid; grid-template-columns: 2.4rem 1fr; gap: 8px; align-items: baseline; }
@@ -300,7 +301,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       <p>Contoh gambar di Sumbu B berasal dari Wikimedia Commons dan gambar artikel akses terbuka di PubMed Central, hanya yang berlisensi CC0, domain publik, CC BY, atau CC BY-SA; sumber, penulis, lisensi, dan perubahan (diperkecil, dipotong ke panel radiograf) dicantumkan di bawah setiap gambar. Gambar adalah radiograf pra-terapi yang dipilih dan disetujui pemilik aplikasi sebagai contoh tipikal, minimal 500 px; keterangan ditulis dengan kata-kata sendiri. Gambar tidak dianalisis oleh aplikasi.</p>
       <p>Pilihan tampilan (sistem, terang, gelap) disimpan hanya di perangkat ini sebagai preferensi tampilan; tidak ada data pasien yang disimpan.</p>
       <p>Bobot diturunkan dari sumber di tab Sumber dan sedang dalam tinjauan klinis. Prototipe untuk memvalidasi logika sebelum aplikasi Android.</p>
-      <p class="eyebrow">Basis pengetahuan <span class="mono" id="kbver2"></span> · Skema data v1.1.0</p>
+      <p class="eyebrow">Basis pengetahuan <span class="mono" id="kbver2"></span> · Skema data v1.2.0</p>
     </div>
   </section>
   <div class="nav-spacer" aria-hidden="true"></div>
@@ -504,6 +505,14 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
 
   // ---------- bottom sheet picker
   const sheetRoot = document.getElementById('sheet-root');
+  sheetRoot.addEventListener('keydown', e => {
+    if (e.key !== 'Tab') return;
+    const f = [...sheetRoot.querySelectorAll('button, a[href], [tabindex="0"]')].filter(x => x.getClientRects().length);
+    if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
   let lastFocus = null;
   function openSheet(code) {
     if (!enabled(code)) return;
@@ -719,7 +728,10 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
 
   // ---------- render results
   function update() {
-    for (const code of Object.keys(DEPENDS)) if (!enabled(code) && code in state) delete state[code];
+    for (const code of Object.keys(DEPENDS)) if (!enabled(code) && code in state) {
+      featNotice = (featNotice ? featNotice + ' ' : '') + `${F[code].label_id}: ${labelOf(code, state[code])} dikosongkan — ${blockMsg(code).toLowerCase()}.`;
+      delete state[code];
+    }
     paintTiles();
     paintEksp();
     const fn = document.getElementById('feat-notice'); fn.textContent = featNotice; fn.hidden = !featNotice;
@@ -745,7 +757,12 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     const tieCount = t => live.filter(x => x.total === t).length;
     const max = Math.max(1, ...top.map(r => r.total));
     const rankEl = document.getElementById('rank'); rankEl.innerHTML = '';
-    if (!filled) rankEl.innerHTML = `<p class="empty">Belum ada fitur yang diisi. Isi fitur di tab <b>Fitur</b>, atau tekan <b>Contoh</b> untuk kasus ilustratif.</p>`;
+    if (!filled) {
+      rankEl.innerHTML = `<p class="empty">Belum ada fitur yang diisi. Isi fitur di tab <b>Fitur</b>, atau tekan <b>Contoh</b> untuk kasus ilustratif.</p>`;
+      document.getElementById('low-list').innerHTML = document.getElementById('excl-list').innerHTML = '<li class="empty">—</li>';
+      document.getElementById('nextq').innerHTML = '<p class="empty">Mulai dengan usia, lokasi, dan densitas.</p>';
+      return;
+    }
     top.forEach((r, i) => {
       const row = document.createElement('div'); row.className = 'row';
       const sorted = [...r.reasons].sort((x, y) => y.w - x.w);
