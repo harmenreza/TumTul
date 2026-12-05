@@ -79,6 +79,15 @@ opens the same entries; opened directly over http(s), "Salin tautan" copies that
 only, never patient data. Any change to the order or number of features or values in `data/features.json` breaks old
 codes: bump the prefix (`TT2-`) when that happens.
 
+Practice mode (since 2026-12-05): "Latihan" in the bottom nav shows one approved example image (`data/images.json`)
+with its entity, caption and file title hidden (author, repository and licence stay visible under the image). The
+reader fills in the features as usual and opens the answer: entity, caption, full attribution, and where the reader's
+own entries rank that entity (or which entry excludes it), with the entries that lowered its score and a shortcut to
+compare it with the top-ranked entity. Images are drawn without repeats until all 66 have been shown. The images have
+no coded reference reading, so the reading is not graded; the session tally (opened / rank 1 / top 3 / excluded) lives
+only in the page and is not an accuracy measure. Entries made before practice are restored on exit. Code: `prac*`
+functions and `openViewer()` in `web/template.html`.
+
 Entity comparison (since 2026-12-05): "Bandingkan entitas" on Sumbu B (and a button inside each ranked entity) opens a
 sheet with two or three chosen entities side by side: their weights for the reader's entries with the score per
 column, then the values of the features not yet entered whose weights differ by 2 or more ("show all" lists every

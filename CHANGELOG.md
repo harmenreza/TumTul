@@ -5,6 +5,21 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Added (2026-12-05) — practice mode "Latihan" (web prototype UI only; KB, weights, scoring, schema and images unchanged)
+- New bottom-nav item **Latihan**: an approved example image is shown with the entity hidden (caption, file title and
+  source link held back until the answer; author, repository, licence and changes shown with the image). The reader
+  fills in features on the usual tiles; Sumbu A and B stay available. "Lihat jawaban" (enabled after one feature)
+  shows the entity, caption, full attribution and the entity's rank under the reader's own entries (ties named), or
+  the entry that excludes it; the entries that lowered its score with their notes; buttons to compare with the
+  top-ranked entity and to open the entity's other example images. "Lewati" and "Gambar berikutnya" draw from a
+  shuffled pool of all 66 images without repeats. Tap the image to enlarge it.
+- Session tally (opened, rank 1, top 3, excluded) is kept in the page only and labelled as personal practice, not an
+  accuracy measure. Entries made before starting practice are restored by "Keluar latihan".
+- Not graded: the images have no coded reference reading. A coded reading per image (owner-approved, in
+  `data/images.json`) would allow feature-by-feature feedback; not done.
+- Checked: every one of the 66 images loads in practice; the answer stays hidden until revealed; the verdict agrees with
+  Sumbu B; restore on exit; scoring parity 0 mismatches; no console errors at 400 px and 1366 px. Not yet published.
+
 ### Added (2026-12-05) — entity comparison (web prototype UI only; KB, weights, scoring and schema unchanged)
 - **"Bandingkan entitas"**: a button on the Sumbu B panel and one inside each ranked entity open a sheet comparing two
   or three entities (A/B/C). Section 1, the reader's entries: one row per entered value plus prior and fired rules,

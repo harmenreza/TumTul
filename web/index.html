@@ -153,6 +153,27 @@ h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font
 .maphead { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
 .sheet .multi-done { margin-top: 4px; align-self: flex-end; background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 8px; padding: 9px 16px; font-weight: 500; cursor: pointer; }
 
+/* practice mode (Latihan) */
+.prac { margin-bottom: 12px; display: grid; gap: 10px; border-color: var(--sel); }
+.prac-fig { margin: 0; display: grid; gap: 6px; }
+.prac-fig button { padding: 0; border: 0; background: #000; border-radius: 10px; overflow: hidden; cursor: zoom-in; display: grid; place-items: center; }
+.prac-fig img { display: block; max-width: 100%; max-height: 42vh; width: auto; height: auto; object-fit: contain; }
+.prac .att { font-size: .74rem; color: var(--muted); } .prac .att a { color: var(--link); }
+.prac-tip { font-size: .86rem; color: var(--muted); }
+.prac-acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.btn.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); font-weight: 500; }
+.prac-ans { display: grid; gap: 8px; padding: 12px; border-radius: 10px; background: var(--surface-2); }
+.prac-ans .nm { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; }
+.prac-ans .res { font-weight: 500; }
+.prac-tally { font-size: .8rem; color: var(--muted); }
+.viewer .opts { align-items: center; } .viewer img { max-width: 100%; max-height: 74vh; object-fit: contain; border-radius: 8px; background: #000; }
+@media (min-width: 1024px) {
+  #practice { grid-column: 1 / -1; grid-row: 1; }
+  #view-work #pane-feat { grid-row: 2 / span 2; } #view-work #pane-a { grid-row: 2; } #view-work #pane-b { grid-row: 3; }
+  .prac { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 20px; align-items: start; }
+  .prac > .prac-fig { grid-row: 1 / span 4; }
+}
+
 /* entity comparison */
 .cmp-btn { border: 1px solid var(--sel); color: var(--sel); background: none; border-radius: 8px; padding: 6px 12px; font-weight: 500; font-size: .86rem; cursor: pointer; }
 .cmp-chips { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -250,7 +271,7 @@ a { color: var(--link); }
 /* bottom nav */
 nav.bottom { position: fixed; left: 0; right: 0; bottom: 0; z-index: 15; background: var(--surface); border-top: 1px solid var(--line);
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-bottom: env(safe-area-inset-bottom, 0px); }
-nav.bottom .inner { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); height: var(--nav-h); }
+nav.bottom .inner { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); height: var(--nav-h); }
 nav.bottom button { border: 0; background: none; color: var(--muted); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: .74rem; cursor: pointer; }
 nav.bottom button svg { width: 22px; height: 22px; }
 nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600; }
@@ -285,6 +306,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   <p class="notice"><strong>Alat referensi dan edukasi, bukan alat diagnostik.</strong> Keluaran adalah daftar banding berperingkat dengan alasan dan sumber. Tidak ada gambar yang dianalisis, tidak ada data pasien yang disimpan.</p>
 
   <section id="view-work">
+    <div id="practice" class="panel prac" hidden></div>
     <div class="seg">
       <div role="tablist" aria-label="Langkah penilaian">
         <button role="tab" id="st-feat" aria-selected="true" aria-controls="pane-feat">Fitur <span class="count" id="cnt-feat">0</span></button>
@@ -343,6 +365,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       <p>Lokasi diisi pada diagram tulang (potongan memanjang dan melintang), dan pilihan margin, reaksi periosteal, serta matriks disertai piktogram skematis buatan sendiri (terang = tulang padat, gelap = lusen) untuk menyamakan persepsi istilah; piktogram bukan gambar pasien.</p>
       <p>Di atas hasil Sumbu A dan Sumbu B, fitur yang diisi dirangkai menjadi satu kalimat <b>deskripsi temuan</b> bergaya ekspertise (ketuk untuk membuka; ketuk frasa untuk mengubah isiannya; tombol Salin menyalin kalimat). Kalimat ini hanya menyusun ulang isian Anda: fitur yang kosong tidak disebut, dan tidak ada kesan atau diagnosis di dalamnya.</p>
       <p>Beberapa isian saling bergantung: posisi longitudinal hanya untuk tulang panjang; Lodwick hanya untuk lesi litik/campuran yang tidak terletak di permukaan; pasangan nilai yang mustahil menurut definisinya tidak dapat dipilih bersamaan (pilihan terakhir yang berlaku).</p>
+      <p><b>Latihan</b> (menu bawah) menampilkan satu contoh gambar dengan nama entitasnya disembunyikan. Anda mengisi fitur seperti biasa, lalu membuka jawaban: entitas, keterangan gambar, dan peringkat entitas itu menurut isian Anda sendiri, termasuk isian yang menurunkan skornya. Gambar tidak dianalisis dan tidak memiliki pembacaan rujukan, jadi yang dinilai adalah jalannya penalaran, bukan ketepatan isian. Hitungan sesi tidak disimpan dan bukan ukuran akurasi aplikasi. Isian sebelum latihan dikembalikan saat keluar.</p>
       <p><b>Bandingkan entitas</b> (tombol di Sumbu B, atau di dalam setiap entitas) menampilkan bobot dua atau tiga entitas berdampingan: pertama pada isian Anda, lalu nilai fitur lain yang bobotnya paling berbeda. Entitas yang disingkirkan juga dapat dipilih untuk melihat fitur mana yang menyingkirkannya. Tampilan ini hanya membaca basis pengetahuan yang sama; tidak ada skor yang berubah.</p>
       <p>Entitas dengan bobot −5 dipindahkan ke daftar "disingkirkan" beserta alasannya; yang skor hipotetisnya tinggi tetap ditampilkan abu-abu di daftar utama agar tidak luput.</p>
       <p>Sumbu A menilai pola pertumbuhan dari margin (Lodwick–Madewell), korteks, reaksi periosteal, dan massa jaringan lunak. Pola agresif tidak sama dengan ganas.</p>
@@ -357,6 +380,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
 
 <nav class="bottom" aria-label="Navigasi utama"><div class="inner">
   <button id="nav-work" aria-selected="true" aria-controls="view-work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Penilaian</button>
+  <button id="nav-practice" aria-selected="false" aria-controls="practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 14l3-4 3 3 2-2 3 3"/><path d="M9 21h6"/></svg>Latihan</button>
   <button id="nav-sources" aria-selected="false" aria-controls="view-sources"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/><path d="M9 7h7M9 10.5h7"/></svg>Sumber</button>
   <button id="nav-about" aria-selected="false" aria-controls="view-about"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Tentang</button>
 </div></nav>
@@ -784,6 +808,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   // ---------- render results
   function update() {
     queueMicrotask(syncHash);
+    queueMicrotask(paintPractice);
     for (const code of Object.keys(DEPENDS)) if (!enabled(code) && code in state) {
       featNotice = (featNotice ? featNotice + ' ' : '') + `${F[code].label_id}: ${labelOf(code, state[code])} dikosongkan — ${blockMsg(code).toLowerCase()}.`;
       delete state[code];
@@ -1044,14 +1069,106 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     try { t === 'system' ? localStorage.removeItem(THEME_KEY) : localStorage.setItem(THEME_KEY, t); } catch (e) {}
   }));
 
+  // ---------- practice mode (Latihan): read an approved example image with its entity hidden, fill in features as
+  // usual, then reveal the entity and see where the reader's own entries put it. Nothing is stored; the tally lives
+  // only in this page. The images have no coded reference reading, so the reading itself is not graded.
+  let prac = null;
+  const pracEl = document.getElementById('practice');
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const pracPool = () => shuffle(E.flatMap(e => examplesFor(e.id).map(rec => ({ id: e.id, rec }))));
+  function pracStart() {
+    if (!prac) prac = { saved: JSON.parse(JSON.stringify(state)), pool: [], cur: null, done: 0, revealed: false, tally: { n: 0, top1: 0, top3: 0, excl: 0 } };
+    pracNext();
+  }
+  function pracNext() {
+    if (!prac.pool.length) prac.pool = pracPool();
+    if (prac.cur && prac.pool.length > 1 && prac.pool[prac.pool.length - 1].rec.file === prac.cur.rec.file) prac.pool.unshift(prac.pool.pop());
+    prac.cur = prac.pool.pop(); prac.done++; prac.revealed = false;
+    for (const k in state) delete state[k]; featNotice = '';
+    showView('nav-practice'); showStep('st-feat'); update();
+    const h = pracEl.querySelector('h2'); if (h) h.focus();
+  }
+  function pracExit() {
+    const saved = prac.saved; prac = null;
+    for (const k in state) delete state[k]; Object.assign(state, saved); featNotice = '';
+    showView('nav-work'); update();
+  }
+  function pracVerdict() {
+    const { live, excl } = rank(state), id = prac.cur.id;
+    const li = live.findIndex(r => r.e.id === id);
+    if (li >= 0) { const r = live[li], rk = 1 + live.filter(x => x.total > r.total).length, ties = live.filter(x => x.total === r.total).length - 1; return { r, rk, ties, n: live.length, top: live[0] }; }
+    return { r: excl.find(r => r.e.id === id), excluded: true, top: live[0] };
+  }
+  function paintPractice() {
+    document.getElementById('nav-practice').setAttribute('aria-selected', String(!!prac && !document.getElementById('view-work').hidden));
+    pracEl.hidden = !prac; if (!prac) { pracEl.innerHTML = ''; return; }
+    const { id, rec } = prac.cur, e = E.find(x => x.id === id), filled = Object.keys(state).length, total = E.reduce((s, x) => s + examplesFor(x.id).length, 0);
+    const credit = `${esc(rec.author)} · ${esc(rec.repository || 'Wikimedia Commons')} · ${rec.licence_url ? `<a href="${esc(rec.licence_url)}" target="_blank" rel="noopener">${esc(rec.licence)}</a>` : esc(rec.licence)}${rec.changes ? ` · ${esc(rec.changes)}` : ''}`;
+    let ans = '';
+    if (prac.revealed) {
+      const v = pracVerdict();
+      const res = v.excluded ? `Dengan isian Anda, entitas ini <b>disingkirkan</b> oleh ${v.r.hard.map(h => `${F[h.feat].label_id} = ${labelOf(h.feat, h.v)}`).join('; ')}.`
+        : `Dengan isian Anda, entitas ini berada di <b>peringkat ${v.rk}</b>${v.ties ? ` (seri dengan ${v.ties} entitas lain)` : ''} dari ${v.n} yang kompatibel, skor ${v.r.total > 0 ? '+' : ''}${v.r.total}.`;
+      const down = v.r.reasons.filter(x => x.w < 0 && x.feat !== 'prior').sort((a, b) => a.w - b.w);
+      const cmpWith = v.top && v.top.e.id !== id ? v.top.e : null;
+      ans = `<div class="prac-ans" role="status">
+          <span class="eyebrow">Jawaban</span>
+          <span><span class="nm">${esc(e.name_en)}</span> ${behaviourPill(e.behaviour)}<br><span class="prac-tip">${esc(e.name_id)}</span></span>
+          <p class="prac-tip">${esc(rec.caption_id)}</p>
+          <p class="res">${res}</p>
+          ${down.length ? `<div><span class="eyebrow">Isian yang menurunkan skornya</span><ul class="pitfalls">${down.map(x => `<li><span class="mono">${x.w}</span> ${x.feat === 'aturan' ? 'Aturan' : `${F[x.feat].label_id}: ${labelOf(x.feat, x.v)}`}${x.note ? ` — ${esc(x.note)}` : ''}</li>`).join('')}</ul></div>` : ''}
+          <p class="prac-tip">Periksa kembali isian tersebut pada gambar: apakah memang tampak demikian? Satu gambar tidak mewakili seluruh spektrum entitas.</p>
+          <div class="att">Sumber: <a href="${esc(rec.source_url)}" target="_blank" rel="noopener">${esc(rec.source_title)}</a> · ${credit}</div>
+          <div class="prac-acts">${cmpWith ? `<button type="button" class="btn" id="prac-cmp">Bandingkan dengan peringkat 1 (${esc(cmpWith.name_en)})</button>` : ''}<button type="button" class="btn" id="prac-ex">Contoh gambar lain entitas ini</button></div>
+        </div>`;
+    }
+    const tl = prac.tally;
+    pracEl.innerHTML = `<div class="panel-head" style="margin:0"><h2 tabindex="-1">Latihan membaca · gambar ${prac.done}</h2><button type="button" class="btn" id="prac-exit">Keluar latihan</button></div>
+      <figure class="prac-fig"><button type="button" id="prac-zoom" aria-label="Perbesar gambar"><img src="${esc(rec.file)}" alt="Radiograf latihan; entitas disembunyikan sampai jawaban dibuka" decoding="async"></button>
+        <figcaption class="att">${credit}${prac.revealed ? '' : ' · judul berkas disembunyikan sampai jawaban dibuka'}</figcaption></figure>
+      ${prac.revealed ? '' : `<p class="prac-tip">Baca gambar ini, lalu isi fitur yang tampak di tab <b>Fitur</b>. Usia dan riwayat klinis tidak diberikan: kosongkan, atau perkirakan dari fisis. Sumbu A dan B boleh dilihat sebelum membuka jawaban.</p>`}
+      <div class="prac-acts">${prac.revealed ? `<button type="button" class="btn primary" id="prac-next">Gambar berikutnya</button>`
+        : `<button type="button" class="btn primary" id="prac-reveal"${filled ? '' : ' disabled'}>Lihat jawaban</button><button type="button" class="btn" id="prac-skip">Lewati</button>${filled ? '' : '<span class="prac-tip">Isi minimal satu fitur.</span>'}`}</div>
+      ${ans}
+      <p class="prac-tally">Sesi ini: ${tl.n} dibuka · peringkat 1: ${tl.top1} · 3 besar: ${tl.top3} · disingkirkan: ${tl.excl} (dari ${total} gambar). Hanya untuk latihan pribadi; tidak disimpan dan bukan ukuran akurasi aplikasi.</p>`;
+    const on = (sel, fn) => { const b = pracEl.querySelector(sel); if (b) b.addEventListener('click', fn); };
+    on('#prac-exit', pracExit); on('#prac-next', pracNext); on('#prac-skip', pracNext);
+    on('#prac-zoom', () => openViewer(rec, prac.revealed ? e.name_en : 'Gambar latihan'));
+    on('#prac-reveal', () => { prac.revealed = true; const v = pracVerdict(); prac.tally.n++;
+      if (v.excluded) prac.tally.excl++; else { if (v.rk === 1) prac.tally.top1++; if (v.rk <= 3) prac.tally.top3++; }
+      paintPractice(); const a = pracEl.querySelector('.prac-ans'); if (a) a.scrollIntoView({ block: 'nearest' }); });
+    on('#prac-cmp', () => { const v = pracVerdict(); cmpIds = [id]; openCompare(v.top.e.id); });
+    on('#prac-ex', () => openGallery(e));
+  }
+  function openViewer(rec, title) {
+    lastFocus = document.activeElement;
+    sheetRoot.innerHTML = `<div class="sheet-scrim" id="scrim"></div>
+      <div class="sheet viewer" role="dialog" aria-modal="true" aria-labelledby="sh-title">
+        <div class="grab"></div>
+        <div class="sh-head"><h2 id="sh-title">${esc(title)}</h2><button type="button" class="close" id="sh-close" aria-label="Tutup">✕</button></div>
+        <div class="opts"><img src="${esc(rec.file)}" alt="${esc(title)}"></div>
+      </div>`;
+    const close = () => { sheetRoot.innerHTML = ''; document.removeEventListener('keydown', onKey); if (lastFocus && lastFocus.isConnected) lastFocus.focus(); };
+    const onKey = ev => { if (ev.key === 'Escape') close(); };
+    document.addEventListener('keydown', onKey);
+    document.getElementById('scrim').addEventListener('click', close);
+    document.getElementById('sh-close').addEventListener('click', close);
+    document.getElementById('sh-close').focus();
+  }
+
   // ---------- navigation
   const STEPS = { 'st-feat': 'pane-feat', 'st-a': 'pane-a', 'st-b': 'pane-b' };
   function showStep(id) { for (const [t, p] of Object.entries(STEPS)) { document.getElementById(t).setAttribute('aria-selected', String(t === id)); document.getElementById(p).hidden = p !== STEPS[id]; } window.scrollTo({ top: 0 }); }
   for (const t of Object.keys(STEPS)) document.getElementById(t).addEventListener('click', () => showStep(t));
-  const VIEWS = { 'nav-work': 'view-work', 'nav-sources': 'view-sources', 'nav-about': 'view-about' };
-  for (const [n, v] of Object.entries(VIEWS)) document.getElementById(n).addEventListener('click', () => {
-    for (const [nn, vv] of Object.entries(VIEWS)) { document.getElementById(nn).setAttribute('aria-selected', String(nn === n)); document.getElementById(vv).hidden = vv !== v; }
+  const VIEWS = { 'nav-work': 'view-work', 'nav-practice': 'view-work', 'nav-sources': 'view-sources', 'nav-about': 'view-about' };
+  function showView(n) {
+    for (const [nn, vv] of Object.entries(VIEWS)) document.getElementById(nn).setAttribute('aria-selected', String(nn === n));
+    for (const vv of new Set(Object.values(VIEWS))) document.getElementById(vv).hidden = vv !== VIEWS[n];
     window.scrollTo({ top: 0 });
+  }
+  for (const n of Object.keys(VIEWS)) document.getElementById(n).addEventListener('click', () => {
+    if (n === 'nav-practice') { if (!prac) return pracStart(); }
+    showView(n); paintPractice();
   });
 
   { const c = hashCode(), obj = c && decodeCase(c); if (obj) Object.assign(state, obj); }
