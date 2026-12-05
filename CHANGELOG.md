@@ -12,7 +12,7 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
   Anda · bukan gambar pasien". Tapping the bone places the lesion; tapping the lesion, the cortex beside it or the
   outside of the cortex opens that feature. Under it, an editor for one feature at a time and the findings sentence
   with tappable blanks. Reading-room dark palette. Input only: no scoring, long bone only, margin rule only.
-- Published as a private artifact "TumTul mockup isian" (https://claude.ai/artifact/kYRLJSMB24XrUmVubRWnp9) for the
+- Published as a private artifact "TumTul mockup isian" (https://claude.ai/artifact/6BeCGsQBrdJVTmWjVVa8NU) for the
   owner to compare with the prototype. No decision yet on adopting it.
 
 ### Added (2026-12-05) — ID / EN term toggle (web prototype UI only; KB, weights, scoring and schema unchanged)
