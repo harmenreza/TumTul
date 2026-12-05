@@ -34,8 +34,8 @@ apa adanya.
 | Benda | Lokasi | Keadaan |
 |---|---|---|
 | Repo | https://github.com/harmenreza/TumTul (PR #1 dan #2 digabung; PR #3 memuat skema v1.2.0, validator, dan dokumen ini) | KB 0.6.4 |
-| Prototipe publik | https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (slug `68353c8b-eab6-4b88-b328-135642ca0238`, publik) | versi artifact 20, KB 0.6.4 |
-| Matriks skor | https://claude.ai/artifact/Do4A9wGh2uZFZzU9UxN8yv (slug `679bd2cb-b6e3-4dc5-a635-9ee1979562f9`, pribadi) | versi 6, KB 0.6.4 |
+| Prototipe publik | https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (slug `68353c8b-eab6-4b88-b328-135642ca0238`, publik) | versi artifact 21 (2026-12-05: perbaikan UI, tata letak desktop, kode kasus), KB 0.6.4 |
+| Matriks skor | https://claude.ai/artifact/Do4A9wGh2uZFZzU9UxN8yv (slug `679bd2cb-b6e3-4dc5-a635-9ee1979562f9`, pribadi) | versi 7 (2026-12-05: judul versi KB/skema), KB 0.6.4 |
 | Papan alur skor | https://claude.ai/artifact/DajnwWgBN7vsYrBBA2SKqF (slug `65e39472-dfa7-4d0c-a96a-de524e17838e`) | digambar tangan; tidak berubah |
 | Proyek claude.ai | dokumen proyek ini | data, tools, docs, dan `web/index.html` di KB 0.6.4 |
 

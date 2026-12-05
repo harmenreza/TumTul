@@ -25,7 +25,7 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 - Theme buttons 40×36 px (44×44 px on touch screens; were 32×28). Feature-tab tool row wraps on phones.
 - Checked: `validate_kb.py` OK; `score_smoke.py` 20/20; JS/Python scoring parity 0 mismatches on 3000 random inputs;
   case code round trip (link reload, paste, multi-value flags, invalid code refused); no console errors at 400 px and
-  1366 px. The published artifact has not been republished.
+  1366 px. Published 2026-12-05: prototype artifact version 21 (public), scoring matrix version 7.
 
 ### Fixed (2026-12-05) — web prototype UI only (KB, weights, scoring and schema unchanged)
 - Sumbu B rows did not collapse: `.row-body { display: grid }` overrode the `hidden` attribute, so every row in the
@@ -39,7 +39,7 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 - About page said "Skema data v1.1.0"; corrected to v1.2.0.
 - Checked: `validate_kb.py` OK; `score_smoke.py` 20/20; JS `score()` from `web/template.html` matches
   `tools/score_smoke.py` on 3000 random inputs × 37 entities (0 mismatches); no console errors at 400 px and 1280 px.
-  `web/index.html` rebuilt; the published artifact has not been republished.
+  `web/index.html` rebuilt and published with the entry below (artifact version 21).
 
 ### Changed (2026-11-22) — KB 0.6.1, sources only (owner-approved; every weight, rule and prior identical to 0.6.0)
 - **Chondromyxoid fibroma re-cited from S-06 to S-18** (proposal A below, approved by the owner on 2026-11-22).
