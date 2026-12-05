@@ -136,6 +136,8 @@ tools/fetch_hires.py          fetches full-resolution originals of the picked im
 tools/assemble_images.py      picks + Indonesian captions -> web/img/ + data/images.json (crop, resize, attribution)
 tools/image_picks.json, tools/image_captions_id.json   selected images per entity and our own captions
 web/index.html                built, self-contained prototype (published as a Claude artifact)
+design/mockup_input_template.html, design/mockup_input.html   design mockup of a redrawn input screen (2026-12-05): schematic radiograph + report sentence as the form; not part of the prototype
+tools/build_mockup.py         builds the mockup (inlines feature labels and the report phrase dictionaries; reads only)
 tools/build_matrix.py         builds the scoring-matrix reference page web/matrix.html from web/matrix_template.html (reads the KB, changes nothing)
 web/matrix_template.html      scoring-matrix page (English labels, Negatoskop tokens); published as the artifact "TumTul scoring matrix"
 docs/HANDOFF-UI.md            session handoff: UI work (2026-11-19)

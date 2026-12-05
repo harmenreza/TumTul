@@ -5,6 +5,16 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Added (2026-12-05) — design mockup of a redrawn input screen (exploration only; prototype, KB and scoring untouched)
+- `design/mockup_input.html` (built by `tools/build_mockup.py` from `design/mockup_input_template.html`): one schematic
+  radiograph of a long bone that redraws from the entries (location, density, Lodwick margin, cortex, periosteal
+  reaction, matrix, soft-tissue mass, size, multiplicity; physis follows the age group), labelled "skema dari isian
+  Anda · bukan gambar pasien". Tapping the bone places the lesion; tapping the lesion, the cortex beside it or the
+  outside of the cortex opens that feature. Under it, an editor for one feature at a time and the findings sentence
+  with tappable blanks. Reading-room dark palette. Input only: no scoring, long bone only, margin rule only.
+- Published as a private artifact "TumTul mockup isian" (https://claude.ai/artifact/kYRLJSMB24XrUmVubRWnp9) for the
+  owner to compare with the prototype. No decision yet on adopting it.
+
 ### Added (2026-12-05) — ID / EN term toggle (web prototype UI only; KB, weights, scoring and schema unchanged)
 - Header switch **ID / EN** next to the theme switch: feature and value labels use `label_en` (present for all 13
   features and 64 values) instead of `label_id` in tiles, pickers, the location map, Sumbu A, reasons per feature,
