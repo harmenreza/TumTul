@@ -79,6 +79,13 @@ opens the same entries; opened directly over http(s), "Salin tautan" copies that
 only, never patient data. Any change to the order or number of features or values in `data/features.json` breaks old
 codes: bump the prefix (`TT2-`) when that happens.
 
+Entity comparison (since 2026-12-05): "Bandingkan entitas" on Sumbu B (and a button inside each ranked entity) opens a
+sheet with two or three chosen entities side by side: their weights for the reader's entries with the score per
+column, then the values of the features not yet entered whose weights differ by 2 or more ("show all" lists every
+value), the special rules that did not fire, and each entity's pitfalls. Excluded entities can be chosen, so it also
+answers "why not X?". It reads `feature_weights` exactly as `score()` does and changes nothing; with no entries it
+works as a teaching view. Code: `compareHTML()`, `openCompare()` in `web/template.html`.
+
 ## Repository layout
 
 ```

@@ -5,6 +5,20 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Added (2026-12-05) — entity comparison (web prototype UI only; KB, weights, scoring and schema unchanged)
+- **"Bandingkan entitas"**: a button on the Sumbu B panel and one inside each ranked entity open a sheet comparing two
+  or three entities (A/B/C). Section 1, the reader's entries: one row per entered value plus prior and fired rules,
+  one weight column per entity, score per column ("disingkirkan" when a −5 applies; −5 cells are framed); rows whose
+  weights differ are emphasised; tapping a row shows each entity's note and source codes. Section 2: for features not
+  yet entered, the values whose weights differ by ≥ 2 between the chosen entities, with a toggle for all values.
+  Then the special rules that did not fire, and each entity's pitfalls. Entities are picked from a list ordered by
+  current score (compatible, then excluded), so an excluded entity can be compared to see what excludes it. With no
+  entries the sheet is a teaching view of discriminating values. Defaults to the top two compatible entities.
+- Read-only: rows come from `feature_weights` as `score()` reads them; a value with no claim shows "·" and counts 0.
+- Checked: each column's rows add up to that entity's score in Sumbu B; scoring parity 0 mismatches on 3000 random
+  inputs; no console errors or sideways overflow at 400 px and 1366 px; keyboard focus stays in the sheet.
+  Not yet published (prototype artifact is still version 21).
+
 ### Added / Changed (2026-12-05) — web prototype UI and build only (KB, weights, scoring and schema unchanged)
 - **One place for the version strings.** New `KB_VERSION` file (0.6.4) and `tools/kbversion.py`; `build_web.py` no
   longer hard-codes "0.6.4", and the About page and the scoring-matrix header read the KB and schema versions at build

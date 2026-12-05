@@ -153,6 +153,29 @@ h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font
 .maphead { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
 .sheet .multi-done { margin-top: 4px; align-self: flex-end; background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 8px; padding: 9px 16px; font-weight: 500; cursor: pointer; }
 
+/* entity comparison */
+.cmp-btn { border: 1px solid var(--sel); color: var(--sel); background: none; border-radius: 8px; padding: 6px 12px; font-weight: 500; font-size: .86rem; cursor: pointer; }
+.cmp-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.cmp-chip { display: inline-flex; align-items: center; gap: 6px; padding: 2px 2px 2px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface-2); font-size: .86rem; max-width: 100%; }
+.cmp-chip .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cmp-chip button { flex: none; border: 0; background: none; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; color: var(--muted); }
+.cmp-add { font: inherit; font-size: .9rem; padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--fg); width: 100%; }
+.cmp-head, .cmp-row, .cmp-total { display: grid; grid-template-columns: minmax(0, 1fr) repeat(var(--n), 46px); gap: 4px; align-items: center; width: 100%; text-align: left; }
+.cmp-head { position: sticky; top: -10px; background: var(--surface); padding: 8px 4px 6px; font-weight: 600; z-index: 1; border-bottom: 1px solid var(--line); }
+.cmp-head span:not(:first-child), .cmp-row .w, .cmp-total .w { text-align: center; }
+.cmp-row { border: 0; border-bottom: 1px solid var(--line); background: none; padding: 9px 4px; cursor: pointer; font-size: .88rem; color: var(--muted); }
+.cmp-row.diff { color: var(--fg); } .cmp-row.diff .lab { font-weight: 500; }
+.cmp-row .w, .cmp-total .w { font-weight: 500; } .w.pos { color: var(--pos); } .w.neg { color: var(--neg); } .w.zero { color: var(--muted); }
+.cmp-row .w.hard { outline: 1.5px solid currentColor; outline-offset: -1px; border-radius: 6px; }
+.cmp-total { padding: 10px 4px; font-weight: 600; border-bottom: 2px solid var(--line); }
+.cmp-total .x { display: block; font-family: var(--font-body); font-size: .6rem; font-weight: 500; letter-spacing: .03em; color: var(--muted); }
+.cmp-det { font-size: .8rem; color: var(--muted); padding: 6px 4px 10px; display: grid; gap: 4px; border-bottom: 1px solid var(--line); } .cmp-det[hidden] { display: none; }
+.cmp-det a { color: var(--link); }
+.cmp-sec { margin-top: 14px; display: grid; gap: 2px; } .cmp-sec > h3 { font-family: var(--font-display); font-size: 1rem; }
+.cmp-feat { margin-top: 10px; }
+.cmp-note { font-size: .8rem; color: var(--muted); }
+@media (min-width: 1024px) { .sheet.compare { width: min(820px, 100vw); } }
+
 /* share sheet */
 .share-code { font-family: var(--font-mono); font-size: 1.15rem; letter-spacing: .06em; padding: 10px 12px; border-radius: 8px; background: var(--surface-2); user-select: all; word-break: break-all; }
 .share-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
@@ -292,7 +315,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       <p class="notice sparse" id="sparse" role="status" hidden></p>
       <div class="stack">
         <div class="panel">
-          <div class="panel-head"><h2>Sumbu B · Entitas yang kompatibel</h2><span class="eyebrow" id="rank-meta"></span></div>
+          <div class="panel-head"><h2>Sumbu B · Entitas yang kompatibel</h2><button type="button" class="cmp-btn" id="btn-compare" aria-haspopup="dialog">Bandingkan entitas</button><span class="eyebrow" id="rank-meta"></span></div>
           <div id="rank"></div>
           <details class="more" id="low"><summary>Dipertimbangkan, skor lebih rendah</summary><ul id="low-list"></ul></details>
           <details class="more" id="excl"><summary>Semua yang disingkirkan oleh hard constraint</summary><ul id="excl-list"></ul></details>
@@ -320,6 +343,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       <p>Lokasi diisi pada diagram tulang (potongan memanjang dan melintang), dan pilihan margin, reaksi periosteal, serta matriks disertai piktogram skematis buatan sendiri (terang = tulang padat, gelap = lusen) untuk menyamakan persepsi istilah; piktogram bukan gambar pasien.</p>
       <p>Di atas hasil Sumbu A dan Sumbu B, fitur yang diisi dirangkai menjadi satu kalimat <b>deskripsi temuan</b> bergaya ekspertise (ketuk untuk membuka; ketuk frasa untuk mengubah isiannya; tombol Salin menyalin kalimat). Kalimat ini hanya menyusun ulang isian Anda: fitur yang kosong tidak disebut, dan tidak ada kesan atau diagnosis di dalamnya.</p>
       <p>Beberapa isian saling bergantung: posisi longitudinal hanya untuk tulang panjang; Lodwick hanya untuk lesi litik/campuran yang tidak terletak di permukaan; pasangan nilai yang mustahil menurut definisinya tidak dapat dipilih bersamaan (pilihan terakhir yang berlaku).</p>
+      <p><b>Bandingkan entitas</b> (tombol di Sumbu B, atau di dalam setiap entitas) menampilkan bobot dua atau tiga entitas berdampingan: pertama pada isian Anda, lalu nilai fitur lain yang bobotnya paling berbeda. Entitas yang disingkirkan juga dapat dipilih untuk melihat fitur mana yang menyingkirkannya. Tampilan ini hanya membaca basis pengetahuan yang sama; tidak ada skor yang berubah.</p>
       <p>Entitas dengan bobot −5 dipindahkan ke daftar "disingkirkan" beserta alasannya; yang skor hipotetisnya tinggi tetap ditampilkan abu-abu di daftar utama agar tidak luput.</p>
       <p>Sumbu A menilai pola pertumbuhan dari margin (Lodwick–Madewell), korteks, reaksi periosteal, dan massa jaringan lunak. Pola agresif tidak sama dengan ganas.</p>
       <p>Contoh gambar di Sumbu B berasal dari Wikimedia Commons dan gambar artikel akses terbuka di PubMed Central, hanya yang berlisensi CC0, domain publik, CC BY, atau CC BY-SA; sumber, penulis, lisensi, dan perubahan (diperkecil, dipotong ke panel radiograf) dicantumkan di bawah setiap gambar. Gambar adalah radiograf pra-terapi yang dipilih dan disetujui pemilik aplikasi sebagai contoh tipikal, minimal 500 px; keterangan ditulis dengan kata-kata sendiri. Gambar tidak dianalisis oleh aplikasi.</p>
@@ -532,7 +556,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   const sheetRoot = document.getElementById('sheet-root');
   sheetRoot.addEventListener('keydown', e => {
     if (e.key !== 'Tab') return;
-    const f = [...sheetRoot.querySelectorAll('button, a[href], [tabindex="0"]')].filter(x => x.getClientRects().length);
+    const f = [...sheetRoot.querySelectorAll('button, a[href], select, input, [tabindex="0"]')].filter(x => x.getClientRects().length);
     if (!f.length) return;
     const first = f[0], last = f[f.length - 1];
     if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
@@ -812,8 +836,10 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
               <span>${x.feat === 'aturan' ? 'Aturan' : x.feat === 'prior' ? 'Prevalensi' : F[x.feat].label_id}${(x.feat === 'aturan' || x.feat === 'prior') ? '' : ': ' + labelOf(x.feat, x.v)}${x.note ? ` <span class="src">— ${x.note}</span>` : ''} <span class="src">[${srcLinks(x.src)}]</span></span></div>`).join('')}</div></div>
           ${r.e.pitfalls_id.length ? `<div><div class="eyebrow" style="margin-bottom:4px">Jebakan</div><ul class="pitfalls">${r.e.pitfalls_id.map(p => `<li>${p}</li>`).join('')}</ul></div>` : ''}
           ${examplesFor(r.e.id).length ? `<button type="button" class="ex-btn" data-ex="${r.e.id}" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M8 9h3M8 14h3"/></svg>Lihat contoh gambar (${examplesFor(r.e.id).length})</button>` : '<p class="ex-none">Contoh gambar untuk entitas ini belum tersedia.</p>'}
+          <button type="button" class="cmp-btn row-cmp" style="justify-self:start" aria-haspopup="dialog">Bandingkan dengan entitas lain</button>
           <p class="eyebrow">Sumber entitas: ${srcLinks(r.e.source_ids)}</p>
         </div>`;
+      row.querySelector('.row-cmp').addEventListener('click', () => openCompare(r.e.id));
       const exb = row.querySelector('.ex-btn'); if (exb) exb.addEventListener('click', () => openGallery(r.e));
       row.querySelector('.row-head').addEventListener('click', ev => { const body = row.querySelector('.row-body'); body.hidden = !body.hidden; ev.currentTarget.setAttribute('aria-expanded', String(!body.hidden)); });
       rankEl.appendChild(row);
@@ -842,6 +868,88 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       : `<p class="empty">${filled ? 'Semua fitur utama sudah diisi.' : 'Mulai dengan usia, lokasi, dan densitas.'}</p>`;
     nqEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { showStep('st-feat'); openSheet(b.dataset.code); }));
   }
+
+  // ---------- entity comparison: a read-only view of the same weights for two or three chosen entities.
+  // Nothing here feeds the scoring; rows come from entity.feature_weights exactly as score() reads them.
+  let cmpIds = [], cmpAll = false;
+  const CMP_MAX = 3, CMP_L = ['A', 'B', 'C'], CMP_MIN_DIFF = 2;
+  function compareHTML() {
+    const ents = cmpIds.map(id => E.find(e => e.id === id)).filter(Boolean), n = ents.length;
+    const filled = Object.keys(state).length, { live, excl } = rank(state);
+    const opt = (e, extra) => `<option value="${e.id}"${cmpIds.includes(e.id) ? ' disabled' : ''}>${esc(e.name_en)}${extra || ''}</option>`;
+    const picker = n >= CMP_MAX ? `<p class="cmp-note">Maksimal ${CMP_MAX} entitas. Hapus satu untuk mengganti.</p>` :
+      `<select class="cmp-add" id="cmp-add" aria-label="Tambah entitas ke perbandingan"><option value="">＋ Tambah entitas…</option>${filled
+        ? `<optgroup label="Kompatibel (urutan skor)">${live.map(r => opt(r.e, ` (${r.total > 0 ? '+' : ''}${r.total})`)).join('')}</optgroup><optgroup label="Disingkirkan oleh isian saat ini">${excl.map(r => opt(r.e)).join('')}</optgroup>`
+        : [...E].sort((a, b) => a.name_en.localeCompare(b.name_en)).map(e => opt(e)).join('')}</select>`;
+    let h = `<div class="cmp-chips">${ents.map((e, i) => `<span class="cmp-chip"><b class="mono">${CMP_L[i]}</b><span class="nm">${esc(e.name_en)}</span>${behaviourPill(e.behaviour)}<button type="button" data-rm="${e.id}" aria-label="Hapus ${esc(e.name_en)} dari perbandingan">✕</button></span>`).join('')}</div>${picker}`;
+    if (n < 2) return h + `<p class="cmp-note">Pilih ${n ? 'satu entitas lagi' : 'dua atau tiga entitas'} untuk melihat bobotnya berdampingan, fitur demi fitur.</p>`;
+
+    const sc = ents.map(e => score(e, state));
+    const cell = w => w === null ? '<span class="w mono zero" title="tidak ada bobot (0)">·</span>' : `<span class="w mono ${w > 0 ? 'pos' : w < 0 ? 'neg' : 'zero'}${w <= HARD ? ' hard' : ''}">${w > 0 ? '+' : ''}${w}</span>`;
+    const row = (label, ws, det) => { const x = ws.map(w => w === null ? 0 : w), d = Math.max(...x) - Math.min(...x);
+      return { d, html: `<button type="button" class="cmp-row${d ? ' diff' : ''}" aria-expanded="false"><span class="lab">${label}</span>${ws.map(cell).join('')}</button><div class="cmp-det" hidden>${det}</div>` }; };
+    const claim = (e, f, v) => (e.feature_weights[f] && e.feature_weights[f][v]) || null;
+    const claimRow = (f, v, label) => row(label, ents.map(e => { const c = claim(e, f, v); return c ? c.weight : null; }),
+      ents.map((e, i) => { const c = claim(e, f, v); return `<div><b class="mono">${CMP_L[i]}</b> ${c ? `${c.note_id ? esc(c.note_id) + ' ' : ''}[${srcLinks(c.source_ids)}]` : 'tidak ada bobot untuk nilai ini (dihitung 0)'}</div>`; }).join(''));
+    const head = `<div class="cmp-head"><span></span>${ents.map((e, i) => `<span class="mono" title="${esc(e.name_en)}">${CMP_L[i]}</span>`).join('')}</div>`;
+
+    // 1. the reader's own entries
+    if (filled) {
+      const rows = [];
+      if (ents.some(e => e.base_prior)) rows.push(row('Prevalensi', ents.map(e => e.base_prior || 0),
+        ents.map((e, i) => `<div><b class="mono">${CMP_L[i]}</b> ${e.base_prior ? `${esc(e.base_prior_note_id || '')} [${srcLinks(e.base_prior_source_ids || [])}]` : 'umum (0)'}</div>`).join('')));
+      for (const f of Object.keys(F)) if (f in state) for (const v of (Array.isArray(state[f]) ? state[f] : [state[f]])) rows.push(claimRow(f, v, `${F[f].label_id}: ${labelOf(f, v)}`));
+      ents.forEach((e, i) => sc[i].reasons.filter(x => x.feat === 'aturan').forEach(x => rows.push(row(`Aturan khusus (${CMP_L[i]})`, ents.map((_, j) => j === i ? x.w : null),
+        `<div><b class="mono">${CMP_L[i]}</b> ${esc(x.note || x.v)} [${srcLinks(x.src)}]</div>`))));
+      h += `<div class="cmp-sec" style="--n:${n}"><h3>Pada isian Anda (${filled} fitur)</h3>${head}${rows.map(r => r.html).join('')}
+        <div class="cmp-total"><span>Skor</span>${sc.map(s => `<span class="w mono">${s.total > 0 ? '+' : ''}${s.total}${s.hard.length ? '<span class="x">disingkirkan</span>' : ''}</span>`).join('')}</div>
+        <p class="cmp-note">Baris tebal = bobot berbeda antar-entitas. Angka berbingkai (−5) menyingkirkan entitas. Ketuk baris untuk catatan dan sumber.</p></div>`;
+    }
+    // 2. values not entered that separate these entities
+    let body = '', hiddenRows = 0;
+    for (const f of Object.keys(F)) {
+      if (f in state && !F[f].multi) continue;
+      const cur = Array.isArray(state[f]) ? state[f] : [];
+      const rows = F[f].values.filter(v => !HIDDEN_VALUES.has(v.code) && !cur.includes(v.code)).map(v => claimRow(f, v.code, v.label_id));
+      const shown = rows.filter(r => cmpAll || r.d >= CMP_MIN_DIFF); hiddenRows += rows.length - shown.length;
+      if (shown.length) body += `<div class="eyebrow cmp-feat">${F[f].label_id}</div>${shown.map(r => r.html).join('')}`;
+    }
+    h += `<div class="cmp-sec" style="--n:${n}"><h3>${filled ? 'Nilai lain yang membedakan' : 'Nilai fitur yang membedakan'}</h3>
+      <p class="cmp-note">${filled ? 'Fitur yang belum diisi: nilai' : 'Nilai'} yang bobotnya ${cmpAll ? 'tercatat untuk entitas ini' : `berselisih ${CMP_MIN_DIFF} poin atau lebih`}. Ini isi basis pengetahuan, bukan temuan pada kasus.</p>
+      ${body ? head + body : '<p class="cmp-note">Tidak ada.</p>'}
+      ${hiddenRows || cmpAll ? `<button type="button" class="btn" id="cmp-all" style="justify-self:start;margin-top:8px">${cmpAll ? 'Hanya yang membedakan' : `Tampilkan semua nilai (${hiddenRows} lagi)`}</button>` : ''}</div>`;
+    // 3. conjunctive rules that did not fire, and pitfalls
+    const idle = ents.map((e, i) => (e.rules || []).filter(r => !sc[i].reasons.some(x => x.feat === 'aturan' && x.v === r.id)).map(r => `<li><b class="mono">${CMP_L[i]}</b> ${esc(r.note_id || r.id)} (${r.weight > 0 ? '+' : ''}${r.weight}) [${srcLinks(r.source_ids)}]</li>`).join('')).join('');
+    if (idle) h += `<div class="cmp-sec"><h3>Aturan khusus${filled ? ' yang tidak terpenuhi' : ''}</h3><ul class="pitfalls">${idle}</ul></div>`;
+    h += `<div class="cmp-sec"><h3>Jebakan</h3>${ents.map((e, i) => `<div class="eyebrow cmp-feat">${CMP_L[i]} · ${esc(e.name_en)}</div>${e.pitfalls_id.length ? `<ul class="pitfalls">${e.pitfalls_id.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : '<p class="cmp-note">—</p>'}`).join('')}</div>`;
+    return h;
+  }
+  function openCompare(addId) {
+    if (addId && !cmpIds.includes(addId)) { if (cmpIds.length >= CMP_MAX) cmpIds.pop(); cmpIds.push(addId); }
+    if (cmpIds.length < 2 && Object.keys(state).length) for (const r of rank(state).live) { if (cmpIds.length >= 2) break; if (!cmpIds.includes(r.e.id)) cmpIds.push(r.e.id); }
+    lastFocus = document.activeElement;
+    sheetRoot.innerHTML = `<div class="sheet-scrim" id="scrim"></div>
+      <div class="sheet compare" role="dialog" aria-modal="true" aria-labelledby="sh-title">
+        <div class="grab"></div>
+        <div class="sh-head"><h2 id="sh-title">Bandingkan entitas</h2><button type="button" class="close" id="sh-close" aria-label="Tutup">✕</button></div>
+        <div class="opts" id="cmp-body"></div>
+      </div>`;
+    const body = document.getElementById('cmp-body');
+    const close = () => { sheetRoot.innerHTML = ''; document.removeEventListener('keydown', onKey); if (lastFocus && lastFocus.isConnected) lastFocus.focus(); };
+    const onKey = e => { if (e.key === 'Escape') close(); };
+    const paint = sel => { const y = body.scrollTop; body.innerHTML = compareHTML(); body.scrollTop = y; const el = (sel && body.querySelector(sel)) || document.getElementById('sh-close'); el.focus(); };
+    body.addEventListener('click', e => {
+      const rm = e.target.closest('[data-rm]'); if (rm) { cmpIds = cmpIds.filter(x => x !== rm.dataset.rm); paint('#cmp-add'); return; }
+      if (e.target.closest('#cmp-all')) { cmpAll = !cmpAll; paint('#cmp-all'); return; }
+      const r = e.target.closest('.cmp-row'); if (r) { const d = r.nextElementSibling; d.hidden = !d.hidden; r.setAttribute('aria-expanded', String(!d.hidden)); }
+    });
+    body.addEventListener('change', e => { if (e.target.id === 'cmp-add' && e.target.value) { cmpIds.push(e.target.value); paint('#cmp-add'); } });
+    document.addEventListener('keydown', onKey);
+    document.getElementById('scrim').addEventListener('click', close);
+    document.getElementById('sh-close').addEventListener('click', close);
+    paint();
+  }
+  document.getElementById('btn-compare').addEventListener('click', () => openCompare());
 
   // ---------- case code (feature choices only; no patient data). Format "TT1-" + one character per feature in
   // data/features.json order: "-" = empty ("." accepted from older codes); single-value feature = base-36 index of the value; multi-value feature =
