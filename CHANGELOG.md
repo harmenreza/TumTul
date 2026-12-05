@@ -5,6 +5,18 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Added (2026-12-05) — ID / EN term toggle (web prototype UI only; KB, weights, scoring and schema unchanged)
+- Header switch **ID / EN** next to the theme switch: feature and value labels use `label_en` (present for all 13
+  features and 64 values) instead of `label_id` in tiles, pickers, the location map, Sumbu A, reasons per feature,
+  excluded lists, conflict and clearing notices, next-question hints, the comparison sheet and the practice answer.
+  All 23 places that read `label_id` now go through one helper, `lab()`.
+- Stays Indonesian (no English in the KB): help texts, entity definitions, pitfalls, weight and rule notes, image
+  captions, the findings sentence ("Deskripsi temuan") and the UI wording. Entity names already show English and
+  Indonesian.
+- Display preference only, stored on the device (`tumtul-terms`), like the theme.
+- Checked: labels switch in every view listed and persist across reload; no sideways overflow at 360/400/1366 px;
+  scoring parity 0 mismatches; earlier UI tests (fixes, case code, comparison, practice) pass. Not yet published.
+
 ### Added (2026-12-05) — practice mode "Latihan" (web prototype UI only; KB, weights, scoring, schema and images unchanged)
 - New bottom-nav item **Latihan**: an approved example image is shown with the entity hidden (caption, file title and
   source link held back until the answer; author, repository, licence and changes shown with the image). The reader

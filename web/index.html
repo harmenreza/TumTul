@@ -62,6 +62,8 @@ header .right { display: flex; flex-direction: column; align-items: flex-end; ga
 .theme { display: inline-flex; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
 .theme button { border: 0; background: none; color: var(--muted); width: 40px; height: 36px; border-radius: 7px; display: grid; place-items: center; cursor: pointer; }
 .theme button svg { width: 18px; height: 18px; }
+.terms button { font-size: .78rem; font-weight: 600; letter-spacing: .04em; }
+header .right .toggles { display: flex; gap: 6px; }
 @media (pointer: coarse) { .theme button { width: 44px; height: 44px; } }
 .theme button[aria-checked="true"] { background: var(--surface-2); color: var(--fg); }
 header .ver { color: var(--muted); font-size: .78rem; }
@@ -295,11 +297,15 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   <header class="top">
     <h1>TumTul <span class="sub">Tumor Tulang · referensi diagnosis banding</span></h1>
     <div class="right">
-      <div class="theme" role="radiogroup" aria-label="Tampilan">
+      <div class="toggles"><div class="theme" role="radiogroup" aria-label="Tampilan">
         <button type="button" role="radio" data-theme-opt="system" aria-checked="true" aria-label="Ikuti sistem" title="Ikuti sistem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></button>
         <button type="button" role="radio" data-theme-opt="light" aria-checked="false" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"/></svg></button>
         <button type="button" role="radio" data-theme-opt="dark" aria-checked="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
       </div>
+      <div class="theme terms" role="radiogroup" aria-label="Bahasa istilah fitur">
+        <button type="button" role="radio" data-terms-opt="id" aria-checked="true" title="Istilah fitur dalam Bahasa Indonesia">ID</button>
+        <button type="button" role="radio" data-terms-opt="en" aria-checked="false" title="Feature terms in English">EN</button>
+      </div></div>
       <span class="ver mono" id="kbver"></span>
     </div>
   </header>
@@ -365,6 +371,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       <p>Lokasi diisi pada diagram tulang (potongan memanjang dan melintang), dan pilihan margin, reaksi periosteal, serta matriks disertai piktogram skematis buatan sendiri (terang = tulang padat, gelap = lusen) untuk menyamakan persepsi istilah; piktogram bukan gambar pasien.</p>
       <p>Di atas hasil Sumbu A dan Sumbu B, fitur yang diisi dirangkai menjadi satu kalimat <b>deskripsi temuan</b> bergaya ekspertise (ketuk untuk membuka; ketuk frasa untuk mengubah isiannya; tombol Salin menyalin kalimat). Kalimat ini hanya menyusun ulang isian Anda: fitur yang kosong tidak disebut, dan tidak ada kesan atau diagnosis di dalamnya.</p>
       <p>Beberapa isian saling bergantung: posisi longitudinal hanya untuk tulang panjang; Lodwick hanya untuk lesi litik/campuran yang tidak terletak di permukaan; pasangan nilai yang mustahil menurut definisinya tidak dapat dipilih bersamaan (pilihan terakhir yang berlaku).</p>
+      <p>Tombol <b>ID / EN</b> di kepala halaman mengganti bahasa istilah fitur dan nilainya (misalnya "Margin / zona transisi" ↔ "Margin / zone of transition"). Teks bantuan, definisi, jebakan, catatan bobot, dan keterangan gambar tetap dalam Bahasa Indonesia. Pilihan ini disimpan hanya di perangkat ini sebagai preferensi tampilan.</p>
       <p><b>Latihan</b> (menu bawah) menampilkan satu contoh gambar dengan nama entitasnya disembunyikan. Anda mengisi fitur seperti biasa, lalu membuka jawaban: entitas, keterangan gambar, dan peringkat entitas itu menurut isian Anda sendiri, termasuk isian yang menurunkan skornya. Gambar tidak dianalisis dan tidak memiliki pembacaan rujukan, jadi yang dinilai adalah jalannya penalaran, bukan ketepatan isian. Hitungan sesi tidak disimpan dan bukan ukuran akurasi aplikasi. Isian sebelum latihan dikembalikan saat keluar.</p>
       <p><b>Bandingkan entitas</b> (tombol di Sumbu B, atau di dalam setiap entitas) menampilkan bobot dua atau tiga entitas berdampingan: pertama pada isian Anda, lalu nilai fitur lain yang bobotnya paling berbeda. Entitas yang disingkirkan juga dapat dipilih untuk melihat fitur mana yang menyingkirkannya. Tampilan ini hanya membaca basis pengetahuan yang sama; tidak ada skor yang berubah.</p>
       <p>Entitas dengan bobot −5 dipindahkan ke daftar "disingkirkan" beserta alasannya; yang skor hipotetisnya tinggi tetap ditampilkan abu-abu di daftar utama agar tidak luput.</p>
@@ -397,6 +404,11 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   const examplesFor = id => (IMG[id] || []).filter(x => x.status === 'approved');
   const F = KB.features, E = KB.entities, S = Object.fromEntries(KB.sources.map(s => [s.id, s]));
   const HARD = -5;
+  // Term language for feature and value labels (display preference only, like the theme). The KB carries label_en
+  // for every feature and value; help texts, definitions, pitfalls, notes and captions exist only in Indonesian.
+  const TERMS_KEY = 'tumtul-terms';
+  let TERMS = 'id'; try { if (localStorage.getItem(TERMS_KEY) === 'en') TERMS = 'en'; } catch (e) {}
+  const lab = o => (TERMS === 'en' && o.label_en) || o.label_id;
   document.getElementById('kbver').textContent = 'KB ' + KB.kb_version;
   document.getElementById('kbver2').textContent = 'v' + KB.kb_version;
   document.getElementById('schemaver').textContent = 'v' + KB.schema_version;
@@ -454,14 +466,14 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   let featNotice = '';
   const HIDDEN_VALUES = new Set(['not_applicable']);
   const has = c => Array.isArray(state[c]) ? state[c].length > 0 : state[c] !== undefined;
-  function labelOf(feat, v) { const x = F[feat] && F[feat].values.find(y => y.code === v); return x ? x.label_id : v; }
+  function labelOf(feat, v) { const x = F[feat] && F[feat].values.find(y => y.code === v); return x ? lab(x) : v; }
 
   // ---------- tiles
   const grid = document.getElementById('grid');
   for (const [code, spec] of Object.entries(F)) {
     const b = document.createElement('button'); b.type = 'button'; b.className = 'tile'; b.id = 'tile-' + code;
     b.setAttribute('aria-haspopup', 'dialog');
-    b.innerHTML = `<span class="ico">${svg(ICON[code] || ICON.matrix)}</span><span class="ttl">${spec.label_id}</span><span class="val"></span>` +
+    b.innerHTML = `<span class="ico">${svg(ICON[code] || ICON.matrix)}</span><span class="ttl">${lab(spec)}</span><span class="val"></span>` +
       (spec.optional ? '<span class="opt-tag">opsional</span>' : '') + `<span class="check">${CHECK}</span>`;
     b.addEventListener('click', () => openSheet(code));
     grid.appendChild(b);
@@ -474,7 +486,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       const filled = on && has(code); if (filled) n++;
       t.classList.toggle('filled', filled); t.classList.toggle('disabled', !on); t.setAttribute('aria-disabled', String(!on));
       t.querySelector('.val').textContent = !on ? blockMsg(code) : filled ? (Array.isArray(v) ? v.map(x => labelOf(code, x)).join(', ') : labelOf(code, v)) : 'Belum diisi';
-      t.setAttribute('aria-label', `${spec.label_id}: ${t.querySelector('.val').textContent}`);
+      t.setAttribute('aria-label', `${lab(spec)}: ${t.querySelector('.val').textContent}`);
     }
     document.getElementById('cnt-feat').textContent = n;
   }
@@ -514,7 +526,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   function choose(code, c) {
     if (c === null) { delete state[code]; featNotice = ''; update(); return; }
     const cf = conflictsFor(code, c);
-    featNotice = cf.map(x => `${F[x.feat].label_id}: ${labelOf(x.feat, x.val)} dikosongkan — tidak sesuai dengan ${F[code].label_id}: ${labelOf(code, c)} (${x.why}).`).join(' ');
+    featNotice = cf.map(x => `${lab(F[x.feat])}: ${labelOf(x.feat, x.val)} dikosongkan — tidak sesuai dengan ${lab(F[code])}: ${labelOf(code, c)} (${x.why}).`).join(' ');
     for (const x of cf) { if (Array.isArray(state[x.feat])) { state[x.feat] = state[x.feat].filter(y => y !== x.val); if (!state[x.feat].length) delete state[x.feat]; } else delete state[x.feat]; }
     state[code] = c; update();
   }
@@ -529,7 +541,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   };
   function mapHTML() {
     const lon = enabled('longitudinal'), L = state.longitudinal, T = state.transverse;
-    const opts = (code, cur) => F[code].values.filter(v => !HIDDEN_VALUES.has(v.code)).map(v => `<button type="button" role="radio" data-feat="${code}" data-code="${v.code}" aria-checked="${cur === v.code}">${v.label_id}</button>`).join('') +
+    const opts = (code, cur) => F[code].values.filter(v => !HIDDEN_VALUES.has(v.code)).map(v => `<button type="button" role="radio" data-feat="${code}" data-code="${v.code}" aria-checked="${cur === v.code}">${lab(v)}</button>`).join('') +
       `<button type="button" class="clear" data-feat="${code}" data-code="__clear">Tidak diketahui / ragu</button>`;
     const bands = Object.entries(LBANDS).map(([v, rs]) => rs.map(([y, h]) => `<rect class="zone" data-feat="longitudinal" data-code="${v}" x="0" y="${y}" width="160" height="${h}" fill="${L === v ? 'var(--sel)' : 'transparent'}" opacity="${L === v ? .45 : 1}"/>`).join('')).join('');
     const shapes = Object.entries(TSHAPES).map(([v, d]) => `<g class="zone" data-feat="transverse" data-code="${v}" ${T === v ? 'fill="var(--sel)" stroke="var(--sel)" stroke-width="1.5"' : 'fill="transparent" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 3"'}>${d}</g>`).join('');
@@ -596,9 +608,9 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     sheetRoot.innerHTML = `<div class="sheet-scrim" id="scrim"></div>
       <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-title">
         <div class="grab"></div>
-        <div class="sh-head"><h2 id="sh-title">${spec.label_id}</h2><button type="button" class="close" id="sh-close" aria-label="Tutup">✕</button></div>
+        <div class="sh-head"><h2 id="sh-title">${lab(spec)}</h2><button type="button" class="close" id="sh-close" aria-label="Tutup">✕</button></div>
         <div class="opts" role="${multi ? 'group' : 'radiogroup'}">
-          ${spec.values.filter(v => !HIDDEN_VALUES.has(v.code)).map(v => { const cf = conflictsFor(code, v.code); return `<button type="button" class="opt${pic(code, v.code) ? ' has-pic' : ''}" role="${multi ? 'checkbox' : 'radio'}" data-code="${v.code}" aria-checked="${multi ? (cur || []).includes(v.code) : cur === v.code}">${pic(code, v.code)}<span class="txt"><span class="l">${v.label_id}</span>${v.help_id ? `<span class="h">${v.help_id}</span>` : ''}${cf.map(x => `<span class="h conf">Akan mengosongkan ${F[x.feat].label_id}: ${labelOf(x.feat, x.val)} (${x.why})</span>`).join('')}</span></button>`; }).join('')}
+          ${spec.values.filter(v => !HIDDEN_VALUES.has(v.code)).map(v => { const cf = conflictsFor(code, v.code); return `<button type="button" class="opt${pic(code, v.code) ? ' has-pic' : ''}" role="${multi ? 'checkbox' : 'radio'}" data-code="${v.code}" aria-checked="${multi ? (cur || []).includes(v.code) : cur === v.code}">${pic(code, v.code)}<span class="txt"><span class="l">${lab(v)}</span>${v.help_id ? `<span class="h">${v.help_id}</span>` : ''}${cf.map(x => `<span class="h conf">Akan mengosongkan ${lab(F[x.feat])}: ${labelOf(x.feat, x.val)} (${x.why})</span>`).join('')}</span></button>`; }).join('')}
           <button type="button" class="opt clear" data-code="__clear"><span class="l">Tidak diketahui / ragu</span><span class="h">Kosongkan fitur ini; tidak mengubah skor.</span></button>
         </div>
         ${multi ? '<button type="button" class="multi-done" id="sh-done">Selesai</button>' : ''}
@@ -612,7 +624,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       const c = o.dataset.code;
       if (c === '__clear') { delete state[code]; featNotice = ''; update(); close(); return; }
       const cf = conflictsFor(code, c);
-      featNotice = cf.map(x => `${F[x.feat].label_id}: ${labelOf(x.feat, x.val)} dikosongkan — tidak sesuai dengan ${spec.label_id}: ${labelOf(code, c)} (${x.why}).`).join(' ');
+      featNotice = cf.map(x => `${lab(F[x.feat])}: ${labelOf(x.feat, x.val)} dikosongkan — tidak sesuai dengan ${lab(spec)}: ${labelOf(code, c)} (${x.why}).`).join(' ');
       for (const x of cf) { if (Array.isArray(state[x.feat])) { state[x.feat] = state[x.feat].filter(y => y !== x.val); if (!state[x.feat].length) delete state[x.feat]; } else delete state[x.feat]; }
       if (multi) {
         const set = new Set(state[code] || []); set.has(c) ? set.delete(c) : set.add(c);
@@ -682,8 +694,8 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     const unscored = [];
     for (const [feat, map] of Object.entries(AGG)) {
       const v = inp[feat]; if (v === undefined) continue;
-      if (v in map) { pts += map[v]; n++; parts.push(`${F[feat].label_id}: ${labelOf(feat, v)} (+${map[v]})`); }
-      else unscored.push(`${F[feat].label_id}: ${labelOf(feat, v)} (tidak diberi poin di Sumbu A)`);
+      if (v in map) { pts += map[v]; n++; parts.push(`${lab(F[feat])}: ${labelOf(feat, v)} (+${map[v]})`); }
+      else unscored.push(`${lab(F[feat])}: ${labelOf(feat, v)} (tidak diberi poin di Sumbu A)`);
     }
     if (!n) return { cls: 'none', title: 'Belum dapat dinilai', parts: [...unscored, 'Isi margin, korteks, reaksi periosteal, atau massa jaringan lunak.'] };
     parts.push(...unscored);
@@ -800,7 +812,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
         const order = [...scores].sort((a, b) => b - a);
         spread = Math.max(spread, Math.abs((order[0] - order[1]) - (top[0].total - top[1].total)) + (scores.includes(-99) ? 2 : 0));
       }
-      if (spread > 0) out.push({ code, label: spec.label_id, spread });
+      if (spread > 0) out.push({ code, label: lab(spec), spread });
     }
     return out.sort((a, b) => b.spread - a.spread).slice(0, 3);
   }
@@ -810,7 +822,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     queueMicrotask(syncHash);
     queueMicrotask(paintPractice);
     for (const code of Object.keys(DEPENDS)) if (!enabled(code) && code in state) {
-      featNotice = (featNotice ? featNotice + ' ' : '') + `${F[code].label_id}: ${labelOf(code, state[code])} dikosongkan — ${blockMsg(code).toLowerCase()}.`;
+      featNotice = (featNotice ? featNotice + ' ' : '') + `${lab(F[code])}: ${labelOf(code, state[code])} dikosongkan — ${blockMsg(code).toLowerCase()}.`;
       delete state[code];
     }
     paintTiles();
@@ -858,7 +870,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
           <p class="def">${r.e.definition_id}</p>
           <div><div class="eyebrow" style="margin-bottom:4px">Alasan per fitur</div>
             <div class="reasons">${sorted.map(x => `<div class="reason"><span class="w mono ${x.w > 0 ? 'pos' : x.w < 0 ? 'neg' : 'zero'}">${x.w > 0 ? '+' : ''}${x.w}</span>
-              <span>${x.feat === 'aturan' ? 'Aturan' : x.feat === 'prior' ? 'Prevalensi' : F[x.feat].label_id}${(x.feat === 'aturan' || x.feat === 'prior') ? '' : ': ' + labelOf(x.feat, x.v)}${x.note ? ` <span class="src">— ${x.note}</span>` : ''} <span class="src">[${srcLinks(x.src)}]</span></span></div>`).join('')}</div></div>
+              <span>${x.feat === 'aturan' ? 'Aturan' : x.feat === 'prior' ? 'Prevalensi' : lab(F[x.feat])}${(x.feat === 'aturan' || x.feat === 'prior') ? '' : ': ' + labelOf(x.feat, x.v)}${x.note ? ` <span class="src">— ${x.note}</span>` : ''} <span class="src">[${srcLinks(x.src)}]</span></span></div>`).join('')}</div></div>
           ${r.e.pitfalls_id.length ? `<div><div class="eyebrow" style="margin-bottom:4px">Jebakan</div><ul class="pitfalls">${r.e.pitfalls_id.map(p => `<li>${p}</li>`).join('')}</ul></div>` : ''}
           ${examplesFor(r.e.id).length ? `<button type="button" class="ex-btn" data-ex="${r.e.id}" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M8 9h3M8 14h3"/></svg>Lihat contoh gambar (${examplesFor(r.e.id).length})</button>` : '<p class="ex-none">Contoh gambar untuk entitas ini belum tersedia.</p>'}
           <button type="button" class="cmp-btn row-cmp" style="justify-self:start" aria-haspopup="dialog">Bandingkan dengan entitas lain</button>
@@ -880,13 +892,13 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     nearMiss.forEach(r => {
       const row = document.createElement('div'); row.className = 'row excluded';
       row.innerHTML = `<div class="row-head" style="cursor:default;opacity:.75"><span class="n mono">—</span>
-        <span class="name"><span class="en">${r.e.name_en}</span><span class="id">Disingkirkan: ${r.hard.map(h => `${F[h.feat].label_id} = ${labelOf(h.feat, h.v)}${h.note ? ` (${h.note})` : ''}`).join('; ')}</span></span>
+        <span class="name"><span class="en">${r.e.name_en}</span><span class="id">Disingkirkan: ${r.hard.map(h => `${lab(F[h.feat])} = ${labelOf(h.feat, h.v)}${h.note ? ` (${h.note})` : ''}`).join('; ')}</span></span>
         <span class="meta"><span class="score mono" title="skor tanpa hard constraint">${r.raw > 0 ? '+' : ''}${r.raw}*</span>${behaviourPill(r.e.behaviour)}</span></div>`;
       rankEl.appendChild(row);
     });
     if (nearMiss.length) { const n = document.createElement('p'); n.className = 'empty'; n.style.marginTop = '6px'; n.style.fontSize = '.8rem'; n.textContent = '* Skor yang akan dicapai tanpa fitur yang menyingkirkannya. Periksa kembali fitur tersebut bila entitas ini secara klinis dicurigai.'; rankEl.appendChild(n); }
     document.getElementById('low-list').innerHTML = live.slice(top.length).map(r => `<li><span class="mono" style="color:var(--muted)">${rankOf(r)}.</span> ${r.e.name_en} <span class="mono" style="color:var(--muted)">${r.total > 0 ? '+' : ''}${r.total}</span></li>`).join('') || '<li class="empty">—</li>';
-    document.getElementById('excl-list').innerHTML = excl.map(r => `<li>${r.e.name_en} <span style="color:var(--muted)">— ${r.hard.map(h => `${F[h.feat].label_id}: ${labelOf(h.feat, h.v)}`).join('; ')}</span></li>`).join('') || '<li class="empty">—</li>';
+    document.getElementById('excl-list').innerHTML = excl.map(r => `<li>${r.e.name_en} <span style="color:var(--muted)">— ${r.hard.map(h => `${lab(F[h.feat])}: ${labelOf(h.feat, h.v)}`).join('; ')}</span></li>`).join('') || '<li class="empty">—</li>';
     const nq = nextQuestions(inp, live);
     const nqEl = document.getElementById('nextq');
     nqEl.innerHTML = nq.length ? nq.map(q => `<button type="button" data-code="${q.code}">▸ ${q.label}</button>`).join('') + `<p class="empty" style="font-size:.82rem">Fitur yang, jika diisi, paling mengubah selisih skor di antara lima teratas. Ketuk untuk mengisi.</p>`
@@ -923,7 +935,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       const rows = [];
       if (ents.some(e => e.base_prior)) rows.push(row('Prevalensi', ents.map(e => e.base_prior || 0),
         ents.map((e, i) => `<div><b class="mono">${CMP_L[i]}</b> ${e.base_prior ? `${esc(e.base_prior_note_id || '')} [${srcLinks(e.base_prior_source_ids || [])}]` : 'umum (0)'}</div>`).join('')));
-      for (const f of Object.keys(F)) if (f in state) for (const v of (Array.isArray(state[f]) ? state[f] : [state[f]])) rows.push(claimRow(f, v, `${F[f].label_id}: ${labelOf(f, v)}`));
+      for (const f of Object.keys(F)) if (f in state) for (const v of (Array.isArray(state[f]) ? state[f] : [state[f]])) rows.push(claimRow(f, v, `${lab(F[f])}: ${labelOf(f, v)}`));
       ents.forEach((e, i) => sc[i].reasons.filter(x => x.feat === 'aturan').forEach(x => rows.push(row(`Aturan khusus (${CMP_L[i]})`, ents.map((_, j) => j === i ? x.w : null),
         `<div><b class="mono">${CMP_L[i]}</b> ${esc(x.note || x.v)} [${srcLinks(x.src)}]</div>`))));
       h += `<div class="cmp-sec" style="--n:${n}"><h3>Pada isian Anda (${filled} fitur)</h3>${head}${rows.map(r => r.html).join('')}
@@ -935,9 +947,9 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     for (const f of Object.keys(F)) {
       if (f in state && !F[f].multi) continue;
       const cur = Array.isArray(state[f]) ? state[f] : [];
-      const rows = F[f].values.filter(v => !HIDDEN_VALUES.has(v.code) && !cur.includes(v.code)).map(v => claimRow(f, v.code, v.label_id));
+      const rows = F[f].values.filter(v => !HIDDEN_VALUES.has(v.code) && !cur.includes(v.code)).map(v => claimRow(f, v.code, lab(v)));
       const shown = rows.filter(r => cmpAll || r.d >= CMP_MIN_DIFF); hiddenRows += rows.length - shown.length;
-      if (shown.length) body += `<div class="eyebrow cmp-feat">${F[f].label_id}</div>${shown.map(r => r.html).join('')}`;
+      if (shown.length) body += `<div class="eyebrow cmp-feat">${lab(F[f])}</div>${shown.map(r => r.html).join('')}`;
     }
     h += `<div class="cmp-sec" style="--n:${n}"><h3>${filled ? 'Nilai lain yang membedakan' : 'Nilai fitur yang membedakan'}</h3>
       <p class="cmp-note">${filled ? 'Fitur yang belum diisi: nilai' : 'Nilai'} yang bobotnya ${cmpAll ? 'tercatat untuk entitas ini' : `berselisih ${CMP_MIN_DIFF} poin atau lebih`}. Ini isi basis pengetahuan, bukan temuan pada kasus.</p>
@@ -1107,7 +1119,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     let ans = '';
     if (prac.revealed) {
       const v = pracVerdict();
-      const res = v.excluded ? `Dengan isian Anda, entitas ini <b>disingkirkan</b> oleh ${v.r.hard.map(h => `${F[h.feat].label_id} = ${labelOf(h.feat, h.v)}`).join('; ')}.`
+      const res = v.excluded ? `Dengan isian Anda, entitas ini <b>disingkirkan</b> oleh ${v.r.hard.map(h => `${lab(F[h.feat])} = ${labelOf(h.feat, h.v)}`).join('; ')}.`
         : `Dengan isian Anda, entitas ini berada di <b>peringkat ${v.rk}</b>${v.ties ? ` (seri dengan ${v.ties} entitas lain)` : ''} dari ${v.n} yang kompatibel, skor ${v.r.total > 0 ? '+' : ''}${v.r.total}.`;
       const down = v.r.reasons.filter(x => x.w < 0 && x.feat !== 'prior').sort((a, b) => a.w - b.w);
       const cmpWith = v.top && v.top.e.id !== id ? v.top.e : null;
@@ -1116,7 +1128,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
           <span><span class="nm">${esc(e.name_en)}</span> ${behaviourPill(e.behaviour)}<br><span class="prac-tip">${esc(e.name_id)}</span></span>
           <p class="prac-tip">${esc(rec.caption_id)}</p>
           <p class="res">${res}</p>
-          ${down.length ? `<div><span class="eyebrow">Isian yang menurunkan skornya</span><ul class="pitfalls">${down.map(x => `<li><span class="mono">${x.w}</span> ${x.feat === 'aturan' ? 'Aturan' : `${F[x.feat].label_id}: ${labelOf(x.feat, x.v)}`}${x.note ? ` — ${esc(x.note)}` : ''}</li>`).join('')}</ul></div>` : ''}
+          ${down.length ? `<div><span class="eyebrow">Isian yang menurunkan skornya</span><ul class="pitfalls">${down.map(x => `<li><span class="mono">${x.w}</span> ${x.feat === 'aturan' ? 'Aturan' : `${lab(F[x.feat])}: ${labelOf(x.feat, x.v)}`}${x.note ? ` — ${esc(x.note)}` : ''}</li>`).join('')}</ul></div>` : ''}
           <p class="prac-tip">Periksa kembali isian tersebut pada gambar: apakah memang tampak demikian? Satu gambar tidak mewakili seluruh spektrum entitas.</p>
           <div class="att">Sumber: <a href="${esc(rec.source_url)}" target="_blank" rel="noopener">${esc(rec.source_title)}</a> · ${credit}</div>
           <div class="prac-acts">${cmpWith ? `<button type="button" class="btn" id="prac-cmp">Bandingkan dengan peringkat 1 (${esc(cmpWith.name_en)})</button>` : ''}<button type="button" class="btn" id="prac-ex">Contoh gambar lain entitas ini</button></div>
@@ -1155,6 +1167,19 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     document.getElementById('sh-close').addEventListener('click', close);
     document.getElementById('sh-close').focus();
   }
+
+  // ---------- term language toggle
+  const termBtns = document.querySelectorAll('[data-terms-opt]');
+  function applyTerms() {
+    termBtns.forEach(b => b.setAttribute('aria-checked', String(b.dataset.termsOpt === TERMS)));
+    for (const [code, spec] of Object.entries(F)) document.querySelector('#tile-' + code + ' .ttl').textContent = lab(spec);
+  }
+  termBtns.forEach(b => b.addEventListener('click', () => {
+    TERMS = b.dataset.termsOpt;
+    try { TERMS === 'en' ? localStorage.setItem(TERMS_KEY, 'en') : localStorage.removeItem(TERMS_KEY); } catch (e) {}
+    applyTerms(); update();
+  }));
+  applyTerms();
 
   // ---------- navigation
   const STEPS = { 'st-feat': 'pane-feat', 'st-a': 'pane-a', 'st-b': 'pane-b' };

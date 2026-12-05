@@ -79,6 +79,12 @@ opens the same entries; opened directly over http(s), "Salin tautan" copies that
 only, never patient data. Any change to the order or number of features or values in `data/features.json` breaks old
 codes: bump the prefix (`TT2-`) when that happens.
 
+Term language (since 2026-12-05): an **ID / EN** switch in the header shows feature and value labels from
+`label_en` instead of `label_id` everywhere they appear (tiles, pickers, location map, Sumbu A, reasons, excluded
+lists, comparison, practice answer, notices). Help texts, definitions, pitfalls, weight notes, captions, the findings
+sentence and the UI wording stay Indonesian: they exist only in Indonesian and translating them would be new KB
+content. Stored per device like the theme (`tumtul-terms`). Code: `lab()`, `applyTerms()` in `web/template.html`.
+
 Practice mode (since 2026-12-05): "Latihan" in the bottom nav shows one approved example image (`data/images.json`)
 with its entity, caption and file title hidden (author, repository and licence stay visible under the image). The
 reader fills in the features as usual and opens the answer: entity, caption, full attribution, and where the reader's
