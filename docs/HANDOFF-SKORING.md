@@ -34,8 +34,8 @@ apa adanya.
 | Benda | Lokasi | Keadaan |
 |---|---|---|
 | Repo | https://github.com/harmenreza/TumTul (PR #1 dan #2 digabung; PR #3 memuat skema v1.2.0, validator, dan dokumen ini) | KB 0.6.4 |
-| Prototipe publik | https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (slug `68353c8b-eab6-4b88-b328-135642ca0238`, publik) | versi artifact 20, KB 0.6.4 |
-| Matriks skor | https://claude.ai/artifact/Do4A9wGh2uZFZzU9UxN8yv (slug `679bd2cb-b6e3-4dc5-a635-9ee1979562f9`, pribadi) | versi 6, KB 0.6.4 |
+| Prototipe publik | https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (slug `68353c8b-eab6-4b88-b328-135642ca0238`, publik) | versi artifact 24 (2026-12-05: perbaikan UI, tata letak desktop, kode kasus, perbandingan entitas, mode latihan, istilah ID/EN), KB 0.6.4 |
+| Matriks skor | https://claude.ai/artifact/Do4A9wGh2uZFZzU9UxN8yv (slug `679bd2cb-b6e3-4dc5-a635-9ee1979562f9`, pribadi) | versi 7 (2026-12-05: judul versi KB/skema), KB 0.6.4 |
 | Papan alur skor | https://claude.ai/artifact/DajnwWgBN7vsYrBBA2SKqF (slug `65e39472-dfa7-4d0c-a96a-de524e17838e`) | digambar tangan; tidak berubah |
 | Proyek claude.ai | dokumen proyek ini | data, tools, docs, dan `web/index.html` di KB 0.6.4 |
 
@@ -124,7 +124,10 @@ proyek.
 4. **Opsi skema untuk spondilitis TB**: penyempitan diskus, keterlibatan segmen berurutan, dan massa paraspinal
    berkalsifikasi adalah ciri kunci menurut S-36, S-37, S-38, dan tidak ada dalam skema fitur. Pengamatan saja.
 5. **Lisensi dua poster EPOS**: perlu dipastikan di halaman posternya sebelum didaftarkan.
-6. Yang lama dan masih terbuka: langkah UI no. 2 di `docs/HANDOFF-UI.md`; keputusan pada proposal validasi praktik.
+6. **Mode latihan — sudah diputuskan pemilik (2026-12-05), jangan ditanyakan lagi:** judul berkas dan tautan sumber
+   tetap disembunyikan sampai jawaban dibuka; tidak ada penilaian per fitur (tidak menambah pembacaan rujukan ke
+   `data/images.json`); tidak ada tombol gambar tambahan di dalam pemilih fitur di ponsel.
+7. Yang lama dan masih terbuka: langkah UI no. 2 di `docs/HANDOFF-UI.md`; keputusan pada proposal validasi praktik.
 
 ## 7. Celah sumber yang tersisa
 

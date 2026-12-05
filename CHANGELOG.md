@@ -5,6 +5,95 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Added (2026-12-05) — design mockup of a redrawn input screen (exploration only; prototype, KB and scoring untouched)
+- `design/mockup_input.html` (built by `tools/build_mockup.py` from `design/mockup_input_template.html`): one schematic
+  radiograph of a long bone that redraws from the entries (location, density, Lodwick margin, cortex, periosteal
+  reaction, matrix, soft-tissue mass, size, multiplicity; physis follows the age group), labelled "skema dari isian
+  Anda · bukan gambar pasien". Tapping the bone places the lesion; tapping the lesion, the cortex beside it or the
+  outside of the cortex opens that feature. Under it, an editor for one feature at a time and the findings sentence
+  with tappable blanks. Reading-room dark palette. Input only: no scoring, long bone only, margin rule only.
+- Published as a private artifact "TumTul mockup isian" (https://claude.ai/artifact/6BeCGsQBrdJVTmWjVVa8NU) for the
+  owner to compare with the prototype. No decision yet on adopting it.
+
+### Added (2026-12-05) — ID / EN term toggle (web prototype UI only; KB, weights, scoring and schema unchanged)
+- Header switch **ID / EN** next to the theme switch: feature and value labels use `label_en` (present for all 13
+  features and 64 values) instead of `label_id` in tiles, pickers, the location map, Sumbu A, reasons per feature,
+  excluded lists, conflict and clearing notices, next-question hints, the comparison sheet and the practice answer.
+  All 23 places that read `label_id` now go through one helper, `lab()`.
+- Stays Indonesian (no English in the KB): help texts, entity definitions, pitfalls, weight and rule notes, image
+  captions, the findings sentence ("Deskripsi temuan") and the UI wording. Entity names already show English and
+  Indonesian.
+- Display preference only, stored on the device (`tumtul-terms`), like the theme.
+- Checked: labels switch in every view listed and persist across reload; no sideways overflow at 360/400/1366 px;
+  scoring parity 0 mismatches; earlier UI tests (fixes, case code, comparison, practice) pass. Published 2026-12-05 as prototype artifact version 24 (public).
+
+### Added (2026-12-05) — practice mode "Latihan" (web prototype UI only; KB, weights, scoring, schema and images unchanged)
+- New bottom-nav item **Latihan**: an approved example image is shown with the entity hidden (caption, file title and
+  source link held back until the answer; author, repository, licence and changes shown with the image). The reader
+  fills in features on the usual tiles; Sumbu A and B stay available. "Lihat jawaban" (enabled after one feature)
+  shows the entity, caption, full attribution and the entity's rank under the reader's own entries (ties named), or
+  the entry that excludes it; the entries that lowered its score with their notes; buttons to compare with the
+  top-ranked entity and to open the entity's other example images. "Lewati" and "Gambar berikutnya" draw from a
+  shuffled pool of all 66 images without repeats. Tap the image to enlarge it.
+- Session tally (opened, rank 1, top 3, excluded) is kept in the page only and labelled as personal practice, not an
+  accuracy measure. Entries made before starting practice are restored by "Keluar latihan".
+- Not graded: the images have no coded reference reading.
+- Owner decisions (2026-12-05): (1) file title and source link stay hidden until the answer is revealed (author,
+  repository, licence and changes are always shown with the image); (2) no feature-by-feature grading, so no coded
+  reference reading is to be added to `data/images.json`; (3) no extra image button inside the feature picker on phones.
+- Checked: every one of the 66 images loads in practice; the answer stays hidden until revealed; the verdict agrees with
+  Sumbu B; restore on exit; scoring parity 0 mismatches; no console errors at 400 px and 1366 px. Published 2026-12-05 as prototype artifact version 23 (public).
+
+### Added (2026-12-05) — entity comparison (web prototype UI only; KB, weights, scoring and schema unchanged)
+- **"Bandingkan entitas"**: a button on the Sumbu B panel and one inside each ranked entity open a sheet comparing two
+  or three entities (A/B/C). Section 1, the reader's entries: one row per entered value plus prior and fired rules,
+  one weight column per entity, score per column ("disingkirkan" when a −5 applies; −5 cells are framed); rows whose
+  weights differ are emphasised; tapping a row shows each entity's note and source codes. Section 2: for features not
+  yet entered, the values whose weights differ by ≥ 2 between the chosen entities, with a toggle for all values.
+  Then the special rules that did not fire, and each entity's pitfalls. Entities are picked from a list ordered by
+  current score (compatible, then excluded), so an excluded entity can be compared to see what excludes it. With no
+  entries the sheet is a teaching view of discriminating values. Defaults to the top two compatible entities.
+- Read-only: rows come from `feature_weights` as `score()` reads them; a value with no claim shows "·" and counts 0.
+- Checked: each column's rows add up to that entity's score in Sumbu B; scoring parity 0 mismatches on 3000 random
+  inputs; no console errors or sideways overflow at 400 px and 1366 px; keyboard focus stays in the sheet.
+  Published 2026-12-05 as prototype artifact version 22 (public).
+
+### Added / Changed (2026-12-05) — web prototype UI and build only (KB, weights, scoring and schema unchanged)
+- **One place for the version strings.** New `KB_VERSION` file (0.6.4) and `tools/kbversion.py`; `build_web.py` no
+  longer hard-codes "0.6.4", and the About page and the scoring-matrix header read the KB and schema versions at build
+  time. The matrix header had still said "knowledge base v0.6.0 · schema v1.1.0"; it now says v0.6.4 / v1.2.0.
+- **Page declares its encoding.** `web/template.html` had no `<!DOCTYPE>` and no `<meta charset>`: served without a
+  UTF-8 header it showed "Â·" for "·" and rendered in quirks mode. Added doctype, `lang="id"`, charset and viewport.
+- **Desktop layout** (≥ 1024 px): two columns, feature tiles on the left (sticky, scrolls on its own), the findings
+  sentence, Sumbu A and Sumbu B on the right; the step tabs are hidden there. Sheets are centred at 640 px wide.
+  Phone layout unchanged.
+- **Case code / shareable link.** "Bagikan" opens a sheet with a code of the current entries (e.g. `TT1-1-011124141--`),
+  a copy button for the code (and for a link when the page is opened directly over http/https), and a field to open a received code. The address keeps
+  `#<code>` (a plain hash, the only form a claude.ai artifact link carries) in step with the entries, and a link with a
+  code opens with those entries filled in. Codes with `.` for empty features are still accepted.
+- Sumbu A now lists entered values that carry no Axis A points (cortex saucerization, periosteal "present, pattern
+  unclear") as "tidak diberi poin di Sumbu A" instead of leaving them out silently. Points are unchanged.
+- "Fitur yang paling mengubah peringkat" no longer tries the hidden `not_applicable` values when ranking features.
+- Changing the bone from inside the location map returns to the map after the bone is picked.
+- Theme buttons 40×36 px (44×44 px on touch screens; were 32×28). Feature-tab tool row wraps on phones.
+- Checked: `validate_kb.py` OK; `score_smoke.py` 20/20; JS/Python scoring parity 0 mismatches on 3000 random inputs;
+  case code round trip (link reload, paste, multi-value flags, invalid code refused); no console errors at 400 px and
+  1366 px. Published 2026-12-05: prototype artifact version 21 (public), scoring matrix version 7.
+
+### Fixed (2026-12-05) — web prototype UI only (KB, weights, scoring and schema unchanged)
+- Sumbu B rows did not collapse: `.row-body { display: grid }` overrode the `hidden` attribute, so every row in the
+  top list stayed open and tapping the header only toggled `aria-expanded`. Added `.row-body[hidden] { display: none }`.
+- With no feature entered, Sumbu B still listed about ten entities ranked by prior alone ("1 seri: Aneurysmal bone
+  cyst") under the "Belum ada fitur yang diisi" message. The ranked list, near-misses, lower list, excluded list and
+  next-question hints are now empty until at least one feature is entered.
+- A dependent value cleared by the UI rules (longitudinal position when the bone is not a long bone; Lodwick margin
+  when density is sclerotic or the lesion is on the surface) now shows a notice instead of disappearing silently.
+- Bottom sheets (feature picker, location map, image gallery) now keep keyboard focus inside while open (`aria-modal`).
+- About page said "Skema data v1.1.0"; corrected to v1.2.0.
+- Checked: `validate_kb.py` OK; `score_smoke.py` 20/20; JS `score()` from `web/template.html` matches
+  `tools/score_smoke.py` on 3000 random inputs × 37 entities (0 mismatches); no console errors at 400 px and 1280 px.
+  `web/index.html` rebuilt and published with the entry below (artifact version 21).
+
 ### Changed (2026-11-22) — KB 0.6.1, sources only (owner-approved; every weight, rule and prior identical to 0.6.0)
 - **Chondromyxoid fibroma re-cited from S-06 to S-18** (proposal A below, approved by the owner on 2026-11-22).
   `data/entities/chondromyxoid_fibroma.json`: S-06 removed from the 44 claims that cited it and from the entity's
