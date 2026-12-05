@@ -15,7 +15,7 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
   Indonesian.
 - Display preference only, stored on the device (`tumtul-terms`), like the theme.
 - Checked: labels switch in every view listed and persist across reload; no sideways overflow at 360/400/1366 px;
-  scoring parity 0 mismatches; earlier UI tests (fixes, case code, comparison, practice) pass. Not yet published.
+  scoring parity 0 mismatches; earlier UI tests (fixes, case code, comparison, practice) pass. Published 2026-12-05 as prototype artifact version 24 (public).
 
 ### Added (2026-12-05) — practice mode "Latihan" (web prototype UI only; KB, weights, scoring, schema and images unchanged)
 - New bottom-nav item **Latihan**: an approved example image is shown with the entity hidden (caption, file title and
