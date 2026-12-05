@@ -18,7 +18,7 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 - Not graded: the images have no coded reference reading. A coded reading per image (owner-approved, in
   `data/images.json`) would allow feature-by-feature feedback; not done.
 - Checked: every one of the 66 images loads in practice; the answer stays hidden until revealed; the verdict agrees with
-  Sumbu B; restore on exit; scoring parity 0 mismatches; no console errors at 400 px and 1366 px. Not yet published.
+  Sumbu B; restore on exit; scoring parity 0 mismatches; no console errors at 400 px and 1366 px. Published 2026-12-05 as prototype artifact version 23 (public).
 
 ### Added (2026-12-05) — entity comparison (web prototype UI only; KB, weights, scoring and schema unchanged)
 - **"Bandingkan entitas"**: a button on the Sumbu B panel and one inside each ranked entity open a sheet comparing two
