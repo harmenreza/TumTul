@@ -124,7 +124,10 @@ proyek.
 4. **Opsi skema untuk spondilitis TB**: penyempitan diskus, keterlibatan segmen berurutan, dan massa paraspinal
    berkalsifikasi adalah ciri kunci menurut S-36, S-37, S-38, dan tidak ada dalam skema fitur. Pengamatan saja.
 5. **Lisensi dua poster EPOS**: perlu dipastikan di halaman posternya sebelum didaftarkan.
-6. Yang lama dan masih terbuka: langkah UI no. 2 di `docs/HANDOFF-UI.md`; keputusan pada proposal validasi praktik.
+6. **Mode latihan — sudah diputuskan pemilik (2026-12-05), jangan ditanyakan lagi:** judul berkas dan tautan sumber
+   tetap disembunyikan sampai jawaban dibuka; tidak ada penilaian per fitur (tidak menambah pembacaan rujukan ke
+   `data/images.json`); tidak ada tombol gambar tambahan di dalam pemilih fitur di ponsel.
+7. Yang lama dan masih terbuka: langkah UI no. 2 di `docs/HANDOFF-UI.md`; keputusan pada proposal validasi praktik.
 
 ## 7. Celah sumber yang tersisa
 

@@ -15,8 +15,10 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
   shuffled pool of all 66 images without repeats. Tap the image to enlarge it.
 - Session tally (opened, rank 1, top 3, excluded) is kept in the page only and labelled as personal practice, not an
   accuracy measure. Entries made before starting practice are restored by "Keluar latihan".
-- Not graded: the images have no coded reference reading. A coded reading per image (owner-approved, in
-  `data/images.json`) would allow feature-by-feature feedback; not done.
+- Not graded: the images have no coded reference reading.
+- Owner decisions (2026-12-05): (1) file title and source link stay hidden until the answer is revealed (author,
+  repository, licence and changes are always shown with the image); (2) no feature-by-feature grading, so no coded
+  reference reading is to be added to `data/images.json`; (3) no extra image button inside the feature picker on phones.
 - Checked: every one of the 66 images loads in practice; the answer stays hidden until revealed; the verdict agrees with
   Sumbu B; restore on exit; scoring parity 0 mismatches; no console errors at 400 px and 1366 px. Published 2026-12-05 as prototype artifact version 23 (public).
 

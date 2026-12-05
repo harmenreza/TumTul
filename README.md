@@ -85,7 +85,8 @@ reader fills in the features as usual and opens the answer: entity, caption, ful
 own entries rank that entity (or which entry excludes it), with the entries that lowered its score and a shortcut to
 compare it with the top-ranked entity. Images are drawn without repeats until all 66 have been shown. The images have
 no coded reference reading, so the reading is not graded; the session tally (opened / rank 1 / top 3 / excluded) lives
-only in the page and is not an accuracy measure. Entries made before practice are restored on exit. Code: `prac*`
+only in the page and is not an accuracy measure. Owner decisions (2026-12-05): file title and source link stay
+hidden until the answer; no per-feature grading; no extra image button inside the picker. Entries made before practice are restored on exit. Code: `prac*`
 functions and `openViewer()` in `web/template.html`.
 
 Entity comparison (since 2026-12-05): "Bandingkan entitas" on Sumbu B (and a button inside each ranked entity) opens a
