@@ -844,22 +844,22 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   }
 
   // ---------- case code (feature choices only; no patient data). Format "TT1-" + one character per feature in
-  // data/features.json order: "." = empty; single-value feature = base-36 index of the value; multi-value feature =
+  // data/features.json order: "-" = empty ("." accepted from older codes); single-value feature = base-36 index of the value; multi-value feature =
   // base-36 bitmask. A code is refused if the feature list has changed length since it was made.
   const FEATS = Object.keys(F);
   function encodeCase(s) {
     return 'TT1-' + FEATS.map(f => {
       const vals = F[f].values.map(v => v.code), v = s[f];
-      if (v === undefined) return '.';
+      if (v === undefined) return '-';
       if (Array.isArray(v)) return v.reduce((m, x) => m | (1 << vals.indexOf(x)), 0).toString(36);
       return vals.indexOf(v).toString(36);
     }).join('');
   }
   function decodeCase(code) {
-    const m = /^TT1-([0-9a-z.]+)$/i.exec(String(code).trim()); if (!m || m[1].length !== FEATS.length) return null;
+    const m = /^TT1-([0-9a-z.\-]+)$/i.exec(String(code).trim()); if (!m || m[1].length !== FEATS.length) return null;
     const out = {};
     for (const [i, ch] of [...m[1].toLowerCase()].entries()) {
-      if (ch === '.') continue;
+      if (ch === '.' || ch === '-') continue;
       const f = FEATS[i], vals = F[f].values.map(v => v.code), n = parseInt(ch, 36);
       if (F[f].multi) { const sel = vals.filter((_, j) => n & (1 << j)); if (sel.length) out[f] = sel; }
       else if (vals[n] !== undefined) out[f] = vals[n]; else return null;
@@ -867,15 +867,22 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     return out;
   }
   function loadCase(obj) { for (const k in state) delete state[k]; featNotice = ''; Object.assign(state, obj); update(); }
-  const canLink = /^https?:$/.test(location.protocol);
+  // The code is kept in the address as a plain #name (the only hash form a claude.ai artifact link carries).
+  // Opened directly over http(s), "Salin tautan" copies that address; inside a frame (claude.ai), the host's own
+  // Share > Copy link carries the hash instead, so the button is not offered there.
+  let topLevel = false; try { topLevel = window.top === window; } catch (e) {}
+  const canLink = topLevel && /^https?:$/.test(location.protocol);
+  const hashCode = () => { const h = decodeURIComponent(location.hash.replace(/^#(k=)?/, '')); return /^TT1-/i.test(h) ? h : null; };
   function syncHash() {
-    if (!canLink) return;
-    const h = Object.keys(state).length ? '#k=' + encodeCase(state) : ' ';
-    try { history.replaceState(null, '', h === ' ' ? location.pathname + location.search : h); } catch (e) {}
+    try {
+      if (Object.keys(state).length) { const h = '#' + encodeCase(state); if (location.hash !== h) location.replace(h); }
+      else if (hashCode()) history.replaceState(null, '', location.pathname + location.search);
+    } catch (e) {}
   }
+  window.addEventListener('hashchange', () => { const c = hashCode(); if (c && c !== encodeCase(state)) { const obj = decodeCase(c); if (obj) loadCase(obj); } });
   function openShare() {
     lastFocus = document.activeElement;
-    const code = encodeCase(state), link = canLink ? location.origin + location.pathname + location.search + '#k=' + code : '';
+    const code = encodeCase(state), link = canLink ? location.origin + location.pathname + location.search + '#' + code : '';
     sheetRoot.innerHTML = `<div class="sheet-scrim" id="scrim"></div>
       <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-title">
         <div class="grab"></div>
@@ -884,7 +891,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
           <span class="eyebrow">Kode kasus · ${Object.keys(state).length} fitur</span>
           <div class="share-code" id="sh-code">${code}</div>
           <div class="share-row"><button type="button" class="btn" id="sh-copy-code">Salin kode</button>${link ? '<button type="button" class="btn" id="sh-copy-link">Salin tautan</button>' : ''}<span class="share-note" id="sh-status" role="status"></span></div>
-          <p class="share-note">Kode hanya memuat pilihan fitur, bukan data pasien. Penerima menempelkannya di bawah ini untuk membuka isian yang sama.</p>
+          <p class="share-note">Kode hanya memuat pilihan fitur, bukan data pasien. Penerima menempelkannya di bawah ini untuk membuka isian yang sama.${canLink ? '' : ' Di claude.ai, tautan dari menu Share ikut membawa kode ini.'}</p>
           <span class="eyebrow" style="margin-top:8px">Buka kode</span>
           <div class="share-row"><input id="sh-in" placeholder="TT1-…" aria-label="Kode kasus" autocomplete="off" spellcheck="false"><button type="button" class="btn" id="sh-apply">Terapkan</button></div>
           <p class="share-note" id="sh-err" role="alert"></p>
@@ -939,7 +946,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     window.scrollTo({ top: 0 });
   });
 
-  { const m = /[#&]k=([^&]+)/.exec(location.hash), obj = m && decodeCase(decodeURIComponent(m[1])); if (obj) Object.assign(state, obj); }
+  { const c = hashCode(), obj = c && decodeCase(c); if (obj) Object.assign(state, obj); }
   update();   // opens empty unless the address carries a case code; "Contoh" loads the illustrative case
 })();
 </script>

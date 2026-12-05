@@ -73,8 +73,9 @@ Layout (since 2026-12-05): phone-first with the Fitur / Sumbu A / Sumbu B tabs; 
 way to two columns (feature tiles left, findings sentence, Sumbu A and Sumbu B right) so results update beside the input.
 
 Case code (since 2026-12-05): "Bagikan" shows a short code of the current feature choices (`TT1-` + one character per
-feature in `data/features.json` order) that another reader pastes to open the same entries; when the page is served
-over http(s) the code is also kept in the address (`#k=…`) so the link itself can be shared. It holds feature choices
+feature in `data/features.json` order, `-` for an empty feature) that another reader pastes to open the same entries; when the page is served
+the code is also kept in the address as a plain hash (`#TT1-…`), so on claude.ai the Share menu's Copy link
+opens the same entries; opened directly over http(s), "Salin tautan" copies that address. It holds feature choices
 only, never patient data. Any change to the order or number of features or values in `data/features.json` breaks old
 codes: bump the prefix (`TT2-`) when that happens.
 

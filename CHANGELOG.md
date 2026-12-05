@@ -14,9 +14,10 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 - **Desktop layout** (≥ 1024 px): two columns, feature tiles on the left (sticky, scrolls on its own), the findings
   sentence, Sumbu A and Sumbu B on the right; the step tabs are hidden there. Sheets are centred at 640 px wide.
   Phone layout unchanged.
-- **Case code / shareable link.** "Bagikan" opens a sheet with a code of the current entries (e.g. `TT1-1.011124141..`),
-  copy buttons for the code and (over http/https) a link, and a field to open a received code. Over http/https the
-  address keeps `#k=<code>` in step with the entries and a link with a code opens with those entries filled in.
+- **Case code / shareable link.** "Bagikan" opens a sheet with a code of the current entries (e.g. `TT1-1-011124141--`),
+  a copy button for the code (and for a link when the page is opened directly over http/https), and a field to open a received code. The address keeps
+  `#<code>` (a plain hash, the only form a claude.ai artifact link carries) in step with the entries, and a link with a
+  code opens with those entries filled in. Codes with `.` for empty features are still accepted.
 - Sumbu A now lists entered values that carry no Axis A points (cortex saucerization, periosteal "present, pattern
   unclear") as "tidak diberi poin di Sumbu A" instead of leaving them out silently. Points are unchanged.
 - "Fitur yang paling mengubah peringkat" no longer tries the hidden `not_applicable` values when ranking features.
