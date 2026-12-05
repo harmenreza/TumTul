@@ -105,7 +105,10 @@ print(json.dumps(stats))
 
 html = TPL.read_text(encoding="utf-8").replace(
     "/*DATA*/", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
-for k in ("entities", "cols", "claims", "hard", "rules"):
-    html = html.replace("{{%s}}" % k, str(stats[k]))
+from kbversion import kb_version, schema_version
+for k, v in {**{k: stats[k] for k in ("entities", "cols", "claims", "hard", "rules")},
+             "kb_version": kb_version(), "schema_version": schema_version()}.items():
+    html = html.replace("{{%s}}" % k, str(v))
+assert "{{" not in html.replace("{{%", ""), "unfilled placeholder in matrix template"
 OUT.write_text(html, encoding="utf-8")
 print(f"wrote {OUT} ({len(html)} bytes)")

@@ -1,3 +1,7 @@
+<!DOCTYPE html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TumTul</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
@@ -56,8 +60,9 @@ p { margin: 0; } button { font: inherit; color: inherit; }
 header.top { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-block: 14px 8px; }
 header .right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
 .theme { display: inline-flex; gap: 2px; padding: 2px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
-.theme button { border: 0; background: none; color: var(--muted); width: 32px; height: 28px; border-radius: 7px; display: grid; place-items: center; cursor: pointer; }
-.theme button svg { width: 16px; height: 16px; }
+.theme button { border: 0; background: none; color: var(--muted); width: 40px; height: 36px; border-radius: 7px; display: grid; place-items: center; cursor: pointer; }
+.theme button svg { width: 18px; height: 18px; }
+@media (pointer: coarse) { .theme button { width: 44px; height: 44px; } }
 .theme button[aria-checked="true"] { background: var(--surface-2); color: var(--fg); }
 header .ver { color: var(--muted); font-size: .78rem; }
 h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font-weight: 400; color: var(--muted); letter-spacing: .02em; margin-top: 2px; }
@@ -73,8 +78,8 @@ h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font
 .seg [aria-selected="true"] .count { background: rgba(255,255,255,.25); color: inherit; }
 
 /* feature tiles */
-.tools { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
-.tools .hint { font-size: .84rem; color: var(--muted); }
+.tools { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+.tools .hint { font-size: .84rem; color: var(--muted); flex: 1 1 200px; }
 .btn { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 12px; cursor: pointer; font-size: .86rem; }
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
 @media (min-width: 560px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -148,6 +153,12 @@ h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font
 .maphead { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
 .sheet .multi-done { margin-top: 4px; align-self: flex-end; background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 8px; padding: 9px 16px; font-weight: 500; cursor: pointer; }
 
+/* share sheet */
+.share-code { font-family: var(--font-mono); font-size: 1.15rem; letter-spacing: .06em; padding: 10px 12px; border-radius: 8px; background: var(--surface-2); user-select: all; word-break: break-all; }
+.share-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.share-row input { flex: 1; min-width: 10ch; font: inherit; font-family: var(--font-mono); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--fg); }
+.share-note { font-size: .8rem; color: var(--muted); }
+
 /* results */
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; min-width: 0; }
 .stack { display: flex; flex-direction: column; gap: 12px; }
@@ -220,7 +231,20 @@ nav.bottom .inner { max-width: 980px; margin: 0 auto; display: grid; grid-templa
 nav.bottom button { border: 0; background: none; color: var(--muted); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: .74rem; cursor: pointer; }
 nav.bottom button svg { width: 22px; height: 22px; }
 nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600; }
-@media (prefers-reduced-motion: no-preference) { .bar i { transition: width .25s ease; } .sheet { animation: up .18s ease-out; } @keyframes up { from { transform: translateY(24px); opacity: .6 } to { transform: none; opacity: 1 } } }
+/* Desktop (>= 1024 px): features on the left, Sumbu A and B side by side on the right; the step tabs are not needed. */
+@media (min-width: 1024px) {
+  .wrap { max-width: 1320px; }
+  #view-work { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 20px; align-items: start; }
+  #view-work .seg { display: none; }
+  #view-work > [role="tabpanel"][hidden] { display: block; }
+  #pane-feat { grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 12px; max-height: calc(100vh - var(--nav-h) - 24px); overflow: auto; padding: 2px 6px 12px 2px; }
+  #pane-feat .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #pane-a, #pane-b { grid-column: 2; }
+  #pane-a { margin-bottom: 12px; }
+  #pane-b .eksp { display: none; }
+  .sheet { left: 50%; right: auto; width: min(640px, 100vw); transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: no-preference) { .bar i { transition: width .25s ease; } .sheet { animation: up .18s ease-out; } @keyframes up { from { translate: 0 24px; opacity: .6 } to { translate: 0 0; opacity: 1 } } }
 </style>
 
 <div class="wrap">
@@ -249,7 +273,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     <div id="pane-feat" role="tabpanel">
       <div class="tools">
         <span class="hint">Ketuk kotak untuk memilih. Bertanda centang = sudah diisi.</span>
-        <span style="display:flex;gap:6px"><button type="button" class="btn" id="btn-example">Contoh</button><button type="button" class="btn" id="btn-reset">Kosongkan</button></span>
+        <span style="display:flex;gap:6px"><button type="button" class="btn" id="btn-example">Contoh</button><button type="button" class="btn" id="btn-share" aria-haspopup="dialog">Bagikan</button><button type="button" class="btn" id="btn-reset">Kosongkan</button></span>
       </div>
       <p class="notice info" id="feat-notice" role="status" hidden></p>
       <div class="grid" id="grid"></div>
@@ -301,7 +325,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       <p>Contoh gambar di Sumbu B berasal dari Wikimedia Commons dan gambar artikel akses terbuka di PubMed Central, hanya yang berlisensi CC0, domain publik, CC BY, atau CC BY-SA; sumber, penulis, lisensi, dan perubahan (diperkecil, dipotong ke panel radiograf) dicantumkan di bawah setiap gambar. Gambar adalah radiograf pra-terapi yang dipilih dan disetujui pemilik aplikasi sebagai contoh tipikal, minimal 500 px; keterangan ditulis dengan kata-kata sendiri. Gambar tidak dianalisis oleh aplikasi.</p>
       <p>Pilihan tampilan (sistem, terang, gelap) disimpan hanya di perangkat ini sebagai preferensi tampilan; tidak ada data pasien yang disimpan.</p>
       <p>Bobot diturunkan dari sumber di tab Sumber dan sedang dalam tinjauan klinis. Prototipe untuk memvalidasi logika sebelum aplikasi Android.</p>
-      <p class="eyebrow">Basis pengetahuan <span class="mono" id="kbver2"></span> · Skema data v1.2.0</p>
+      <p class="eyebrow">Basis pengetahuan <span class="mono" id="kbver2"></span> · Skema data <span class="mono" id="schemaver"></span></p>
     </div>
   </section>
   <div class="nav-spacer" aria-hidden="true"></div>
@@ -327,6 +351,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   const HARD = -5;
   document.getElementById('kbver').textContent = 'KB ' + KB.kb_version;
   document.getElementById('kbver2').textContent = 'v' + KB.kb_version;
+  document.getElementById('schemaver').textContent = 'v' + KB.schema_version;
 
   const EXAMPLE = { age_group: '10-19_open', bone_class: 'long_bone', longitudinal: 'metaphysis', transverse: 'eccentric', density: 'mixed',
     margin_lodwick: 'IC', cortex: 'destruction', soft_tissue_mass: 'present', periosteal: 'spiculated', matrix: 'osteoid' };
@@ -490,7 +515,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     const onKey = e => { if (e.key === 'Escape') close(); };
     const paint = (focusSel) => { body.innerHTML = mapHTML(); if (focusSel) { const el = body.querySelector(focusSel); if (el) el.focus(); } };
     body.addEventListener('click', e => {
-      if (e.target.closest('#map-bone')) { const back = lastFocus; close(); lastFocus = back; openSheet('bone_class'); return; }
+      if (e.target.closest('#map-bone')) { const back = lastFocus; close(); lastFocus = back; openSheet('bone_class', () => { lastFocus = back; openMap(); }); return; }
       const z = e.target.closest('[data-feat]'); if (!z) return;
       const feat = z.dataset.feat, c = z.dataset.code;
       choose(feat, c === '__clear' ? null : c);
@@ -514,7 +539,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   });
   let lastFocus = null;
-  function openSheet(code) {
+  function openSheet(code, onClose) {
     if (!enabled(code)) return;
     if (code === 'longitudinal' || code === 'transverse') return openMap();
     const spec = F[code]; lastFocus = document.activeElement;
@@ -530,7 +555,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
         </div>
         ${multi ? '<button type="button" class="multi-done" id="sh-done">Selesai</button>' : ''}
       </div>`;
-    const close = () => { sheetRoot.innerHTML = ''; document.removeEventListener('keydown', onKey); if (lastFocus) lastFocus.focus(); };
+    const close = () => { sheetRoot.innerHTML = ''; document.removeEventListener('keydown', onKey); if (onClose) onClose(); else if (lastFocus) lastFocus.focus(); };
     const onKey = e => { if (e.key === 'Escape') close(); };
     document.addEventListener('keydown', onKey);
     document.getElementById('scrim').addEventListener('click', close);
@@ -606,8 +631,14 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     periosteal: { none: 0, solid_thin: 0, shell: 0, lamellated: 2, spiculated: 2, codman: 2 }, soft_tissue_mass: { absent: 0, present: 2 } };
   function axisA(inp) {
     let pts = 0, n = 0; const parts = [];
-    for (const [feat, map] of Object.entries(AGG)) { const v = inp[feat]; if (v in map) { pts += map[v]; n++; parts.push(`${F[feat].label_id}: ${labelOf(feat, v)} (+${map[v]})`); } }
-    if (!n) return { cls: 'none', title: 'Belum dapat dinilai', parts: ['Isi margin, korteks, reaksi periosteal, atau massa jaringan lunak.'] };
+    const unscored = [];
+    for (const [feat, map] of Object.entries(AGG)) {
+      const v = inp[feat]; if (v === undefined) continue;
+      if (v in map) { pts += map[v]; n++; parts.push(`${F[feat].label_id}: ${labelOf(feat, v)} (+${map[v]})`); }
+      else unscored.push(`${F[feat].label_id}: ${labelOf(feat, v)} (tidak diberi poin di Sumbu A)`);
+    }
+    if (!n) return { cls: 'none', title: 'Belum dapat dinilai', parts: [...unscored, 'Isi margin, korteks, reaksi periosteal, atau massa jaringan lunak.'] };
+    parts.push(...unscored);
     return { cls: pts <= 1 ? 'good' : pts <= 3 ? 'warn' : 'crit', title: pts <= 1 ? 'Pola tampak non-agresif' : pts <= 3 ? 'Pola indeterminate' : 'Pola tampak agresif', pts, parts };
   }
   // ---------- ringkasan bergaya ekspertise (tampilan saja)
@@ -715,7 +746,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     for (const [code, spec] of Object.entries(F)) {
       if (code in inp || spec.multi || !enabled(code)) continue;
       let spread = 0;
-      for (const v of spec.values) {
+      for (const v of spec.values.filter(x => !HIDDEN_VALUES.has(x.code))) {
         const trial = Object.assign({}, inp, { [code]: v.code });
         const scores = top.map(r => { const s = score(r.e, trial); return s.hard.length ? -99 : s.total; });
         const order = [...scores].sort((a, b) => b - a);
@@ -728,6 +759,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
 
   // ---------- render results
   function update() {
+    queueMicrotask(syncHash);
     for (const code of Object.keys(DEPENDS)) if (!enabled(code) && code in state) {
       featNotice = (featNotice ? featNotice + ' ' : '') + `${F[code].label_id}: ${labelOf(code, state[code])} dikosongkan — ${blockMsg(code).toLowerCase()}.`;
       delete state[code];
@@ -811,6 +843,70 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     nqEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { showStep('st-feat'); openSheet(b.dataset.code); }));
   }
 
+  // ---------- case code (feature choices only; no patient data). Format "TT1-" + one character per feature in
+  // data/features.json order: "." = empty; single-value feature = base-36 index of the value; multi-value feature =
+  // base-36 bitmask. A code is refused if the feature list has changed length since it was made.
+  const FEATS = Object.keys(F);
+  function encodeCase(s) {
+    return 'TT1-' + FEATS.map(f => {
+      const vals = F[f].values.map(v => v.code), v = s[f];
+      if (v === undefined) return '.';
+      if (Array.isArray(v)) return v.reduce((m, x) => m | (1 << vals.indexOf(x)), 0).toString(36);
+      return vals.indexOf(v).toString(36);
+    }).join('');
+  }
+  function decodeCase(code) {
+    const m = /^TT1-([0-9a-z.]+)$/i.exec(String(code).trim()); if (!m || m[1].length !== FEATS.length) return null;
+    const out = {};
+    for (const [i, ch] of [...m[1].toLowerCase()].entries()) {
+      if (ch === '.') continue;
+      const f = FEATS[i], vals = F[f].values.map(v => v.code), n = parseInt(ch, 36);
+      if (F[f].multi) { const sel = vals.filter((_, j) => n & (1 << j)); if (sel.length) out[f] = sel; }
+      else if (vals[n] !== undefined) out[f] = vals[n]; else return null;
+    }
+    return out;
+  }
+  function loadCase(obj) { for (const k in state) delete state[k]; featNotice = ''; Object.assign(state, obj); update(); }
+  const canLink = /^https?:$/.test(location.protocol);
+  function syncHash() {
+    if (!canLink) return;
+    const h = Object.keys(state).length ? '#k=' + encodeCase(state) : ' ';
+    try { history.replaceState(null, '', h === ' ' ? location.pathname + location.search : h); } catch (e) {}
+  }
+  function openShare() {
+    lastFocus = document.activeElement;
+    const code = encodeCase(state), link = canLink ? location.origin + location.pathname + location.search + '#k=' + code : '';
+    sheetRoot.innerHTML = `<div class="sheet-scrim" id="scrim"></div>
+      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-title">
+        <div class="grab"></div>
+        <div class="sh-head"><h2 id="sh-title">Bagikan kasus</h2><button type="button" class="close" id="sh-close" aria-label="Tutup">✕</button></div>
+        <div class="opts">
+          <span class="eyebrow">Kode kasus · ${Object.keys(state).length} fitur</span>
+          <div class="share-code" id="sh-code">${code}</div>
+          <div class="share-row"><button type="button" class="btn" id="sh-copy-code">Salin kode</button>${link ? '<button type="button" class="btn" id="sh-copy-link">Salin tautan</button>' : ''}<span class="share-note" id="sh-status" role="status"></span></div>
+          <p class="share-note">Kode hanya memuat pilihan fitur, bukan data pasien. Penerima menempelkannya di bawah ini untuk membuka isian yang sama.</p>
+          <span class="eyebrow" style="margin-top:8px">Buka kode</span>
+          <div class="share-row"><input id="sh-in" placeholder="TT1-…" aria-label="Kode kasus" autocomplete="off" spellcheck="false"><button type="button" class="btn" id="sh-apply">Terapkan</button></div>
+          <p class="share-note" id="sh-err" role="alert"></p>
+        </div>
+      </div>`;
+    const close = () => { sheetRoot.innerHTML = ''; document.removeEventListener('keydown', onKey); if (lastFocus) lastFocus.focus(); };
+    const onKey = e => { if (e.key === 'Escape') close(); };
+    document.addEventListener('keydown', onKey);
+    document.getElementById('scrim').addEventListener('click', close);
+    document.getElementById('sh-close').addEventListener('click', close);
+    const status = document.getElementById('sh-status');
+    document.getElementById('sh-copy-code').addEventListener('click', () => copyText(code).then(ok => { status.textContent = ok ? 'Kode tersalin' : 'Gagal menyalin'; }));
+    const cl = document.getElementById('sh-copy-link'); if (cl) cl.addEventListener('click', () => copyText(link).then(ok => { status.textContent = ok ? 'Tautan tersalin' : 'Gagal menyalin'; }));
+    const apply = () => { const v = document.getElementById('sh-in').value, obj = decodeCase(v);
+      if (!obj) { document.getElementById('sh-err').textContent = 'Kode tidak dikenali. Kode berbentuk TT1- diikuti ' + FEATS.length + ' karakter.'; return; }
+      loadCase(obj); close(); };
+    document.getElementById('sh-apply').addEventListener('click', apply);
+    document.getElementById('sh-in').addEventListener('keydown', e => { if (e.key === 'Enter') apply(); });
+    document.getElementById('sh-copy-code').focus();
+  }
+  document.getElementById('btn-share').addEventListener('click', openShare);
+
   // ---------- sources
   document.getElementById('src-meta').textContent = `${KB.sources.length} entri`;
   document.getElementById('sources').innerHTML = KB.sources.map(s => `<div class="src-card"><span class="mono">${s.id}</span><div>
@@ -843,6 +939,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     window.scrollTo({ top: 0 });
   });
 
-  update();   // opens empty; "Contoh" loads the illustrative case
+  { const m = /[#&]k=([^&]+)/.exec(location.hash), obj = m && decodeCase(decodeURIComponent(m[1])); if (obj) Object.assign(state, obj); }
+  update();   // opens empty unless the address carries a case code; "Contoh" loads the illustrative case
 })();
 </script>

@@ -5,6 +5,27 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Added / Changed (2026-12-05) — web prototype UI and build only (KB, weights, scoring and schema unchanged)
+- **One place for the version strings.** New `KB_VERSION` file (0.6.4) and `tools/kbversion.py`; `build_web.py` no
+  longer hard-codes "0.6.4", and the About page and the scoring-matrix header read the KB and schema versions at build
+  time. The matrix header had still said "knowledge base v0.6.0 · schema v1.1.0"; it now says v0.6.4 / v1.2.0.
+- **Page declares its encoding.** `web/template.html` had no `<!DOCTYPE>` and no `<meta charset>`: served without a
+  UTF-8 header it showed "Â·" for "·" and rendered in quirks mode. Added doctype, `lang="id"`, charset and viewport.
+- **Desktop layout** (≥ 1024 px): two columns, feature tiles on the left (sticky, scrolls on its own), the findings
+  sentence, Sumbu A and Sumbu B on the right; the step tabs are hidden there. Sheets are centred at 640 px wide.
+  Phone layout unchanged.
+- **Case code / shareable link.** "Bagikan" opens a sheet with a code of the current entries (e.g. `TT1-1.011124141..`),
+  copy buttons for the code and (over http/https) a link, and a field to open a received code. Over http/https the
+  address keeps `#k=<code>` in step with the entries and a link with a code opens with those entries filled in.
+- Sumbu A now lists entered values that carry no Axis A points (cortex saucerization, periosteal "present, pattern
+  unclear") as "tidak diberi poin di Sumbu A" instead of leaving them out silently. Points are unchanged.
+- "Fitur yang paling mengubah peringkat" no longer tries the hidden `not_applicable` values when ranking features.
+- Changing the bone from inside the location map returns to the map after the bone is picked.
+- Theme buttons 40×36 px (44×44 px on touch screens; were 32×28). Feature-tab tool row wraps on phones.
+- Checked: `validate_kb.py` OK; `score_smoke.py` 20/20; JS/Python scoring parity 0 mismatches on 3000 random inputs;
+  case code round trip (link reload, paste, multi-value flags, invalid code refused); no console errors at 400 px and
+  1366 px. The published artifact has not been republished.
+
 ### Fixed (2026-12-05) — web prototype UI only (KB, weights, scoring and schema unchanged)
 - Sumbu B rows did not collapse: `.row-body { display: grid }` overrode the `hidden` attribute, so every row in the
   top list stayed open and tapping the header only toggled `aria-expanded`. Added `.row-body[hidden] { display: none }`.

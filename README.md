@@ -69,10 +69,20 @@ user's entries (unfilled features are not mentioned), never names an entity or a
 scores. Phrase dictionary and assembler live in `web/template.html` (`EK*`, `ekspertise()`, `paintEksp()`) as display
 text outside the data schema; port them to Dart unchanged.
 
+Layout (since 2026-12-05): phone-first with the Fitur / Sumbu A / Sumbu B tabs; at 1024 px and wider the tabs give
+way to two columns (feature tiles left, findings sentence, Sumbu A and Sumbu B right) so results update beside the input.
+
+Case code (since 2026-12-05): "Bagikan" shows a short code of the current feature choices (`TT1-` + one character per
+feature in `data/features.json` order) that another reader pastes to open the same entries; when the page is served
+over http(s) the code is also kept in the address (`#k=…`) so the link itself can be shared. It holds feature choices
+only, never patient data. Any change to the order or number of features or values in `data/features.json` breaks old
+codes: bump the prefix (`TT2-`) when that happens.
+
 ## Repository layout
 
 ```
 README.md                     this file
+KB_VERSION                    the knowledge-base version (one line); build_web.py and build_matrix.py read it — bump with every KB release
 LICENSES.md                   licences of code, content, fonts and each source class
 CHANGELOG.md                  running log of changes
 docs/SKEMA-DIAGNOSIS.md       the diagnostic scheme (features, tables, scoring logic, decisions) — ID
@@ -88,6 +98,7 @@ tools/build_entities_batch1.py  generator, batch 1 (19 entities) — single sour
 tools/build_entities_batch2.py  generator, batch 2 (18 entities); imports batch 1 helpers
 tools/validate_kb.py          schema + cross-reference validation (run before every commit)
 tools/score_smoke.py          reference scoring implementation + 18 classic-vignette smoke tests
+tools/kbversion.py            reads KB_VERSION and the schema version (from the title of schema/kb-schema.json) for the built pages
 tools/build_web.py            inlines features + entities + sources into web/template.html → web/index.html
 tools/build_form.py           builds the practice-case reading form web/form.html from web/form_template.html
 docs/FORMULIR-KASUS-PRAKTIK.md  practice-case form: roles, access rules, privacy, data dictionary, export
