@@ -1,0 +1,228 @@
+[
+  {
+    "case_id": "V3-01",
+    "pmid": "42812169",
+    "pmcid": "PMC13619408",
+    "doi": "10.3389/fmed.2026.1868738",
+    "title": "Patient-specific osteoarticular reconstruction of the proximal tibia for giant cell tumor using a 3D-printed trabecular implant and hinged knee arthroplasty: a case report",
+    "journal": "Frontiers in Medicine",
+    "year": 2026,
+    "license": "CC BY 4.0 (Frontiers standard; get_copyright_status returned no licence type)",
+    "license_status": "unverified",
+    "patient": "F, 62 th",
+    "truth_entity_id": "giant_cell_tumour_of_bone",
+    "histopathology_quote": "a percutaneous biopsy was performed in the operating room and confirmed the diagnosis of giant cell tumor of bone.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "60+",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "density": "lytic",
+      "margin_lodwick": "IC",
+      "soft_tissue_mass": "absent"
+    },
+    "evidence": {
+      "age_group": "A 62-year-old woman with no prior medical, surgical, or trauma history",
+      "bone_class": "initial radiographs showing an expansile lytic lesion involving the proximal tibia",
+      "longitudinal": "it involved approximately 75% of the proximal tibial epiphysis",
+      "density": "initial radiographs showing an expansile lytic lesion involving the proximal tibia",
+      "margin_lodwick": "expansile lytic lesion involving the proximal tibia, with poorly defined margins, cortical thinning",
+      "soft_tissue_mass": "MRI confirmed intramedullary involvement without gross invasion of the surrounding soft tissues"
+    },
+    "notes": "Quasi-consecutive selection (query per brief, sorted pub_date): 3 candidates skipped before this one: PMID 42997184 (nodular fasciitis of patella, not GCTB); PMID 42852002/PMC13646822 (GCT distal phalanx great toe: age only given as 'in her early twenties', no stated age; also foot location not characteristic for GCTB per brief v1); PMID 42890844/PMC13674681 (excluded PMCID list). Coded only from the initial 2023 radiograph and pre-denosumab CT/MRI; six cycles of denosumab were given after biopsy and the last preoperative radiograph (post-denosumab sclerosis) was ignored. Cortex NOT coded: body text gives 'cortical thinning' on the initial radiograph while the Fig. 1 legend reports 'cortical destruction' over the 2023-2025 series (conflicting/time-mixed). Atypical mainly for age 62 and ill-defined margin; Campanacci II per authors."
+  },
+  {
+    "case_id": "V3-02",
+    "pmid": "42713004",
+    "pmcid": "PMC13552015",
+    "doi": "10.13107/jocr.2026.v16.i09.8056",
+    "title": "Acetabular Giant Cell Tumor Presenting with Protrusio Acetabuli: A Rare Case Report",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2026,
+    "license": "OA in PMC; licence type not returned by get_copyright_status (Copyright: © 2026 Indian Orthopaedic Research Group)",
+    "license_status": "unverified",
+    "patient": "F, 50 th",
+    "truth_entity_id": "giant_cell_tumour_of_bone",
+    "histopathology_quote": "A CT-guided core needle biopsy revealed numerous multinucleated osteoclast-like giant cells interspersed with mononuclear stromal cells, without cytological atypia or necrosis, consistent with a benign GCTB",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "flat_bone",
+      "longitudinal": "not_applicable",
+      "density": "lytic",
+      "cortex": "focal_breach"
+    },
+    "evidence": {
+      "age_group": "A 50-year-old female presented to the outpatient department",
+      "bone_class": "an expansile, lytic lesion involving the entire acetabulum",
+      "longitudinal": "lesion involving the entire acetabulum (pelvis, not a long bone)",
+      "density": "Plain radiographs ... demonstrated ... an expansile, lytic lesion involving the entire acetabulum",
+      "cortex": "an expansile, lytic lesion involving the entire acetabulum with cortical thinning and areas of breach"
+    },
+    "notes": "2 candidates skipped after V3-01: PMID 42760805 (diffuse-type tenosynovial giant cell tumour of hip, soft-tissue tumour not GCTB; radiographs unremarkable); PMID 42713269/PMC13552019 (excluded PMCID list). No denosumab or other treatment before imaging (explicitly stated). CT confirms breach of anterior and medial acetabular walls. Margin, periosteal reaction, soft-tissue mass and matrix not described, left uncoded. Atypical: pelvic site, age 50, protrusio acetabuli."
+  },
+  {
+    "case_id": "V3-03",
+    "pmid": "42519262",
+    "pmcid": "PMC13382286",
+    "doi": "10.7759/cureus.111051",
+    "title": "Recurrent Giant Cell Tumor of the Lateral Condyle of the Distal Femur Managed by Repeated Extended Curettage and Bone Cementing: A Case Report",
+    "journal": "Cureus",
+    "year": 2026,
+    "license": "CC BY 4.0 (Cureus standard; get_copyright_status returned no licence type)",
+    "license_status": "unverified",
+    "patient": "M, 40 th",
+    "truth_entity_id": "giant_cell_tumour_of_bone",
+    "histopathology_quote": "Histopathological examination revealed uniformly distributed osteoclast-like multinucleated giant cells set in a mononuclear stromal background suggestive of giant cell tumor",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "transverse": "eccentric",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "soft_tissue_mass": "present",
+      "matrix": "none"
+    },
+    "evidence": {
+      "age_group": "A 40-year-old male presented in May 2012",
+      "bone_class": "lateral condyle of the right distal femur",
+      "longitudinal": "lytic lesion at the metaphysis and epiphysis of the lateral condyle of the right distal femur",
+      "transverse": "a well-defined eccentric expansile lytic lesion",
+      "density": "a well-defined eccentric expansile lytic lesion",
+      "margin_lodwick": "well-defined eccentric expansile lytic lesion ... There were no sclerotic margins",
+      "soft_tissue_mass": "CT scan ... confirmed an eccentric lytic lesion centered in the right lateral condyle with cortical erosion and soft-tissue component involvement",
+      "matrix": "There were no sclerotic margins, intramedullary calcification, or evidence of pathological fracture."
+    },
+    "notes": "2 candidates skipped after V3-02: PMID 42699546/PMC13544819 (GCT of 4th metacarpal: hand location not characteristic for GCTB, excluded under brief v1 location rule); PMID 42633476/PMC13499594 (excluded PMCID list). Article is about a later recurrence, but only the index (May 2012) pre-treatment radiograph and CT were coded; FNAC was diagnostic only. Longitudinal coded epiphysis_apophysis for an epimetaphyseal lesion ('metaphysis and epiphysis'). Cortex NOT coded: radiograph says 'cortical thinning ... no frank cortical breach' whereas CT says 'cortical erosion and soft-tissue component' (conflict). Periosteal NOT coded: text says 'lamellated periosteal reaction (Codman's triangle)', two mutually inconsistent patterns in one phrase; if the most-aggressive rule is preferred this would be 'codman'. Histology quote uses 'suggestive of'; abstract states 'Histopathology confirmed giant cell tumor'."
+  },
+  {
+    "case_id": "V3-04",
+    "pmid": "41503316",
+    "pmcid": "PMC12769941",
+    "doi": "10.7759/cureus.98546",
+    "title": "Giant Cell Tumor in the Thoracolumbar Junction: A Case Report",
+    "journal": "Cureus",
+    "year": 2025,
+    "license": "CC BY 4.0 (Cureus standard; get_copyright_status returned no licence type)",
+    "license_status": "unverified",
+    "patient": "F, 34 th",
+    "truth_entity_id": "giant_cell_tumour_of_bone",
+    "histopathology_quote": "sections revealed multinucleated osteoclast-like giant cells with mononuclear stromal proliferation. Immunohistochemistry showed positivity for cyclin D1, ... P63, and ... SATB2, confirming the diagnosis of GCT",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "spine_body",
+      "longitudinal": "not_applicable",
+      "density": "lytic",
+      "soft_tissue_mass": "present"
+    },
+    "evidence": {
+      "age_group": "We present the case of a 34-year-old woman from Oaxaca, Mexico",
+      "bone_class": "Initial X-rays revealed 90% collapse of the L1 vertebral body with regional kyphosis of 45°.",
+      "longitudinal": "L1 vertebral body (spine, not a long bone)",
+      "density": "CT with 3D reconstruction confirmed an osteolytic L1 lesion.",
+      "soft_tissue_mass": "MRI demonstrated an aggressive lesion involving the L1 vertebral body with collapse, canal invasion, and surrounding soft-tissue extension."
+    },
+    "notes": "2 candidates skipped after V3-03: PMID 42030226 (non-ossifying fibroma, not GCTB); PMID 42158797 (central giant cell granuloma of maxilla, not GCTB). Plain radiograph description is limited to vertebral collapse; density taken from CT (abstract MRI: 'expansile lytic lesion'). Initial percutaneous biopsy (misread as TB, ZN-positive) was diagnostic only; denosumab started only after surgery. Fever/infection not reported (patient denied systemic symptoms) so no clinical flag. Locoregional recurrence at 8 months is post-treatment and not coded. Atypical: non-sacral mobile-spine site with 90% collapse."
+  },
+  {
+    "case_id": "V3-05",
+    "pmid": "38344583",
+    "pmcid": "PMC10858809",
+    "doi": "10.7759/cureus.52129",
+    "title": "Endoscopic-Assisted Curettage of Posterior Proximal Tibia Chondroblastoma: A Case Report and Review of Literature",
+    "journal": "Cureus",
+    "year": 2024,
+    "license": "CC BY 4.0 (Cureus standard; get_copyright_status returned no licence type)",
+    "license_status": "unverified",
+    "patient": "F, 15 th",
+    "truth_entity_id": "chondroblastoma",
+    "histopathology_quote": "Tumor samples were sent for the pathology, which showed typical changes of chondroblastoma",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "density": "lytic",
+      "margin_lodwick": "IA"
+    },
+    "evidence": {
+      "age_group": "A 15-year-old female patient, who is otherwise healthy (physeal status not stated)",
+      "bone_class": "Frontal (A) and lateral (B) left knee radiographs show a well-defined proximal tibial lytic lesion",
+      "density": "radiographs show a well-defined proximal tibial lytic lesion with a sclerotic narrow zone margin",
+      "margin_lodwick": "a well-defined proximal tibial lytic lesion with a sclerotic narrow zone margin"
+    },
+    "notes": "Query per brief pattern (chondroblastoma AND \"case report\" AND radiograph AND (histopathology OR biopsy) AND free full text[sb], sorted pub_date; 15 hits). 2 candidates skipped: PMID 40821384 (intraosseous lymphangioma of talus, not chondroblastoma); PMID 39462146 (intra-articular osteochondroma, not chondroblastoma). Longitudinal NOT coded: the radiograph legend says 'centered in the proximal metaphysis' but the operative description ('subchondral cartilage is seen on the cavity's roof', overlying articular cartilage preserved) implies subchondral/epiphyseal extension, and the introduction frames it as epiphyseal (conflict). Matrix not described on radiograph (chicken-wire calcification is histologic only). MRI surrounding marrow and soft-tissue oedema is not a soft-tissue mass; left uncoded. CT-guided biopsy showed 'no evidence of malignancy'; definitive diagnosis on curettage specimen."
+  },
+  {
+    "case_id": "V3-06",
+    "pmid": "33585319",
+    "pmcid": "PMC7857664",
+    "doi": "10.13107/jocr.2020.v10.i07.1920",
+    "title": "A Destructive Tumor of the Proximal Tibia and Fibula: A Case Report Highlighting Challenging Diagnosis and Treatment of a Locally Advanced, Non-recurrent Chondroblastoma in 16 Years Old Patient",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2020,
+    "license": "OA in PMC; licence type not returned by get_copyright_status (Copyright: © Indian Orthopaedic Research Group)",
+    "license_status": "unverified",
+    "patient": "M, 16 th",
+    "truth_entity_id": "chondroblastoma",
+    "histopathology_quote": "Final pathologic assessment determined the mass to be a chondroblastoma with secondary aneurysmal bone cyst formation.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "cortex": "destruction",
+      "soft_tissue_mass": "present",
+      "periosteal": "present_unspecified",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "They encountered a 16-year-old male who had been complaining of painful swelling in his left leg for 10 months.",
+      "bone_class": "a large, expansile mass involving the left proximal tibia and fibula",
+      "cortex": "Initial radiographs revealed a large, expansile mass involving the left proximal tibia and fibula with bony destruction",
+      "soft_tissue_mass": "It also demonstrated significant soft-tissue extension, mineralization, and periosteal reaction concerning for osteosarcoma.",
+      "periosteal": "significant soft-tissue extension, mineralization, and periosteal reaction concerning for osteosarcoma",
+      "size_cm": "a multilobulated, heterogeneous mass measuring 14 cm × 13 cm × 13 cm replacing the left proximal tibia and fibula"
+    },
+    "notes": "3 candidates skipped after V3-05: PMID 36636479 (Langerhans cell histiocytosis of scapula, not chondroblastoma); PMID 37143550/PMC10152951 (chondroblastoma of 1st metacarpal head: hand location not characteristic for chondroblastoma, excluded under brief v1 location rule); PMID 34912609 (chondroblastoma-like soft-tissue chondroma, not chondroblastoma of bone). Untreated presentation (no prior treatment; diagnosis on open incisional biopsy reviewed by three outside institutions). Pathologists called it 'atypical chondroblastoma' with secondary ABC; H3F3 K36M negative, DOG1 weakly positive (tested ~9 years later). Radiographic 'mineralization' is not characterised (chondroid vs osteoid), so matrix and density left uncoded; longitudinal position not stated (mass replaces proximal 20 cm). Contiguous tibia+fibula involvement not coded as multiplicity. Cortex coded 'destruction' from 'bony destruction' with massive soft-tissue extension."
+  },
+  {
+    "case_id": "V3-07",
+    "pmid": "25289140",
+    "pmcid": "PMC4186744",
+    "doi": "10.1186/2045-3329-4-12",
+    "title": "Multiple or metastatic clear cell chondrosarcoma: a case report",
+    "journal": "Clinical Sarcoma Research",
+    "year": 2014,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "M, 43 th",
+    "truth_entity_id": "clear_cell_chondrosarcoma",
+    "histopathology_quote": "Needle biopsies were performed and the diagnosis of CCC was confirmed in both sites",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "40-59",
+      "multiplicity": "multiple",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "density": "lytic",
+      "cortex": "expansion_shell",
+      "soft_tissue_mass": "absent",
+      "matrix": "chondroid",
+      "size_cm": "2-5"
+    },
+    "evidence": {
+      "age_group": "A 43-year-old male patient was seen with a one-year history of pain in the right shoulder",
+      "multiplicity": "Bone scintigraphy showed increased uptake in two lesions: in the proximal humerus- already known - and in the contralateral distal femur",
+      "bone_class": "Radiographs revealed a lytic lesion in the proximal epiphyseal humerus",
+      "longitudinal": "Radiographs revealed a lytic lesion in the proximal epiphyseal humerus, with calcifications",
+      "density": "Radiographs revealed a lytic lesion in the proximal epiphyseal humerus, with calcifications",
+      "cortex": "with calcifications, and cortical thinning and expansion of the bone",
+      "soft_tissue_mass": "MRI ... lesion occupying almost the entire humeral epiphysis, with a preserved cortex and no soft-tissue involvement",
+      "matrix": "CT scan of the shoulder revealed a 5-cm-long intracompartimental lesion with cortical thinning and popcorn-like calcifications",
+      "size_cm": "CT scan of the shoulder revealed a 5-cm-long intracompartimental lesion"
+    },
+    "notes": "Coded the symptomatic index lesion (right proximal humerus); the synchronous asymptomatic left medial femoral condyle lesion (lytic, sclerotic margin on radiograph) is reflected only in multiplicity. The brief-pattern query (\"clear cell chondrosarcoma\" AND \"case report\" AND radiograph AND (histopathology OR biopsy) AND free full text[sb]) returned only 1 hit (PMID 35145661, conventional pubic chondrosarcoma, not CCCS), so the query was broadened to \"clear cell chondrosarcoma\"[Title/Abstract] AND Case Reports[pt] AND free full text[sb], sorted pub_date (27 hits). 15 candidates skipped: 42084452 (recurrence 5 y after curettage; index radiograph not described); 42112487 (recurrent cervical CCCS after prior surgery, chemotherapy and RT); 36176838 (excluded PMCID PMC9510032); 35435394 (no PMC full text); 34984100 (excluded PMCID PMC8719253); 34934490/PMC8661130 (thoracolumbar CCCS: PMC full text returned empty by tool, radiograph description not verifiable); 34900355/PMC8660253 (os naviculare primary, foot location not characteristic for CCCS; radiograph only 'lytic tumoral process'); 33776710 (rib metastasis; primary initially curetted, no pre-treatment radiograph described); 33563684 (laryngeal, not bone); 33122229/PMC7597505 (full text returned empty by tool); 32211108 (talus, foot location not characteristic); 31673890/PMC7026311 (ulna; only 'Imaging studies suggested a lytic lesion', no explicit plain-radiograph description); 30181407 (laryngeal); 29234663 (recurrent after prior hip prosthesis); 28360507/PMC5359521 (full text returned empty by tool). Density coded lytic (radiograph: 'lytic lesion ... with calcifications'); some readers might code 'mixed'. Size exactly 5 cm on CT, placed in 2-5. Atypical because of synchronous multiple lesions; site and age otherwise typical."
+  }
+]

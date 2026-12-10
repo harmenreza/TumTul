@@ -1,0 +1,176 @@
+[
+  {
+    "case_id": "V3-47",
+    "pmid": "40712090",
+    "pmcid": "PMC12304577",
+    "doi": "10.1177/03000605251359432",
+    "title": "Cryptococcal infection of the femur misdiagnosed as a primary bone tumor: A case report and literature review",
+    "journal": "The Journal of international medical research",
+    "year": 2025,
+    "license": "CC BY-NC 4.0",
+    "license_status": "verified",
+    "patient": "F, awal 70-an th",
+    "truth_entity_id": "osteomyelitis",
+    "histopathology_quote": "The pathological diagnosis confirmed cryptococcal granuloma, and the final diagnosis was cryptococcal infection of the left femur.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "60+",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "density": "lytic",
+      "periosteal": "present_unspecified"
+    },
+    "evidence": {
+      "age_group": "A woman in her early 70s presented with a 20-day history of persistent, dull pain in her left femur",
+      "bone_class": "an osteolytic lesion in the midshaft of the left femur on radiography",
+      "longitudinal": "low-density osteolytic lesions (red arrows) with a slight periosteal reaction in the diaphyseal bone at the mid-distal shaft of the femur",
+      "density": "Preoperative X-ray showing low-density osteolytic lesions (red arrows)",
+      "periosteal": "with a slight periosteal reaction in the diaphyseal bone at the mid-distal shaft of the femur"
+    },
+    "notes": "Kueri: (\"Brodie abscess\" OR \"Brodie's abscess\" OR (osteomyelitis AND (mimicking OR mimic) AND tumor)) AND \"case report\" AND (radiograph OR X-ray) AND free full text[sb], urut tanggal terbaru. Kandidat dilewati sebelum kasus ini: 13 — 42997152 (diagnosis akhir metastasis karsinoma esofagus, bukan osteomielitis); 42794146 (Bartonella: radiograf polos 'unremarkable', tidak ada deskripsi lesi; multifokal); 42764898 (karsinoma mandibula); 42598185 (PMCID dikecualikan v1/v2, juga TB); 42437208 (sinus odontogenik mandibula, bukan osteomielitis tulang yang dicakup); 42685413 (tanpa PMCID); 41938427 (textiloma); 41869355 (limfadenitis TB mediastinum); 42078975 (TB, entitas lain); 41332041 (TB simfisis, entitas lain); 40786805 (osteosarkoma); 40735730 (PMCID dikecualikan); 40561599 (osteoid osteoma). Batas eligibilitas yang perlu ditinjau: (1) osteomielitis jamur (kriptokokus), hematogen, terkonfirmasi histologi PAS — penulis menyebutnya 'cryptococcal osteomyelitis'; kodekan ke osteomyelitis tetapi bukan piogenik; (2) usia hanya disebut 'early 70s' (de-identifikasi jurnal), age_group 60+ tetap tak ambigu. Tidak dikodekan: multiplicity (legenda menyebut 'lesions' jamak dalam satu femur; skintigrafi hanya femur kiri — tidak cukup tegas); soft_tissue_mass ('swollen soft tissue shadow' = pembengkakan, bukan massa); margin/cortex tidak disebut; clinical_flags tidak diisi (suhu 36.6°C, hanya hangat lokal dan CRP/ESR meningkat — tidak dinyatakan sebagai demam/tanda infeksi). Tanpa terapi sebelum pencitraan. Kultur jaringan negatif; konfirmasi histologis."
+  },
+  {
+    "case_id": "V3-48",
+    "pmid": "40119499",
+    "pmcid": "PMC11939123",
+    "doi": "10.12659/AJCR.947099",
+    "title": "Innovative Management of Brodie's Abscess: Continuous Local Antibiotic Perfusion in a 14-Year-Old Patient",
+    "journal": "The American journal of case reports",
+    "year": 2025,
+    "license": "CC BY-NC-ND 4.0",
+    "license_status": "verified",
+    "patient": "M, 14 th",
+    "truth_entity_id": "osteomyelitis",
+    "histopathology_quote": "Pathological examination of the biopsy tissue revealed no evidence of malignancy, and cultures showed methicillin-sensitive [S. aureus] that was sensitive to gentamicin.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "transverse": "cortical",
+      "periosteal": "present_unspecified",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "The patient was a 14-year-old boy with no significant medical history",
+      "bone_class": "periosteal bone formation extending approximately 15 cm into the medial cortex of the left femur",
+      "transverse": "MRI revealed a large lesion centered in the medial cortex of the left femur",
+      "periosteal": "Radiography () and computed tomography () revealed a periosteal bone formation extending approximately 15 cm into the medial cortex",
+      "size_cm": "A 14-year-old boy was diagnosed with a 15-cm Brodie's abscess in the medial cortical bone of the left femur"
+    },
+    "notes": "Kueri sama dengan V3-47, posisi berikutnya. Kandidat dilewati setelah V3-47: 2 — 40642690 (chronic nonbacterial osteomyelitis, histologi tanpa infeksi; bukan osteomielitis infektif); 40296337 (radiograf lutut negatif, Brodie abscess baru terlihat pada MRI ulang setelah terapi antibiotik). Konfirmasi mikrobiologis: pus dari kanal meduler, Gram positif kokus, kultur MSSA. Nama organisme hilang dari teks PMC yang diambil ('methicillin-sensitivethat'); '[S. aureus]' adalah sisipan berdasarkan 'methicillin-sensitive'. Terapi sebelum pencitraan hanya analgesik. Status fisis tidak disebut → 10-19_unknown. Tidak dikodekan: longitudinal (tidak dinyatakan; nyeri 'distal thigh', lesi 15 cm di korteks medial); cortex ('localized thinning of the cortical bone' tidak cocok dengan kode mana pun); density/margin tidak disebut; clinical_flags tidak diisi (tanpa demam/bengkak/hangat; WBC 10.800 dan CRP 6,04 mg/dL; nyeri malam ada tetapi respons NSAID tidak disebut). Lokasi intrakortikal dan panjang 15 cm → atypical."
+  },
+  {
+    "case_id": "V3-49",
+    "pmid": "41815447",
+    "pmcid": "PMC12974366",
+    "doi": "10.1097/RC9.0000000000000026",
+    "title": "Atypical disseminated tuberculosis with multi-organ involvement and secondary infertility in an immunocompetent female: a case report and review of the literature",
+    "journal": "International journal of surgery case reports",
+    "year": 2026,
+    "license": "unknown",
+    "license_status": "unverified",
+    "patient": "F, 28 th",
+    "truth_entity_id": "skeletal_tuberculosis",
+    "histopathology_quote": "This fluid was sent for GeneXpert analysis, which was positive for [M. tuberculosis], with no rifampicin resistance detected.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "multiple",
+      "bone_class": "spine_body",
+      "clinical_flags": ["fever_or_infection_signs"]
+    },
+    "evidence": {
+      "age_group": "A 28-year-old female patient from Garbo, Somali Region, Ethiopia, presented with a 1-year history of progressive lower back pain",
+      "multiplicity": "disseminated TB involving left middle finger osteomyelitis, Pott's disease, psoas abscesses",
+      "bone_class": "X-rays of the left hand and lumbosacral region ... revealed osteomyelitis of the finger and lumbar endplate destruction with bilateral psoas abscesses",
+      "clinical_flags": "Her other complaints include low-grade, intermittent fever, significant unquantified weight loss, and loss of appetite"
+    },
+    "notes": "Kueri: (tuberculosis OR tuberculous) AND (osteomyelitis OR spondylitis OR \"Pott\" OR \"spinal tuberculosis\" OR \"skeletal tuberculosis\") AND \"case report\" AND (radiograph OR X-ray) AND (biopsy OR histopathology OR culture OR PCR OR GeneXpert) AND free full text[sb], urut tanggal terbaru. Kandidat dilewati: 18 — 42997086 (ibu jari, bukan tulang panjang/spine); 42908652 (Klebsiella); 42801045 (parietal + kalkaneus); 42874093 (tanpa PMCID); 42712159 (tanpa radiograf spine, hanya foto toraks); 42598185 (PMCID dikecualikan); 42972404 (Enterobacter); 42558695 (pascavertebroplasti, semen di lesi); 42484251 (Poncet, tanpa lesi tulang); 42491573 (hanya CT/MRI); 42226830 (M. szulgai, NTM); 42131613 (SAPHO); 42015472 (hanya MRI); 41933302 (Streptomyces); 41970748 (seri 3 kasus: kasus 1 sudah OAT sebelumnya + GeneXpert/kultur negatif, kasus 2 radiograf hanya hemivertebra, kasus 3 hanya CT); 41869355 (TB mediastinum, hanya CT, konfirmasi dari KGB); 42078975 (operasi berulang + OAT sebelum pencitraan); 41737977 (tanpa biopsi). Konfirmasi: GeneXpert pus psoas (abses paravertebral dari Pott) + histologi jari 'caseating epithelioid granuloma ... suggestive of tuberculosis osteomyelitis'. Nama organisme hilang dari teks PMC ('positive fors'); '[M. tuberculosis]' sisipan. Deskripsi radiograf lumbosakral hanya ada di abstrak ('lumbar endplate destruction'); badan teks hanya merujuk gambar ('suggestive of TB'); MRI/CT tidak tersedia. Tidak dikodekan: cortex (destruksi endplate tidak dipetakan tegas ke kode cortex — mohon tinjau bila ingin 'destruction'); soft_tissue_mass (abses psoas bilateral di USG = koleksi cairan, bukan massa); density/margin/periosteal tidak disebut. Multiplisitas 'multiple' karena lesi jari + vertebra. Gambaran Pott + abses psoas klasik → typical, meski presentasi diseminata tidak lazim."
+  },
+  {
+    "case_id": "V3-50",
+    "pmid": "40934036",
+    "pmcid": "PMC12419077",
+    "doi": "10.1016/j.radcr.2025.08.005",
+    "title": "Tuberculous spondylodiscitis with atypical presentation: A diagnostic challenge: Case report and review of literature",
+    "journal": "Radiology case reports",
+    "year": 2025,
+    "license": "unknown",
+    "license_status": "unverified",
+    "patient": "F, 60 th",
+    "truth_entity_id": "skeletal_tuberculosis",
+    "histopathology_quote": "a disc-vertebral biopsy was performed at the D11-D12 level. Histopathological analysis revealed a granuloma without caseous necrosis and no evidence of neoplastic cells.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "bone_class": "spine_body",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "A 60-year-old female patient with a history of treated lymph node tuberculosis several years prior",
+      "bone_class": "a CT scan performed during this period revealed lytic lesions affecting the D11-D12 vertebral bodies",
+      "density": "A standard radiograph revealed vertebral lysis at the D11-D12 level"
+    },
+    "notes": "Kueri sama dengan V3-49, posisi berikutnya. Kandidat dilewati setelah V3-49: 6 — 41669008 (simfisis pubis, bukan tulang panjang/spine); 40452304 (sternum); 42079494 (Salmonella); 41541170 (TB C1-C2: radiograf hanya menggambarkan dislokasi atlantoaksial, tanpa fitur lesi); 41439055 (tanpa radiograf spine, usia hanya 'in her 50s'); 41332041 (simfisis, sudah dinilai). Konfirmasi: biopsi kedua granuloma non-kaseosa tanpa sel neoplastik, ditambah konteks klinis (riwayat TB KGB, Quantiferon positif, abses psoas); tanpa kultur/PCR — konfirmasi histologis saja, mohon tinjau apakah memenuhi ambang. Riwayat TB KGB yang sudah diobati bertahun-tahun sebelumnya tidak mengubah lesi; biopsi pertama nonspesifik; hanya analgesik. Radiograf awal saat onset dilaporkan normal, radiograf saat masuk ulang menunjukkan lisis — beda waktu, bukan kontradiksi; dikodekan radiograf pra-terapi saat masuk ulang. Tidak dikodekan: multiplicity (dua vertebra bersebelahan D11-D12, satu proses spondilodiskitis — tidak dinyatakan soliter/multipel); soft_tissue_mass (abses psoas di MRI = koleksi, bukan massa); margin/cortex/periosteal tidak disebut; clinical_flags tidak diisi (disebut tanpa demam). Judul menyebut 'atypical presentation' (awalnya diskus utuh, meniru neoplasma), tetapi gambaran saat masuk ulang (lisis + spondilodiskitis + abses psoas) khas → typical."
+  },
+  {
+    "case_id": "V3-51",
+    "pmid": "42388519",
+    "pmcid": "PMC13320582",
+    "doi": "10.3892/ol.2026.15717",
+    "title": "Pathological fracture of primary lymphoma of bone: A case report on diagnosis and novel surgical management",
+    "journal": "Oncology letters",
+    "year": 2026,
+    "license": "unknown",
+    "license_status": "unverified",
+    "patient": "M, 42 th",
+    "truth_entity_id": "primary_bone_lymphoma",
+    "histopathology_quote": "The diagnosis was confirmed by immunohistochemical staining, which showed strong CD20 positivity ... These markers confirmed DLBCL diagnosis, non-germinal center B-cell type",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "long_bone",
+      "density": "mixed",
+      "margin_lodwick": "II",
+      "cortex": "destruction"
+    },
+    "evidence": {
+      "age_group": "A 42-year-old male with no significant past medical history",
+      "bone_class": "Initial X-rays revealed an aggressive bone lesion in the proximal humerus",
+      "density": "with mixed lytic and sclerotic areas, a moth-eaten pattern and a wide zone of transition",
+      "margin_lodwick": "a moth-eaten pattern and a wide zone of transition",
+      "cortex": "The lesion exhibited cortical destruction and extended from the humeral head to the middle third of the humeral shaft"
+    },
+    "notes": "Kueri awal (\"primary bone lymphoma\" OR \"primary lymphoma of bone\" OR \"primary osseous lymphoma\" OR (\"diffuse large B-cell lymphoma\" AND (bone OR femur OR tibia OR humerus OR vertebra))) AND \"case report\" AND (radiograph OR X-ray) AND free full text[sb] hanya memberi 15 hasil (terbaru 2025), sehingga diganti kueri lebih luas: (\"primary bone lymphoma\" OR \"primary lymphoma of bone\" OR \"primary osseous lymphoma\" OR \"primary bone diffuse large B-cell lymphoma\" OR (\"lymphoma\"[Title] AND (bone[Title] OR femur[Title] OR tibia[Title] OR humerus[Title] OR spine[Title] OR vertebra[Title] OR osseous[Title]))) AND (case reports[pt] OR \"case report\") AND free full text[sb], urut tanggal terbaru. Kandidat dilewati: 10 — 42811949 (T-LBL mediastinum); 42951584 (tanpa PMCID, DLBCL sistemik); 42854023 (limfoma sumsum tulang primer); 42853263 (tiroid); 42979588 (FL tulang multifokal, hanya MRI/PET, tanpa radiograf); 42528232 (tanpa PMCID); 42960080 (kutan); 42799861 (kandung kemih); 42636191 (ovarium dengan metastasis tulang); 42763745 (karsinoma timus). Hanya radiograf awal pra-terapi yang dipakai; MRI (~15 cm) dan PET/CT dilakukan setelah R-CHOP + radioterapi sehingga tidak dikodekan. Margin: radiograf menyebut 'moth-eaten' dan 'wide zone of transition' → II (moth-eaten lebih spesifik; keduanya selaras). Tidak dikodekan: longitudinal (lesi membentang dari kaput humerus sampai sepertiga tengah diafisis, tidak ada satu kode yang cocok); soft_tissue_mass (hanya 'suspected soft-tissue involvement'); size (ukuran pra-terapi tidak disebut); periosteal tidak disebut; multiplicity tidak dinyatakan pra-terapi. Perhatian: teks menyebut 'Stage IV NHL of the left humerus (Ann Arbor)' tanpa penjelasan, sedangkan judul dan abstrak menyebut 'primary DLBCL of the proximal humerus'; staging pra-terapi tidak dirinci. Label primer bergantung pada penulis — mohon tinjau."
+  },
+  {
+    "case_id": "V3-52",
+    "pmid": "42169973",
+    "pmcid": "PMC13187542",
+    "doi": "10.1016/j.tcr.2026.101353",
+    "title": "Pathological fracture of the femur without surgical fixation in primary bone diffuse large B-cell lymphoma (DLBCL): A rare case with full recovery",
+    "journal": "Trauma case reports",
+    "year": 2026,
+    "license": "unknown",
+    "license_status": "unverified",
+    "patient": "M, 24 th",
+    "truth_entity_id": "primary_bone_lymphoma",
+    "histopathology_quote": "Histological and immunohistochemical (IHC) analysis identified a DLBCL characterized by cells positive for CD20, PAX5, CD30, BCL2, BCL6, CD79a, CD99, and CD5",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "density": "lytic",
+      "cortex": "destruction"
+    },
+    "evidence": {
+      "age_group": "A 24-year-old man of North African origin, with no prior medical history",
+      "multiplicity": "Due to the presence of a solitary osseous lesion without extraosseous evidence of disease, the tumor was further classified as PB-DLBCL",
+      "bone_class": "Left lower extremity X-ray demonstrated a bifocal pathological fracture of the left distal femur",
+      "density": "The bone at and around both fracture sites appeared osteolytic",
+      "cortex": "with cortical thinning and destruction consistent with pathological fracture"
+    },
+    "notes": "Kueri luas sama dengan V3-51, posisi berikutnya. Kandidat dilewati setelah V3-51: 11 — 42564711 (Hodgkin sumsum tulang anak); 42393755 (karsinoma payudara di sumsum + WM); 42359111 (MZL humerus: limfadenopati aksila DAN servikal teraba tanpa staging, status primer tulang tidak terbukti; radiograf hanya fraktur + osteopenia); 42287064 (limfoma sumsum tulang); 42465187 (PMCID dikecualikan); 42465178 (FL spine: laminektomi sakral sebelumnya di lokasi yang sama, radiograf hanya alignment); 41971512 (limfoma sumsum, TLS); 41937802 (pseudometastasis vertebra pada limfoma mediastinum); 42212304 (HLH/limfoma nodal); 42135664 (limfoma spine + spondilodiskitis Clostridium, riwayat denosumab, limfadenopati luas); 42113059 (MZL sumsum). Tidak dikodekan: margin_lodwick ('permeative pattern of the cortex' berasal dari CT dan menggambarkan korteks; brief membatasi CT/MRI untuk matriks/korteks/massa jaringan lunak); soft_tissue_mass (MRI 'involvement of nearby muscles and of the periosteum' tetapi CT juga menyebut hematoma perifraktur — tidak dapat dipisahkan dari perubahan akibat fraktur); periosteal (keterlibatan periosteum di MRI, bukan reaksi periosteal); longitudinal ('distal femur' saja); size tidak disebut; clinical_flags tidak diisi (tanpa demam; ada penurunan BB 12 lb). Pencitraan pra-terapi; tanpa terapi sebelumnya."
+  }
+]

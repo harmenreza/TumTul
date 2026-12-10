@@ -1,0 +1,4 @@
+[
+  {"case_id": "V4-51", "entity": "vertebral_haemangioma", "reason": "Kelayakan: tidak ada deskripsi radiograf polos (MRI + CT sagital saja); brief v4 mensyaratkan radiograf, CT hanya pelengkap. Ditandai sendiri oleh pengode."},
+  {"case_id": "V4-53", "entity": "chordoma", "reason": "Kelayakan: tidak ada deskripsi radiograf polos (CT sagital/koronal saja). Ditandai sendiri oleh pengode."}
+]

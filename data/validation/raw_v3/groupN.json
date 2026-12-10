@@ -1,0 +1,260 @@
+[
+  {
+    "case_id": "V3-32",
+    "pmid": "42030226",
+    "pmcid": "PMC13123286",
+    "doi": "10.12659/AJCR.951665",
+    "title": "Diagnostic and Treatment Strategies for Adult Non-Ossifying Fibromas: A Case Report and Literature Review",
+    "journal": "The American journal of case reports",
+    "year": 2026,
+    "license": "CC BY-NC-ND 4.0",
+    "license_status": "verified",
+    "patient": "M, 28 th",
+    "truth_entity_id": "non_ossifying_fibroma",
+    "histopathology_quote": "Core-needle biopsy confirmed NOF. ... The pathological results confirmed the diagnosis of non-ossifying fibromas. Pathological tissue storiform arrangement, with the presence of foam cells and hemosiderin.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "focal_breach",
+      "periosteal": "none",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "a 28-year-old man with neurofibromatosis type 1 (NF1)",
+      "bone_class": "presented with a painless proximal tibial mass",
+      "longitudinal": "the imaging features (eccentric metaphyseal location, well-defined sclerotic rim, and lobulated contour) were suggestive of NOF",
+      "density": "The central radiolucency on X-ray matched the hypercellular spindle cell proliferation",
+      "margin_lodwick": "The well-defined sclerotic margin seen on radiographs () and low-signal rim on MRI",
+      "cortex": "CT imaging confirmed cortical breach with thinning of the anterior cortex to <2 mm",
+      "periosteal": "the outer periosteum remained intact without periosteal reaction",
+      "size_cm": "The lesion measured 55×34 mm with cortical breach"
+    },
+    "notes": "Quasi-consecutive selection: 3 candidates skipped (PMID 42851814: NOF diagnosed radiologically only, no histopathology, and the femur had prior osteosarcoma resection with extracorporeal radiotherapy; PMID 42598221: final diagnosis low-grade central osteosarcoma, not NOF; PMID 42273474 = PMC13248598, excluded v1/v2 PMCID). Adult NF1 patient, large lesion. Not coded (conflicting text): transverse (described both as 'eccentric' and as 'remained intracortical'); soft_tissue_mass (text says both 'cortical breach with soft tissue extension' and 'minimal soft tissue extension'). Cortex coded focal_breach from CT/abstract; note the authors state histologically this 'apparent cortical breach' was cortical thinning with fibrous replacement. Radiograph text is brief (sclerotic margin, central radiolucency); most other features come from CT/MRI. Matrix not coded (only 'minimal mineralized matrix' as a histological statement). Two sizes reported (55×34 mm; 36×37×53 mm), both >5 cm. Multiplicity not stated."
+  },
+  {
+    "case_id": "V3-33",
+    "pmid": "38222702",
+    "pmcid": "PMC10783211",
+    "doi": "10.1097/MS9.0000000000001451",
+    "title": "A nonossifying fibroma of the femoral neck treated with curettage and dynamic hip screw with free fibular bone graft: a case report",
+    "journal": "Annals of medicine and surgery (2012)",
+    "year": 2023,
+    "license": "not returned by API (Wolters Kluwer OA journal; licence not confirmed)",
+    "license_status": "unverified",
+    "patient": "F, 25 th",
+    "truth_entity_id": "non_ossifying_fibroma",
+    "histopathology_quote": "Curettage of the lesion was done, and the specimen was sent for histopathology. ... The pathology report consisted with NOF.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "transverse": "eccentric",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "focal_breach",
+      "periosteal": "present_unspecified",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 25-year-old female presented to our emergency department",
+      "bone_class": "osteolytic lesion surrounded by smooth sclerotic margins in the inferior part of the left neck of the femur",
+      "transverse": "MRI of the left hip () showed an eccentric osteolytic lesion that takes most of the neck",
+      "density": "an underlying osteolytic lesion surrounded by smooth sclerotic margins",
+      "margin_lodwick": "an underlying osteolytic lesion surrounded by smooth sclerotic margins in the inferior part of the left neck of the femur",
+      "cortex": "with a breach in cortex coupled with a sharp zone of transition and periosteal reaction",
+      "periosteal": "with a breach in cortex coupled with a sharp zone of transition and periosteal reaction",
+      "size_cm": "which measured 64×63×25 mm"
+    },
+    "notes": "Quasi-consecutive selection after V3-32: 4 candidates skipped (PMID 40922312: mandibular NOF in a 69-year-old, imaging mainly periapical/CBCT, site outside v1 coverage and atypical for NOF per brief location rule; PMID 39654587: cortical desmoid, no biopsy; PMID 38937801: Jaffe-Campanacci series, no histopathology; PMID 38711147: final diagnosis intraosseous xanthoma, not NOF). Presented with intracapsular femoral neck pathological fracture; cortical breach and periosteal reaction (MRI) are in the setting of fracture, pattern not described. Longitudinal position not coded: femoral neck not explicitly labelled metaphysis in the text. Histopathology statement is brief ('consisted with NOF'), no microscopic description. Margin from AP radiograph; transverse, cortex, periosteal and size from MRI. Licence could not be confirmed via API."
+  },
+  {
+    "case_id": "V3-34",
+    "pmid": "41541438",
+    "pmcid": "PMC12801226",
+    "doi": "10.13107/jocr.2026.v16.i01.6604",
+    "title": "Total Hip Replacement in Fracture of Hip with Unicameral Bone Cyst - A Rare Case Report",
+    "journal": "Journal of orthopaedic case reports",
+    "year": 2026,
+    "license": "not returned by API (JOCR; licence not confirmed)",
+    "license_status": "unverified",
+    "patient": "M, 60 th",
+    "truth_entity_id": "simple_bone_cyst",
+    "histopathology_quote": "Sections from the cyst showed connective tissue, histiocytes, and hemosiderin pigment, suggestive of a unicameral bone cyst",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "60+",
+      "bone_class": "long_bone",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "A 60-year-old male patient presented with complaints of right hip pain",
+      "bone_class": "a lytic lesion at the basicervical region of the neck of the femur",
+      "density": "x-ray of the Pelvis with both hips revealed a pathological fracture in the right neck of the femur with a lytic lesion"
+    },
+    "notes": "Quasi-consecutive selection: 2 candidates skipped (PMID 42279525 = PMC13256405, excluded v1/v2 PMCID; PMID 41669044: 'fatty involution of a simple bone cyst' of proximal humerus, final entity ambiguous between simple_bone_cyst and intraosseous_lipoma - the paper uses both labels and histology shows fibroadipose tissue). Plain-radiograph description is minimal (lytic lesion with pathological femoral neck fracture; abstract adds only 'benign radiological appearance', not codable). Histopathology wording 'suggestive of' in body vs 'confirmed' in abstract; diagnosis accepted as histopathologically confirmed. Patient had a contralateral femoral neck fracture 4 years earlier (no biopsy); multiplicity therefore not coded. Atypical: age 60, femoral neck, pathological fracture. Licence could not be confirmed via API."
+  },
+  {
+    "case_id": "V3-35",
+    "pmid": "28506249",
+    "pmcid": "PMC5433014",
+    "doi": "10.1186/s12957-017-1166-8",
+    "title": "An unusual case of proximal humeral simple bone cyst in an adult from secondary cystic change",
+    "journal": "World journal of surgical oncology",
+    "year": 2017,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "M, 26 th (29 th at the coded imaging)",
+    "truth_entity_id": "simple_bone_cyst",
+    "histopathology_quote": "Final histopathological examination revealed \"amorphous\" pink fibrinoid substance typical of a simple bone cyst",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "endosteal_scalloping",
+      "periosteal": "none"
+    },
+    "evidence": {
+      "age_group": "A 26-year-old male with unremarkable past medical, family, and psychosocial history",
+      "multiplicity": "a case of a solitary medullary lesion in the proximal humerus of a 26-year-old kickboxing coach",
+      "bone_class": "a solitary medullary lesion in the proximal humerus",
+      "density": "transforming to a well-defined, geographic, radiolucent lesion with endosteal thinning",
+      "margin_lodwick": "a well-defined, geographic, radiolucent lesion with endosteal thinning but no periosteal reaction",
+      "cortex": "radiolucent lesion with endosteal thinning but no periosteal reaction",
+      "periosteal": "radiolucent lesion with endosteal thinning but no periosteal reaction"
+    },
+    "notes": "Quasi-consecutive selection after V3-34: 18 candidates skipped (PMID 41187300: paediatric UBC series, biopsy taken but no histopathology result reported; 40631634: veterinary; 41121230 = PMC12538720, excluded PMCID; 40784011: intraosseous schwannoma; 40755604, 40011887, 39371950: mandibular/jaw 'simple bone cyst' (traumatic bone cyst), site outside coverage; 38125230: fibrous dysplasia (also excluded PMCID PMC10731395); 37521389: geode; 34954627: cemento-ossifying fibroma; 35004381: osteosarcoma; 33233959: IPEH mandible; 33036586: ABC+COD mandible; 32199251: cemento-ossifying fibroma; 32120281: hydatid cyst; 31988538: no full text in PMC; 30855461: no histopathology, no radiograph description; 30847171: metacarpal UBC, hand site atypical for SBC per brief location rule). Coded imaging is the pre-operative radiograph obtained 3 years after first presentation (patient then ~29 years; age_group unchanged). Earlier radiograph 3 years before showed 'a medullary sclerotic lesion ... with foci of calcifications' - a temporal change, not coded. Cortex coded endosteal_scalloping from 'endosteal thinning'. Diagnostic aspiration (straw-coloured fluid) preceded curettage but followed the coded imaging. Longitudinal and transverse positions not coded (only 'proximal humerus' / 'medullary')."
+  },
+  {
+    "case_id": "V3-36",
+    "pmid": "42131033",
+    "pmcid": "PMC13162098",
+    "doi": "10.13107/jocr.2026.v16.i05.7214",
+    "title": "Aneurysmal Bone Cyst Presenting as a Pathological Subtrochanteric Femur Fracture in an Adolescent: A Case Report",
+    "journal": "Journal of orthopaedic case reports",
+    "year": 2026,
+    "license": "not returned by API (JOCR; licence not confirmed)",
+    "license_status": "unverified",
+    "patient": "M, 14 th",
+    "truth_entity_id": "aneurysmal_bone_cyst",
+    "histopathology_quote": "Samples curetted from the cyst were sent for histopathological examination ... Confirmation with the diagnosis of aneurysmal bone cyst was also confirmed using histopathology.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "A 14-year-old male presented with pain and inability to bear weight on the left hip joint",
+      "bone_class": "X-rays demonstrated left sided subtrochanteric femur fracture along with an underlying expansile lytic lesion",
+      "density": "X-rays demonstrated left sided subtrochanteric femur fracture along with an underlying expansile lytic lesion"
+    },
+    "notes": "Quasi-consecutive selection: 11 candidates skipped (PMID 42890462: final diagnosis fibrous dysplasia without ABC; 42852010: narrative review; 42750839: juvenile trabecular ossifying fibroma, maxilla; 42791713: veterinary; 42713196: C4 lamina ABC but radiographs describe only loss of lordosis/head tilt, no lesion description; 42699546: GCT with secondary ABC; 42458562: calcaneal ABC, foot site atypical for ABC per brief location rule; 42428410 = PMC13348370, excluded PMCID; 42428391: revision THA years after ABC treatment; 42340761: no PMC full text; 42279525 = PMC13256405, excluded PMCID). Plain-radiograph description is minimal and appears only in the abstract ('expansile lytic lesion' with subtrochanteric pathological fracture); case body gives no MRI findings. Primary vs secondary ABC not explicitly stated; no underlying lesion mentioned. Cortex not coded ('expansile' alone does not specify shell). Physeal status not stated -> 10-19_unknown. Longitudinal not coded (subtrochanteric not mapped explicitly). Licence could not be confirmed via API."
+  },
+  {
+    "case_id": "V3-37",
+    "pmid": "41509799",
+    "pmcid": "PMC12778907",
+    "doi": "10.13107/jocr.2025.v15.i12.6460",
+    "title": "Aneurysmal Bone Cyst of the Clavicle: A Rare Orthopedic Entity",
+    "journal": "Journal of orthopaedic case reports",
+    "year": 2025,
+    "license": "not returned by API (JOCR; licence not confirmed)",
+    "license_status": "unverified",
+    "patient": "F, 23 th",
+    "truth_entity_id": "aneurysmal_bone_cyst",
+    "histopathology_quote": "The intraoperative samples provided us the least anticipated diagnosis - a primary aneurysmal bone cyst. ... a repeat histopathological analysis ... to rule out ... secondary aneurysmal bone cyst",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "clavicle",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "endosteal_scalloping",
+      "size_cm": "2-5"
+    },
+    "evidence": {
+      "age_group": "A 23-year-old female, in the immediate post-partum period, presented",
+      "bone_class": "X-ray of the left shoulder revealed an osteolytic lesion in the middle third of the clavicle",
+      "density": "anteroposterior view shows a 3 × 1 cm lytic lesion with surrounding areas of sclerosis",
+      "margin_lodwick": "a 3 × 1 cm lytic lesion with surrounding areas of sclerosis",
+      "cortex": "Computed tomography left shoulder showing 3 × 1.2 cm expansile lesion with scalloped inner margins and sclerosis",
+      "size_cm": "a 3 × 1 cm lytic lesion with surrounding areas of sclerosis"
+    },
+    "notes": "Quasi-consecutive selection after V3-36: 7 candidates skipped (PMID 42130993: lateral cuneiform ABC with prior needle decompression + PRP injection before the described work-up, and foot site atypical; 42130977: L3 ABC, MRI only, no plain-radiograph description; 42030226: NOF (not ABC); 41952747: L1 ABC, CT/MRI only; 41498017: mandibular ABC with dentigerous cyst; 41769508: phosphaturic mesenchymal tumour; 41528596: mandibular GCTB). Primary ABC confirmed on repeat histopathological review excluding secondary ABC. Pre-operative US-guided biopsy reported 'giant cell lesion' (not treatment). Margin coded IA from 'lytic lesion with surrounding areas of sclerosis' (sclerotic margin, sharpness not stated explicitly). Cortex from CT; MRI also shows pathological fracture and soft-tissue oedema (oedema not coded as mass). Periosteal reaction not described. Single post-op zoledronic acid dose given after the coded imaging. Atypical site (mid-clavicle) and age."
+  },
+  {
+    "case_id": "V3-38",
+    "pmid": "40786802",
+    "pmcid": "PMC12328957",
+    "doi": "10.13107/jocr.2025.v15.i08.5900",
+    "title": "A Case Report of a Rare Entity - Lateral End of Clavicle Chondromyxoid Fibroma which was Mistaken as Giant Cell Tumor and Aneurysmal Cyst",
+    "journal": "Journal of orthopaedic case reports",
+    "year": 2025,
+    "license": "not returned by API (JOCR; licence not confirmed)",
+    "license_status": "unverified",
+    "patient": "M, 26 th",
+    "truth_entity_id": "chondromyxoid_fibroma",
+    "histopathology_quote": "Tumor size was 7 × 6 cm and was sent for histopathological examination ... But surprisingly, the histopathological report came out to be CMF",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "solitary",
+      "bone_class": "clavicle",
+      "transverse": "eccentric",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "periosteal": "none",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 26-year-old male patient with a history of slowly growing swelling over the left clavicle",
+      "multiplicity": "the skeletal survey showed no other lesions anywhere in the body",
+      "bone_class": "Confined to lateral 1/3rd of the clavicle measuring 7 cm × 5 cm",
+      "transverse": "narrow zone of transition, no periosteal reaction, eccentric lesion in a young male",
+      "density": "it appears to be lytic lesion with internal septae and soap bubble appearance",
+      "margin_lodwick": "lytic lesion with internal septae and soap bubble appearance, narrow zone of transition",
+      "periosteal": "narrow zone of transition, no periosteal reaction, eccentric lesion",
+      "size_cm": "Tumor size was 7 × 6 cm and was sent for histopathological examination"
+    },
+    "notes": "Original query (16 results) yielded no eligible case; a broader query (\"chondromyxoid fibroma\"[Title/Abstract] AND Case Reports[pt] AND free full text[sb], newest-first) was then applied with the same first-eligible rule. Total 21 candidates skipped: PMC13473768 and PMC12665491 (excluded PMCIDs); 40717923 (rib CMF, CT only, no radiograph); 39462146 (osteochondroma); 37143567 (rib CMF, age given only as 'teenage', no numeric age; also radiograph 'hyperdense' vs legend 'mostly lytic'); 36659885 (epithelioid haemangioendothelioma); 35979139 (C7 CMF, no pre-op radiograph description); 31754576 and 19644549 (sinonasal/sphenoid site); 26854060, 26854059, 23255657, 21857056, 18814113 (no PMC full text); 22094389 and 7598826 (PMC record without extractable full text); 42087642 (sellar, no PMC); 42073130 (toe distal phalanx, site described as atypical; recurrent case); 41970786 (thumb metacarpal, hand site atypical for CMF); 38884123 (TMJ, no PMC); 40978812 (nasal cavity). Coded imaging = initial radiograph before needle biopsy and before 3 doses of denosumab (given for presumed GCT); the excised, histologically diagnosed specimen was post-denosumab. Margin IB from 'narrow zone of transition' without sclerotic rim mention. Cortex not coded: 'thinned and expanded' cortex is a needle-biopsy tactile finding, not an imaging description. Soft tissue mass not coded ('without much soft tissue encroachment' on MRI is equivocal). Size from resected specimen (7 × 6 cm) and clinical swelling (7 × 5 cm)."
+  },
+  {
+    "case_id": "V3-39",
+    "pmid": "42109946",
+    "pmcid": "PMC13156784",
+    "doi": "10.7759/cureus.106697",
+    "title": "Desmoplastic Fibroma of the Mandible in a 10-Year-Old Female Patient: A Case Report",
+    "journal": "Cureus",
+    "year": 2026,
+    "license": "not returned by API (Cureus; licence not confirmed)",
+    "license_status": "unverified",
+    "patient": "F, 10 th",
+    "truth_entity_id": "desmoplastic_fibroma",
+    "histopathology_quote": "An incisional biopsy ... showed numerous spindle cells within an abundant collagenous stroma. These histological findings were consistent with the diagnosis of intraosseous DF",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_open",
+      "bone_class": "craniofacial",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "focal_breach",
+      "size_cm": "2-5"
+    },
+    "evidence": {
+      "age_group": "A 10-year-old girl was referred to the Department of Oral and Maxillofacial Surgery",
+      "bone_class": "a four-month painless swelling at the left mandibular angle",
+      "density": "orthopantomograms and a CT scan of the facial skull, demonstrated a well-defined radiolucency",
+      "margin_lodwick": "demonstrated a well-defined radiolucency, extending from tooth #36 to the mandibular ramus",
+      "cortex": "Axial sections showing discontinuity of the buccal cortex at the left side of the mandible",
+      "size_cm": "The tumor, measuring approximately 2 x 1.5 cm, was completely excised"
+    },
+    "notes": "First result of the newest-first query; 0 candidates skipped. Site: mandible (craniofacial). Accepted under the brief's location rule because the mandible is a characteristic site of desmoplastic fibroma of bone (most frequent single site in the WHO classification), unlike the mandibular NOF/SBC cases skipped above; note this paper itself describes jaw involvement as rare - main session may wish to review. Plain radiograph = orthopantomogram (panoramic). Age 10 -> 10-19_open per brief rule (age <=12). Margin IB: 'well-defined radiolucency' (figure legend: 'relatively well-defined'), no sclerotic rim stated. Cortex from CT legend; text also notes 'expansion of the left mandibular angle'. Size 2 x 1.5 cm is the excised tumour; radiolucency described as extending from tooth #36 to the ramus. Incisional biopsy and excision both confirmed DF; no treatment before the described imaging. Typical demographic/site for jaw DF."
+  }
+]

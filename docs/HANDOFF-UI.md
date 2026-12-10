@@ -1,10 +1,12 @@
-# Serah terima sesi UI — 2026-11-19
+# Serah terima sesi UI — 2026-11-19 (diperbarui 2026-12-10)
 
 Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `claude/README.md` dan `claude/CHANGELOG.md`.
 
 ## Keadaan sekarang
 
-- Prototipe TumTul: https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (versi 16). KB 0.6.0, skema data v1.1.0, 37 entitas.
+- Prototipe TumTul: https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (versi 20, diterbitkan ulang 2026-11-22). KB 0.6.4
+  (hanya sumber; bobot, prior dan aturan sama dengan 0.6.0), skema data v1.2.0, 37 entitas. Untuk pekerjaan skor dan
+  sumber, baca `docs/HANDOFF-SKORING.md`.
 - Tema "Negatoskop" (terang/gelap/sistem).
 - Galeri contoh gambar di Sumbu B: 66 gambar disetujui untuk 32 entitas (`data/images.json` v0.3.1).
   Belum ada gambar: kondrosarkoma sel jernih, kondroma periosteal, hemangioma vertebra, fibroma desmoplastik,
@@ -21,10 +23,32 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
    dua baris, dibuka dengan ketukan) di atas hasil Sumbu A dan B, dengan tombol Salin. Kamus frasa: `EK`, `EK_NEG`,
    `EK_AGE`, `EK_CLIN`; perangkai: `ekspertise()`; tampilan: `paintEksp()` di `web/template.html`.
 2. **Sumbu B sebagai lembar film** (ide no. 3): skor sebagai strip densitas (step-wedge), entitas seri diikat satu kurung.
+   **Mockup sudah dibuat 2026-11-19** di kanvas mockup (baris ketiga, artboard 8–11), memakai peringkat asli KB.
+   Prototipe belum diubah. Menunggu tiga keputusan pemilik: (a) varian A (panel ikut tema) atau B (seluruh panel
+   menjadi lembar film gelap, disarankan); (b) strip relatif terhadap skor teratas atau absolut (mis. 1 anak tangga =
+   3 poin); (c) takik dan tulisan tepi film di varian B dipertahankan atau dibuang.
 3. Sumbu A sebagai skala bertanda 0–9 (ide no. 4).
 4. Polesan: detail negatoskop, logo/ikon aplikasi, suara teks ruang baca (ide no. 6–8).
 
 Semua langkah di atas hanya tampilan; skema data, bobot dan kode fitur tidak berubah.
+
+## Arah desain orisinal (usulan 2026-11-28, belum disetujui)
+
+Pemilik meminta tampilan yang benar-benar orisinal, bukan tampilan generik. Usulan yang diberikan (belum ada yang
+diterapkan, belum ada mockup):
+
+1. Lembar film sebagai tata letak hasil (memperluas langkah 2): blok identitas di sudut berisi versi KB, bukan data pasien.
+2. Tulang sebagai layar input: satu gambar tulang panjang dengan garis penunjuk ke fitur, pilihan lewat piktogram.
+3. Tanpa warna merek: putih kebiruan negatoskop dan dasar film biru-hitam; satu-satunya warna adalah pensil lilin
+   (lingkaran, centang, garis bawah), tidak pernah sebagai tombol berisi.
+4. Ganti tipografi: satu huruf grotesk sempit dengan angka tabular; huruf mesin ketik hanya di strip "Deskripsi temuan".
+5. Piktogram digambar tangan oleh pemilik (Codman, cangkang, margin Lodwick), dipindai dan divektorkan; juga memperkuat HAKI.
+6. Satu gerak khas saja: lampu negatoskop berkedip menyala saat hasil muncul.
+
+Pendukung yang diusulkan: foto negatoskop, amplop film dan formulir ekspertise lama dari pemilik sebagai acuan warna
+dan proporsi; dan berkas aturan `docs/DESAIN.md` berisi larangan (krem, karat, judul serif, kartu seragam, label
+eyebrow). Pertanyaan terbuka ke pemilik: buat mockup layar Fitur dan Sumbu B dengan gaya ini di samping versi sekarang?
+Semua ini hanya tampilan; skema data, bobot dan kode fitur tidak berubah.
 
 ## Keputusan pemilik yang masih terbuka
 
@@ -64,5 +88,5 @@ Semua langkah di atas hanya tampilan; skema data, bobot dan kode fitur tidak ber
 
 ## Kalimat pembuka yang disarankan untuk sesi baru
 
-> Lanjutkan TumTul dari `docs/HANDOFF-UI.md`. Kerjakan langkah berikutnya no. 2 (Sumbu B sebagai lembar film),
-> buat mockup dulu untuk saya setujui.
+> Lanjutkan TumTul dari `docs/HANDOFF-UI.md`. Untuk langkah no. 2 (Sumbu B sebagai lembar film) keputusan saya
+> atas mockup adalah: varian …, strip …, takik … .

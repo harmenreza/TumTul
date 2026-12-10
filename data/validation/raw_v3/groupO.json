@@ -1,0 +1,232 @@
+[
+  {
+    "case_id": "V3-40",
+    "pmid": "42876613",
+    "pmcid": "PMC13661185",
+    "doi": "10.7759/cureus.117877",
+    "title": "Managing Severe Proximal Femoral Fibrous Dysplasia in a Young Adult Using Hemiarthroplasty in a Resource-Constrained Healthcare System: A Case Report",
+    "journal": "Cureus",
+    "year": 2026,
+    "license": "CC BY 4.0 (journal default; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 25 th",
+    "truth_entity_id": "fibrous_dysplasia",
+    "histopathology_quote": "a core biopsy was performed ... Based on the clinical presentation, radiological characteristics, and histopathological findings, the lesion was diagnosed as fibrous dysplasia.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "margin_lodwick": "IB",
+      "cortex": "expansion_shell",
+      "matrix": "ground_glass"
+    },
+    "evidence": {
+      "age_group": "A 25-year-old man presented to the outpatient orthopaedic clinic",
+      "bone_class": "Plain radiographs (Figure) demonstrated lateral bowing of the proximal femur",
+      "margin_lodwick": "plain radiograph demonstrating features consistent with fibrous dysplasia, including a ground-glass matrix, well-defined borders",
+      "cortex": "an expansile lesion suggestive of fibrous dysplasia ... an intact but thinned cortex",
+      "matrix": "Preoperative plain radiograph demonstrating ... a ground-glass matrix"
+    },
+    "notes": "Quasi-consecutive: first result of the newest-first search; 0 candidates skipped. Shepherd's crook-type deformity. Cortex coded expansion_shell because the radiograph is described as expansile with an 'intact but thinned' cortex (CT: expansion and remodelling from within); the abstract's 'extensive cortical destruction' is a general statement / intraoperative finding, not a radiographic description. Longitudinal position (only 'proximal femur'), transverse position, density, periosteal reaction, soft-tissue mass and multiplicity not stated - left blank. Histology describes fibro-osseous tissue with areas of cartilage (no malignancy); final diagnosis FD by clinico-radio-pathological correlation; no endocrine work-up available. Core biopsy only before the described imaging (no treatment)."
+  },
+  {
+    "case_id": "V3-41",
+    "pmid": "39253674",
+    "pmcid": "PMC11381070",
+    "doi": "10.13107/jocr.2024.v14.i09.4766",
+    "title": "Non-Vascularized Fibular Cortical Strut Graft with Intramedullary Nailing for Fibrous Dysplasia of the Proximal Radius - A Case Report",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2024,
+    "license": "CC BY-NC-SA 4.0 (journal default; not returned by get_copyright_status, which shows only 'Copyright: Indian Orthopaedic Research Group')",
+    "license_status": "unverified",
+    "patient": "F, 27 th",
+    "truth_entity_id": "fibrous_dysplasia",
+    "histopathology_quote": "The histopathology report confirmed our diagnosis of FD ... irregularly shaped trabecula of woven bone enmeshed in primitive mesenchymal cells - diagnostic of fibrous dysplasia.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "transverse": "central",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "expansion_shell",
+      "size_cm": "2-5"
+    },
+    "evidence": {
+      "age_group": "A 27-year-old right-hand dominant woman presented",
+      "bone_class": "a well-circumscribed radiolucent lesion in the proximal radius",
+      "longitudinal": "MRI ... showed a well-defined centric lytic lesion in the meta-diaphyseal area involving the radial tuberosity and proximal third of the radius",
+      "transverse": "a well-defined centric lytic lesion in the meta-diaphyseal area",
+      "density": "Plain radiographs revealed a well-circumscribed radiolucent lesion in the proximal radius",
+      "margin_lodwick": "Plain radiographs revealed a well-circumscribed radiolucent lesion",
+      "cortex": "cortical thinning at the metaphysis ... the cortical expansion on plain radiographs",
+      "size_cm": "measuring 2.7 x 1.5 x 5 cm"
+    },
+    "notes": "Quasi-consecutive (same FD search, newest-first, after V3-40): 7 candidates skipped - PMID 40815320 (cemento-osseous dysplasia of jaw, not FD), 42750839 (juvenile trabecular ossifying fibroma, not FD), 42791296 (familial florid cemento-osseous dysplasia, not FD), 42902347 (florid COD, no histology), 41633608 (florid COD, no histology; Chinese full text), 39748296 (alveolar-crest FD: imaging CBCT only, no plain radiograph), 39840307 (maxillary FD: imaging modality of radiographic description not stated as plain radiograph; Fig 1A unspecified + CT). Longitudinal and transverse positions taken from MRI (radiograph only localises cortical thinning to the metaphysis; MRI metadiaphyseal - not contradictory, metadiaphysis coded). Size 5 cm longest (MRI) -> '2-5'. No ground-glass matrix described for this lesion (only generic FD statement in introduction) - matrix left blank. Atypical: rare site (proximal radius), purely radiolucent, abuts epiphysis; GCTB was the main differential."
+  },
+  {
+    "case_id": "V3-42",
+    "pmid": "40859379",
+    "pmcid": "PMC12382063",
+    "doi": "10.1186/s13256-025-05366-0",
+    "title": "Presentation of osteoid osteoma in the fifth metatarsal: a case report and review of the literature",
+    "journal": "Journal of Medical Case Reports",
+    "year": 2025,
+    "license": "CC BY 4.0 (journal default; get_copyright_status returned only '(c) 2025. The Author(s).')",
+    "license_status": "unverified",
+    "patient": "M, 14 th",
+    "truth_entity_id": "osteoid_osteoma",
+    "histopathology_quote": "Histopathological examination of the resected specimen demonstrated fibrovascular tissue with immature woven bone trabeculae, rimmed by prominent osteoblasts, confirming the diagnosis of osteoid osteoma",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "small_tubular_hand_foot",
+      "longitudinal": "not_applicable",
+      "transverse": "cortical",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "periosteal": "none"
+    },
+    "evidence": {
+      "age_group": "A 14-year-old Persian male in Iran, an active Taekwondo athlete",
+      "bone_class": "a well-defined small lytic lesion on the medial aspect of the fifth metatarsal neck",
+      "longitudinal": "fifth metatarsal neck (small tubular bone of the foot, not a long bone)",
+      "transverse": "our case presented as an intracortical lesion",
+      "density": "AP and oblique radiographs revealed a well-defined small lytic lesion on the medial aspect of the fifth metatarsal neck",
+      "margin_lodwick": "radiographs revealed a well-defined small lytic lesion",
+      "periosteal": "There was no periosteal reaction, but diffuse cortical sclerosis was evident along the shaft"
+    },
+    "notes": "Quasi-consecutive (OO search, newest-first): 5 candidates skipped - PMID 42948495 (talar OO: initial radiograph shows no lesion; lesion only described on radiograph/MRI after talar core decompression + intraosseous bioplasty = prior intraosseous intervention), 42604067 (femoral-neck OO: radiographs unremarkable, no radiographic lesion description), 42273474 (histology NOF, not OO), 42151926 (triquetral OO: radiographs unremarkable), 41398304 (mandibular 'giant' OO, panoramic radiograph: craniofacial site where OO is not characteristic - brief allows hand/foot/calvaria only when the entity is typical there; flag if the reviewer prefers to include it). Coded radiograph = the one obtained 2 years after trauma (pre-operative); the earlier post-trauma radiograph (abstract: 'diffuse sclerosis without a visible nidus') is a different time point, not treated as a conflict. clinical_flags NOT coded: night pain present but explicitly 'unresponsive to NSAIDs'. Margin coded IB from radiograph ('well-defined'); CT additionally shows a sclerotic rim around the nidus (CT not used for margin). Diffuse reactive cortical sclerosis along the shaft has no matching cortex code - cortex left blank. Size given only as '> 1.5 cm' - size_cm not coded. Physeal status not stated -> 10-19_unknown."
+  },
+  {
+    "case_id": "V3-43",
+    "pmid": "42851874",
+    "pmcid": "PMC13646558",
+    "doi": "10.13107/jocr.2026.v16.i10.8232",
+    "title": "Osteoblastoma of the Radial Shaft Mimicking Parosteal Osteosarcoma: A Case Report",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2026,
+    "license": "CC BY-NC-SA 4.0 (journal default; get_copyright_status returned only 'Copyright: (c) 2026 Indian Orthopaedic Research Group')",
+    "license_status": "unverified",
+    "patient": "M, 17 th",
+    "truth_entity_id": "osteoblastoma",
+    "histopathology_quote": "Histopathological examination of the resected specimen demonstrated histomorphological features of a benign osteogenic tumor consistent with osteoblastoma. No nuclear evidence of malignancy was identified.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "transverse": "juxtacortical_surface",
+      "periosteal": "present_unspecified",
+      "soft_tissue_mass": "present"
+    },
+    "evidence": {
+      "age_group": "A 17-year-old male presented with progressive pain and swelling over the middle third of the right forearm",
+      "bone_class": "a surface-based lesion involving the radial shaft",
+      "longitudinal": "an expansile surface-based lesion involving the middle third of the radial shaft",
+      "transverse": "Plain radiographs demonstrated a surface-based lesion involving the radial shaft",
+      "periosteal": "associated with cortical thickening and periosteal reaction",
+      "soft_tissue_mass": "Magnetic resonance imaging revealed cortical involvement with surrounding soft-tissue extension"
+    },
+    "notes": "Quasi-consecutive (osteoblastoma search, newest-first): first result, 0 candidates skipped. Pre-operative core needle biopsy suggested parosteal osteosarcoma; final diagnosis osteoblastoma on the en bloc specimen (biopsy is not treatment). Soft-tissue mass coded from MRI. Periosteal reaction mentioned without pattern -> present_unspecified. Cortex: 'cortical thickening' and 'expansile' with MRI 'cortical involvement' do not map cleanly to one code - left blank. Corticomedullary continuity not described -> juxtacortical_surface (not _continuous). Density/matrix not described. Specimen length ~5 cm is a wide-resection segment, not lesion size - size_cm not coded. Physeal status not stated -> 10-19_unknown. Atypical: radial shaft surface lesion with aggressive features mimicking parosteal OS."
+  },
+  {
+    "case_id": "V3-44",
+    "pmid": "42273478",
+    "pmcid": "PMC13248196",
+    "doi": "10.13107/jocr.2026.v16.i06.7454",
+    "title": "Osteofibrous Dysplasia in a 4-Month-Old: A Rare Presentation in Early Infancy",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2026,
+    "license": "CC BY-NC-SA 4.0 (journal default; get_copyright_status returned only 'Copyright: Indian Orthopaedic Research Group')",
+    "license_status": "unverified",
+    "patient": "M, 4 bulan",
+    "truth_entity_id": "adamantinoma_ofd_spectrum",
+    "histopathology_quote": "Histopathology revealed bony trabeculae lined by osteoblasts within a fibrous stroma ... a confirmatory feature of OFD",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "0-9",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "density": "lytic",
+      "cortex": "expansion_shell",
+      "periosteal": "none",
+      "soft_tissue_mass": "absent"
+    },
+    "evidence": {
+      "age_group": "A 4-month-old male infant was brought to D. Y. Patil Hospital",
+      "bone_class": "an expansile osteolytic lesion involving the medullary cavity of the proximal diaphysis of the right tibia",
+      "longitudinal": "an ill-defined expansile lytic lesion involving the diaphysis of the proximal right tibia",
+      "density": "X-rays demonstrate an expansile osteolytic lesion",
+      "cortex": "Anteroposterior and lateral X-rays demonstrate an expansile osteolytic lesion",
+      "periosteal": "with no soft-tissue involvement or periosteal reaction",
+      "soft_tissue_mass": "MRI confirmed ... with no soft-tissue involvement or periosteal reaction"
+    },
+    "notes": "Quasi-consecutive (adamantinoma OR osteofibrous dysplasia search, newest-first): first result, 0 candidates skipped. Entity = osteofibrous dysplasia (benign end of spectrum); no cytokeratin IHC reported. CONFLICTS (not coded): margin - case section says 'ill-defined expansile lytic lesion' and also 'margins were well-defined, multilobulated and irregular' (discussion: 'well-defined'); transverse - radiograph section says lesion 'involving the medullary cavity' (MRI 'replacing the medullary space') whereas discussion says 'eccentric ... involving the diaphyseal cortex'. Periosteal 'none' and soft-tissue mass 'absent' come from the discussion sentence tied to MRI. Treated with J-needle biopsy and cast only. Palpable swelling 1.7 x 1 cm is clinical, not imaging - size not coded. Atypical: infant age (4 months)."
+  },
+  {
+    "case_id": "V3-45",
+    "pmid": "40443606",
+    "pmcid": "PMC12119179",
+    "doi": "10.7759/cureus.83149",
+    "title": "Langerhans Cell Histiocytosis Presenting as a Limp in a Child: A Case Report",
+    "journal": "Cureus",
+    "year": 2025,
+    "license": "CC BY 4.0 (journal default; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 4 th",
+    "truth_entity_id": "langerhans_cell_histiocytosis",
+    "histopathology_quote": "A bone biopsy of the right distal femoral lesion ... histopathological examination confirming the diagnosis of LCH with CD1a and CD207 (langerin) positivity and BRAF V600E mutation.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "0-9",
+      "multiplicity": "multiple",
+      "bone_class": "long_bone",
+      "cortex": "expansion_shell",
+      "soft_tissue_mass": "absent",
+      "clinical_flags": ["fever_or_infection_signs"]
+    },
+    "evidence": {
+      "age_group": "A four-year-old boy presented to the chiropractic clinic",
+      "multiplicity": "Radiographs of the lower extremities revealed multiple variable mixed density lesions",
+      "bone_class": "most prominently at the right tibia and distal right femur",
+      "cortex": "some with mild cortical expansion ... a pathological fracture of the right femoral neck through an expansile bone lesion",
+      "soft_tissue_mass": "extensive infiltrative marrow lesions ... with surrounding marrow edema but no associated soft tissue masses",
+      "clinical_flags": "the parents reported recurring low-grade fevers (typically 38.2-38.7 C), profound fatigue, and a weight loss"
+    },
+    "notes": "Quasi-consecutive (LCH bone search, newest-first): 5 candidates skipped - PMID 42578084 (Erdheim-Chester disease, not LCH), 42130999 (PMC13162038 on v1/v2 exclusion list), 42015275 (rib LCH: CT/PET-CT only, no plain radiograph), 40786790 (PMC12328947 on exclusion list), 40546505 (xanthoma disseminatum, non-LCH). Multifocal bone LCH (femurs, tibiae, fibula, pelvis, tarsals; PET adds skull/spine/humerus per abstract). Density NOT coded: lesions described as 'mixed density' generally, but the biopsied distal-femur lesion is 'mixed-density' in Fig 1 and 'sclerotic' in Fig 3A (conflict rule). Abstract states left side whereas body text says right - laterality only, no coded feature affected. Soft-tissue mass absent from MRI. Night pain disrupting sleep but no NSAID relief stated - night_pain flag not coded. Margin, periosteal reaction, matrix, longitudinal position not described. Chemotherapy started only after diagnosis."
+  },
+  {
+    "case_id": "V3-46",
+    "pmid": "42751432",
+    "pmcid": "PMC13579634",
+    "doi": "10.1002/ccr3.73462",
+    "title": "Bizarre Parosteal Osteochondromatous Proliferation of the Foot: Case Report and Review of Cases Published in the Last 15 Years",
+    "journal": "Clinical Case Reports",
+    "year": 2026,
+    "license": "CC BY 4.0 (journal default; get_copyright_status returned only '(c) 2026 The Author(s). Clinical Case Reports published by John Wiley & Sons Ltd.')",
+    "license_status": "unverified",
+    "patient": "F, 67 th",
+    "truth_entity_id": "bpop_nora_lesion",
+    "histopathology_quote": "a juxtacortical lesion of the phalanx, composed of a mixture of bone, spindle cells, and mature cartilage with bizarre chondrocytes ... compatible with BPOP",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "60+",
+      "bone_class": "small_tubular_hand_foot",
+      "longitudinal": "not_applicable",
+      "transverse": "juxtacortical_surface",
+      "density": "lytic",
+      "soft_tissue_mass": "present"
+    },
+    "evidence": {
+      "age_group": "A 67-year-old woman presented with an 18-month history of pain",
+      "bone_class": "the proximal phalanx of the second toe",
+      "longitudinal": "proximal phalanx of the second toe (small tubular bone, not a long bone)",
+      "transverse": "an extramedullary radiolucent lesion in the medial, plantar, and distal cortex of the proximal phalanx",
+      "density": "Plain radiographs were obtained, showing an extramedullary radiolucent lesion",
+      "soft_tissue_mass": "MRI ... revealed a mixed-intensity, heterogeneous mass between the flexor tendon and the plantar aspect of the proximal phalanx"
+    },
+    "notes": "Quasi-consecutive (BPOP / Nora lesion search, newest-first): first result, 0 candidates skipped. Prior surgery was excision of a suspected Morton's neuroma (soft tissue, not directed at the bone lesion) ~6 months before the mass appeared - not considered tumour-altering treatment, but flagged. Cortex NOT coded: radiograph/MRI describe 'cortical erosion' / 'bone erosion' without pattern (saucerization vs focal breach not determinable); 'extensive cortical destruction' is an intraoperative finding. Matrix not described (radiolucent only). Palpable mass 5 x 10 mm is clinical - size not coded. Atypical: age 67, radiolucent (non-ossified) lesion with cortical erosion, mimicking malignancy; treated by MTP disarticulation."
+  }
+]

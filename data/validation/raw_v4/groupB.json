@@ -1,0 +1,138 @@
+[
+  {
+    "case_id": "V4-09",
+    "source_type": "review",
+    "figure": "Figure 3",
+    "confirmation": "not_stated",
+    "pmid": "39407770",
+    "pmcid": "PMC11477067",
+    "doi": "10.3390/jcm13195710",
+    "title": "Imaging of Osteosarcoma: Presenting Findings, Metastatic Patterns, and Features Related to Prognosis",
+    "journal": "Journal of Clinical Medicine",
+    "year": 2024,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "F, 20 th",
+    "truth_entity_id": "osteosarcoma_parosteal",
+    "histopathology_quote": "Parosteal osteosarcoma of the distal diaphysis of the femoral bone of a 20-year-old woman. (diagnosis as stated in legend; no biopsy/histology statement)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "transverse": "juxtacortical_surface",
+      "matrix": "osteoid"
+    },
+    "evidence": {
+      "age_group": "of a 20-year-old woman",
+      "bone_class": "Parosteal osteosarcoma of the distal diaphysis of the femoral bone",
+      "longitudinal": "of the distal diaphysis of the femoral bone",
+      "transverse": "a bone-forming tumor at the surface of the diaphysis ... a thin radiolucent cleavage line separates the tumor from the bone cortex",
+      "matrix": "Conventional radiograph (AP projection) showing a bone-forming tumor at the surface of the diaphysis"
+    },
+    "notes": "Coded from the Fig. 3 legend only (radiograph + CT). The body-text sentence citing Fig. 3 is a generic entity description ('They present as rather well-defined lobulated and exophytic masses...'), so it was not coded. Density not coded: 'bone-forming' implies mineralisation but density is not stated. Cleavage line = no corticomedullary continuity, hence juxtacortical_surface. Search: entity query '\"parosteal osteosarcoma\"[tiab] AND (review[pt] OR pictorial OR \"imaging features\") AND free full text[sb]', sorted newest first, plus broader surface-lesion review queries. This was the newest eligible review. Skipped: 42296998 (case series, no PMC), 38782478 and 30115116 (case report + review). Licence from get_copyright_status (PMC)."
+  },
+  {
+    "case_id": "V4-10",
+    "source_type": "review",
+    "figure": "Fig. 1",
+    "confirmation": "not_stated",
+    "pmid": "34760290",
+    "pmcid": "PMC8559567",
+    "doi": "10.1302/2058-5241.6.210064",
+    "title": "Surface bone sarcomas: an update on current clinicopathological diagnosis and treatment",
+    "journal": "EFORT Open Reviews",
+    "year": 2021,
+    "license": "CC BY-NC 4.0",
+    "license_status": "verified",
+    "patient": "F, 16 th",
+    "truth_entity_id": "osteosarcoma_parosteal",
+    "histopathology_quote": "Fig. 1 Parosteal osteosarcoma (PAO) in a 16-year-old female. ... (E) Intraoperative photograph ... after the tumour resection. (F) Resected specimen.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "transverse": "juxtacortical_surface",
+      "cortex": "intact",
+      "density": "mixed",
+      "matrix": "osteoid"
+    },
+    "evidence": {
+      "age_group": "Parosteal osteosarcoma (PAO) in a 16-year-old female",
+      "bone_class": "attached to the posterior cortex of the distal femoral metaphysis",
+      "longitudinal": "attached to the posterior cortex of the distal femoral metaphysis",
+      "transverse": "a large, ossified opacity attached to the posterior cortex ... the thin separation between the tumour and the intact femoral cortex ('cleft sign')",
+      "cortex": "the thin separation between the tumour and the intact femoral cortex",
+      "density": "Lytic areas are seen within the ossified mass (black arrows)",
+      "matrix": "Lateral radiograph of the knee shows a typical PAO as a large, ossified opacity ... Ossification is mainly central"
+    },
+    "notes": "Coded from the Fig. 1 legend only (lateral radiograph + sagittal CT; MRI also shown). The only body-text sentence citing Fig. 1 is generic ('Most frequent area is the metaphysis of long bones (Fig. 1)'). Physeal status not stated, so 10-19_unknown. Density 'mixed' comes from the CT: an ossified mass with lytic areas. MRI 'no intramedullary extension' and peripheral cartilage rim noted but not coded (no matching feature). Resection and specimen are shown, but the legend makes no histology statement, so confirmation = not_stated. Second parosteal review, different from V4-09. Skipped between this and V4-09 (newest first): 38978107 (systematic review that reports the authors' own treated case, i.e. a case-report component, so not used); 37396488 (skull POS review: legends give no age and only CT/MRI); 37336832 (BPOP educational review: Fig. 10 parosteal OS legend gives no age); 37143718 (systematic review: only a flowchart and a KM curve). Licence: CC BY-NC 4.0 per the article PDF statement; PubMed copyright API returned null."
+  },
+  {
+    "case_id": "V4-11",
+    "source_type": "review",
+    "figure": "Figure 4",
+    "confirmation": "not_stated",
+    "pmid": "39407770",
+    "pmcid": "PMC11477067",
+    "doi": "10.3390/jcm13195710",
+    "title": "Imaging of Osteosarcoma: Presenting Findings, Metastatic Patterns, and Features Related to Prognosis",
+    "journal": "Journal of Clinical Medicine",
+    "year": 2024,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "F, 13 th",
+    "truth_entity_id": "osteosarcoma_periosteal",
+    "histopathology_quote": "Conventional radiography of the ankle (lateral projection) of a 13-year-old female with periosteal osteosarcoma of the distal tibia (diagnosis as stated in legend; no biopsy/histology statement)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "transverse": "juxtacortical_surface",
+      "periosteal": "present_unspecified"
+    },
+    "evidence": {
+      "age_group": "of a 13-year-old female",
+      "bone_class": "periosteal osteosarcoma of the distal tibia (meta-diaphyseal region)",
+      "longitudinal": "of the distal tibia (meta-diaphyseal region)",
+      "transverse": "partial superficial cortical disruption is seen on the anterior aspect of the tibia",
+      "periosteal": "a disorganized aggressive periosteal reaction"
+    },
+    "notes": "Coded from the Fig. 4 legend only (lateral radiograph). The body-text sentence citing Fig. 4 is generic ('They are much more lytic than parosteal osteosarcomas and combine...'), so it was not coded. At age 13 the physis is not stated, so 10-19_unknown. Transverse = juxtacortical_surface is inferred from 'superficial cortical disruption' on the anterior tibial surface; the legend does not use the word 'surface'. Periosteal reaction is called 'disorganized aggressive' without a pattern, so present_unspecified. Cortex NOT coded: 'partial superficial cortical disruption' does not match focal_breach (a full-thickness interruption) or saucerization (concave erosion is not described). This review is also the source for V4-09 (different entity, allowed). Newest eligible periosteal OS review. Skipped: 41396348 (2025 narrative review, not in PMC); 35485208 (systematic review, no PMC)."
+  },
+  {
+    "case_id": "V4-13",
+    "source_type": "review",
+    "figure": "Fig. 8",
+    "confirmation": "not_stated",
+    "pmid": "31297550",
+    "pmcid": "PMC6813287",
+    "doi": "10.1007/s00256-019-03272-3",
+    "title": "Calcified or ossified benign soft tissue lesions that may simulate malignancy",
+    "journal": "Skeletal Radiology",
+    "year": 2019,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "M, 48 th",
+    "truth_entity_id": "periosteal_chondroma",
+    "histopathology_quote": "A 48-year-old man with periosteal chondroma. (diagnosis as stated in legend; no biopsy/histology/surgery statement)",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "small_tubular_hand_foot",
+      "transverse": "juxtacortical_surface",
+      "cortex": "saucerization",
+      "matrix": "chondroid"
+    },
+    "evidence": {
+      "age_group": "A 48-year-old man with periosteal chondroma",
+      "bone_class": "lateral to the proximal phalanx of the first digit ... The lesion also displaces the flexor hallucis longus tendon",
+      "transverse": "soft tissue lesion with a calcified chondroid matrix lateral to the proximal phalanx ... without associated medullary bone",
+      "cortex": "show pressure erosion of neighbouring bone without associated medullary bone",
+      "matrix": "Radiography shows soft tissue lesion with a calcified chondroid matrix"
+    },
+    "notes": "Coded from the Fig. 8 legend only (radiograph + MRI); Fig. 8 is the first periosteal chondroma figure (Fig. 9, a 16-year-old boy with a radial lesion, was not used). Body text cites Figs 8-9 only generically ('The typical radiographic appearance of periosteal chondroma is a calcified chondroid matrix with scalloping'), so it was not coded. Site is the hallux (flexor hallucis longus tendon mentioned). Cortex = saucerization is taken from the MRI phrase 'pressure erosion of neighbouring bone' (external erosion by a surface lesion); concavity is not explicitly described. soft_tissue_mass NOT coded: the legend calls the lesion itself a 'soft tissue lesion' lateral to the bone, not a separate extraosseous component. Typicality 'atypical' because of age (5th decade) and foot location. This was the newest eligible review: 37336832 (2023 BPOP educational review) shows only periosteal chondrosarcoma, not chondroma, and gives no ages; all other PMC hits for periosteal/juxtacortical chondroma (2014-2025) are case reports. Licence from get_copyright_status (PMC)."
+  }
+]
