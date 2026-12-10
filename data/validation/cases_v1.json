@@ -1,0 +1,2077 @@
+[
+  {
+    "case_id": "V1-01",
+    "pmid": "42713154",
+    "pmcid": "PMC13552081",
+    "doi": "10.13107/jocr.2026.v16.i09.8098",
+    "title": "Hybrid Prosthetic and Biological Reconstruction Using Extracorporeal Radiotherapy for Long-Segment Humeral Osteosarcoma: A Case Report",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2026,
+    "license": "CC BY-NC-SA 4.0 (journal default; no licence field in PubMed/PMC metadata)",
+    "license_status": "unverified",
+    "patient": "F, 15 th",
+    "truth_entity_id": "osteosarcoma_conventional",
+    "histopathology_quote": "Core needle biopsy revealed high-grade conventional osteosarcoma.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "density": "mixed",
+      "soft_tissue_mass": "present",
+      "matrix": "osteoid",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 15-year-old right-hand-dominant female presented with insidious onset of pain and swelling in the left upper arm",
+      "multiplicity": "No skip lesions were identified. Computed tomography of the chest and whole-body bone scan were negative for metastases.",
+      "bone_class": "mixed lytic-sclerotic lesion in the proximal epimetaphyseal location of the humerus",
+      "longitudinal": "long-segment mixed lytic-sclerotic lesion in the proximal epimetaphyseal location of the humerus",
+      "density": "Radiographs demonstrated a long-segment mixed lytic-sclerotic lesion",
+      "soft_tissue_mass": "with extraosseous soft tissue and osteoid matrix",
+      "matrix": "with extraosseous soft tissue and osteoid matrix",
+      "size_cm": "the lesion involved the proximal epiphysis and diaphysis, sparing only the distal 3 cm"
+    },
+    "notes": "Lesion is epimetaphyseal with extension down most of the diaphysis (coded metaphysis as the described epicentre). Radiograph legend also notes 'expansile' lesion and 'periosteal elevation' (type not specified, so periosteal not coded); cortex not described explicitly despite extraosseous extension, so not coded. Physeal status not stated (title/abstract call patient skeletally immature, but not explicit). Minor side discrepancy in source: abstract says right humerus, case text says left. Coded pre-treatment imaging only.",
+    "_src": "group1.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "osteosarcoma_conventional",
+          "score": 15
+        },
+        {
+          "id": "osteosarcoma_telangiectatic",
+          "score": 11
+        },
+        {
+          "id": "osteoblastoma",
+          "score": 9
+        },
+        {
+          "id": "osteosarcoma_parosteal",
+          "score": 9
+        },
+        {
+          "id": "osteosarcoma_periosteal",
+          "score": 9
+        }
+      ],
+      "truth_score": 15,
+      "n_features": 8
+    }
+  },
+  {
+    "case_id": "V1-02",
+    "pmid": "35437480",
+    "pmcid": "PMC9009463",
+    "doi": "10.13107/jocr.2021.v11.i06.2264",
+    "title": "Telangiectatic Osteosarcoma in a Young Child - A Case Report and Review of the Literature",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2021,
+    "license": "CC BY-NC-SA 4.0 (journal default; no licence field in PubMed/PMC metadata)",
+    "license_status": "unverified",
+    "patient": "F, 6 th",
+    "truth_entity_id": "osteosarcoma_telangiectatic",
+    "histopathology_quote": "Post-operative histology revealed TOS with 40% necrosis and 60% hemorrhage and margins were free of tumor.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "0-9",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "focal_breach",
+      "soft_tissue_mass": "present",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 6-year-old girl presented to us with swelling of her left arm after trivial fall",
+      "multiplicity": "There were no distant metastatic lesions elsewhere.",
+      "bone_class": "X-ray left shoulder showed osteolytic lesion in the left proximal humerus",
+      "longitudinal": "expansile lytic lesion seen involving the left humeral proximal meta-diaphysis",
+      "density": "X-ray left shoulder showed osteolytic lesion in the left proximal humerus with fracture of proximal humerus",
+      "margin_lodwick": "expansile lytic lesion seen involving the left humeral proximal meta-diaphysis with relatively narrow zone of transition",
+      "cortex": "expansile lytic lesion ... with secondary cortical disruption and associated soft-tissue component",
+      "soft_tissue_mass": "with secondary cortical disruption and associated soft-tissue component",
+      "size_cm": "large expansile heterogeneous mass lesion ... measuring 5.4 x 4.8 x 10.6 cm"
+    },
+    "notes": "Presented with pathological fracture after trivial trauma; prior management was splinting only (no tumour-directed therapy before imaging). MRI showed blood-fluid levels and epi-meta-diaphyseal extent; cortical disruption and soft-tissue component are from staging PET-CT. Open biopsy diagnosis of TOS preceded chemotherapy. Age 6 is young for osteosarcoma but imaging pattern (expansile lytic, fluid levels, fracture) is textbook TOS. Periosteal reaction and matrix not described.",
+    "_src": "group1.json",
+    "result": {
+      "rank": 4,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "ewing_sarcoma",
+          "score": 14
+        },
+        {
+          "id": "langerhans_cell_histiocytosis",
+          "score": 13
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 10
+        },
+        {
+          "id": "osteosarcoma_telangiectatic",
+          "score": 10
+        },
+        {
+          "id": "aneurysmal_bone_cyst",
+          "score": 8
+        }
+      ],
+      "truth_score": 10,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-03",
+    "pmid": "30633158",
+    "pmcid": "PMC6336584",
+    "doi": "10.1097/MD.0000000000013857",
+    "title": "Parosteal osteosarcoma of the fibula in a middle-aged patient: A case report",
+    "journal": "Medicine (Baltimore)",
+    "year": 2019,
+    "license": "CC BY-NC-ND 4.0",
+    "license_status": "verified",
+    "patient": "F, 47 th",
+    "truth_entity_id": "osteosarcoma_parosteal",
+    "histopathology_quote": "Finally, the postoperative pathological report confirmed PO ... trabecular bone was filled with fibrous interstitium, nuclei had mild atypia ... an area of cartilage island.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "transverse": "juxtacortical_surface",
+      "density": "sclerotic",
+      "margin_lodwick": "not_applicable",
+      "cortex": "focal_breach",
+      "soft_tissue_mass": "present",
+      "matrix": "osteoid",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "a 47-year-old Chinese woman in the outpatient clinic of our hospital",
+      "bone_class": "a multiple mass of bone with increased density on the head of the left fibula",
+      "longitudinal": "increased density on the head of the left fibula",
+      "transverse": "a signal shadow approximately 6.2 x 2.3 cm in size could be seen beside it",
+      "density": "The radiological report showed a multiple mass of bone with increased density",
+      "margin_lodwick": "The boundary of the mass was clear",
+      "cortex": "An MRI showed interruption of the lateral cortical continuity at the head of the left fibula",
+      "soft_tissue_mass": "patchy high-density shadows were seen in the left fibula head and surrounding soft tissue",
+      "matrix": "a multiple mass of bone with increased density on the head of the left fibula",
+      "size_cm": "a signal shadow approximately 6.2 x 2.3 cm in size"
+    },
+    "notes": "Atypical site (proximal fibula/fibular head) and older-than-peak age; initially read as osteochondroma. Surface location is explicit intraoperatively ('white neoplasm on the upper fibula surface') and on MRI (mass beside the bone). Plain-film description is brief ('mass of bone with increased density'); cortex defect and soft-tissue ossification come from CT/MRI. Multiplicity not stated ('multiple mass' refers to lobulated appearance, not multiple lesions). Margin coded not_applicable as a densely ossified surface lesion. Patient received post-operative chemotherapy only; imaging is pre-treatment.",
+    "_src": "group1.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "osteosarcoma_parosteal",
+          "score": 9
+        },
+        {
+          "id": "bone_metastasis",
+          "score": 7
+        },
+        {
+          "id": "osteosarcoma_conventional",
+          "score": 5
+        },
+        {
+          "id": "bpop_nora_lesion",
+          "score": 4
+        },
+        {
+          "id": "osteoblastoma",
+          "score": 2
+        }
+      ],
+      "truth_score": 9,
+      "n_features": 10
+    }
+  },
+  {
+    "case_id": "V1-04",
+    "pmid": "26084574",
+    "pmcid": "PMC4474449",
+    "doi": "10.1186/s12957-015-0618-2",
+    "title": "Reconstruction of bone defect with autograft fibula and retained part of tibia after marginal resection of periosteal osteosarcoma: a case report",
+    "journal": "World Journal of Surgical Oncology",
+    "year": 2015,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "F, 16 th",
+    "truth_entity_id": "osteosarcoma_periosteal",
+    "histopathology_quote": "The hematoxylin-eosin-stained results confirmed the preoperative diagnosis of periosteal osteosarcoma, grade 2 according to the staging system of Enneking.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "transverse": "juxtacortical_surface",
+      "density": "mixed",
+      "margin_lodwick": "not_applicable",
+      "soft_tissue_mass": "present",
+      "periosteal": "spiculated",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 16-year-old girl presented with a 6-month history of intermittent pain and swelling",
+      "bone_class": "over the anterior medial aspect of the distal diaphysis of her left tibia",
+      "longitudinal": "The radiographs of the distal tibia shaft demonstrated a mass on the bone surface",
+      "transverse": "The radiographs of the distal tibia shaft demonstrated a mass on the bone surface",
+      "density": "a mass on the bone surface, which contained radiolucent and sclerotic regions",
+      "margin_lodwick": "demonstrated a mass on the bone surface, which contained radiolucent and sclerotic regions",
+      "soft_tissue_mass": "perpendicular periosteal reaction extending into the soft tissue mass",
+      "periosteal": "thickened underlying diaphyseal cortex and perpendicular periosteal reaction extending into the soft tissue mass",
+      "size_cm": "The bony mass grew into 3 x 6 cm in size"
+    },
+    "notes": "Textbook periosteal osteosarcoma: diaphyseal surface mass, thickened underlying cortex, perpendicular (spiculated) periosteal reaction, CT shows about half the circumference without medullary involvement. Cortex not coded because 'thickened' has no code (no breach described; medulla uninvolved). Matrix type not specified radiologically ('radiolucent and sclerotic regions'); histology chondroid, so matrix left uncoded. Margin not_applicable as a surface lesion. Needle biopsy before surgery; post-resection histology confirmed. Chemotherapy was post-operative.",
+    "_src": "group1.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "osteosarcoma_periosteal",
+          "score": 17
+        },
+        {
+          "id": "ewing_sarcoma",
+          "score": 12
+        },
+        {
+          "id": "osteosarcoma_conventional",
+          "score": 10
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 8
+        },
+        {
+          "id": "langerhans_cell_histiocytosis",
+          "score": 6
+        }
+      ],
+      "truth_score": 17,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-05",
+    "pmid": "34021111",
+    "pmcid": "PMC8147899",
+    "doi": "10.12659/AJCR.931843",
+    "title": "Ewing Sarcoma Misdiagnosed as a Traumatic Hematoma: A Case from Family Practice",
+    "journal": "American Journal of Case Reports",
+    "year": 2021,
+    "license": "CC BY-NC-ND 4.0",
+    "license_status": "verified",
+    "patient": "F, 13 th",
+    "truth_entity_id": "ewing_sarcoma",
+    "histopathology_quote": "broad sheets of small round cells with scant cytoplasm ... strong positivity for CD99, vimentin, and synaptophysin ... confirming the diagnosis of Ewing sarcoma.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "margin_lodwick": "IC",
+      "soft_tissue_mass": "present",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 13-year-old girl was brought to our primary healthcare center with a gradually expanding swelling in the left arm",
+      "multiplicity": "a bone scan was performed as part of the staging protocol, showing no evidence of distant metastases",
+      "bone_class": "The plain radiograph of the left humerus ... demonstrated a large soft tissue mass",
+      "longitudinal": "arising from the midshaft of the left humerus, encasing the entire circumference of the diaphysis",
+      "margin_lodwick": "seen in the diaphysis, which had an ill-defined margin and wide zone of transition",
+      "soft_tissue_mass": "demonstrated a large soft tissue mass with areas of calcification",
+      "size_cm": "a large soft tissue mass, measuring 9.4 x 3.4 x 3.0 cm"
+    },
+    "notes": "Radiograph: large soft-tissue mass with calcification, 'irregular cortex and periosteal reactions'; MRI: diaphyseal intramedullary signal with ill-defined margin/wide zone of transition, 'interrupted and irregular periosteal reaction', epiphyses spared. Periosteal reaction type (lamellated/spiculated/Codman) not specified, so not coded; cortex described only as 'irregular', not coded; density not stated on radiograph (MRI-only marrow signal), not coded. Soft-tissue calcification is noted by the authors as an unusual feature. Ultrasound-guided biopsy with IHC before any treatment.",
+    "_src": "group1.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "ewing_sarcoma",
+          "score": 12
+        },
+        {
+          "id": "langerhans_cell_histiocytosis",
+          "score": 10
+        },
+        {
+          "id": "osteosarcoma_conventional",
+          "score": 9
+        },
+        {
+          "id": "osteosarcoma_periosteal",
+          "score": 9
+        },
+        {
+          "id": "osteosarcoma_telangiectatic",
+          "score": 9
+        }
+      ],
+      "truth_score": 12,
+      "n_features": 7
+    }
+  },
+  {
+    "case_id": "V1-06",
+    "pmid": "37007154",
+    "pmcid": "PMC10061010",
+    "doi": "10.3389/fonc.2023.1100559",
+    "title": "Pathological fracture due to primary bone lymphoma in a patient with a history of prostate cancer: A case report and review of literature",
+    "journal": "Frontiers in Oncology",
+    "year": 2023,
+    "license": "CC BY 4.0 (Frontiers standard licence; no licence field in PubMed/PMC metadata)",
+    "license_status": "unverified",
+    "patient": "M, 83 th",
+    "truth_entity_id": "primary_bone_lymphoma",
+    "histopathology_quote": "atypical lymphoid population positive for CD10 (>30%), CD20, CD45, PAX-5, Bcl-2 (>50%), and Bcl-6 (>30%) ... This established a diagnosis of DLBCL.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "density": "lytic",
+      "margin_lodwick": "II",
+      "cortex": "destruction",
+      "soft_tissue_mass": "present",
+      "clinical_flags": [
+        "known_primary_malignancy"
+      ]
+    },
+    "evidence": {
+      "age_group": "An 83-year-old male Caucasian prison inmate with a past medical history of untreated prostate cancer",
+      "multiplicity": "Because of the presence of a solitary osseous lesion without extraosseous evidence of disease",
+      "bone_class": "Left lower extremity x-ray showed an irregular 2.5-mm displaced left femur shaft fracture",
+      "longitudinal": "a comminuted fracture of the mid-femoral diaphysis with permeative appearance of the cortex",
+      "density": "Radiographic workup revealed a lytic lesion suspicious for PF",
+      "margin_lodwick": "left femur shaft fracture with a 'moth-eaten' appearance consistent with PF",
+      "cortex": "permeative appearance of the cortex at the level of the fracture",
+      "soft_tissue_mass": "a large heterogeneous soft tissue density mass surrounding the bone fragments",
+      "clinical_flags": "a past medical history of untreated prostate cancer"
+    },
+    "notes": "Presented as pathological fracture of the mid-femoral shaft. Main-text radiograph wording is 'moth-eaten' (coded II); the figure legend and CT describe a 'permeative lesion/cortex' (would be III) - margin code is therefore borderline II/III. Figure legend also notes diffuse osteopenia. Soft-tissue mass is from CT. Concurrent untreated prostate cancer (known_primary_malignancy flag) made metastasis the leading pre-biopsy differential; diagnosis by intraoperative reaming biopsy with IHC, staged 1E PB-DLBCL on PET-CT. Size and periosteal reaction not described.",
+    "_src": "group1.json",
+    "result": {
+      "rank": 2,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "bone_metastasis",
+          "score": 16
+        },
+        {
+          "id": "primary_bone_lymphoma",
+          "score": 15
+        },
+        {
+          "id": "chondrosarcoma_central",
+          "score": 11
+        },
+        {
+          "id": "plasmacytoma_myeloma",
+          "score": 11
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 10
+        }
+      ],
+      "truth_score": 15,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-07",
+    "pmid": "42890844",
+    "pmcid": "PMC13674681",
+    "doi": "10.7759/cureus.116361",
+    "title": "Campanacci Grade III Giant Cell Tumor of the Distal Femur Treated With Wide En Bloc Resection and Cemented Modular Megaprosthetic Reconstruction: A Case Report",
+    "journal": "Cureus",
+    "year": 2026,
+    "license": "CC BY 4.0 (Cureus standard licence; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "F, 26 th",
+    "truth_entity_id": "giant_cell_tumour_of_bone",
+    "histopathology_quote": "Open biopsy demonstrated numerous osteoclast-like multinucleated giant cells uniformly distributed within a mononuclear stromal-cell background, confirming GCTB.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "destruction",
+      "soft_tissue_mass": "present",
+      "matrix": "none"
+    },
+    "evidence": {
+      "age_group": "A 26-year-old woman with no significant medical history",
+      "multiplicity": "an expansile osteolytic lesion of the distal femoral metaphysis",
+      "bone_class": "expansile osteolytic lesion involving the distal femur",
+      "longitudinal": "extending from the distal metaphysis toward the epiphysis ... extension to the subchondral bone",
+      "density": "an expansile osteolytic lesion of the distal femoral metaphysis",
+      "margin_lodwick": "Computed tomography showed a well-defined expansile lytic lesion",
+      "cortex": "cortical thinning, cortical destruction, epiphyseal extension",
+      "soft_tissue_mass": "Soft-tissue extension: Present ... extraosseous extension",
+      "matrix": "absence of matrix mineralization"
+    },
+    "notes": "Campanacci grade III, skeletally mature (26 y). Transverse position and periosteal reaction not described. No pathological fracture. Margin coded IB from CT 'well-defined' without mention of sclerotic rim.",
+    "_src": "group2.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "giant_cell_tumour_of_bone",
+          "score": 17
+        },
+        {
+          "id": "skeletal_tuberculosis",
+          "score": 13
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 11
+        },
+        {
+          "id": "chondrosarcoma_central",
+          "score": 10
+        },
+        {
+          "id": "langerhans_cell_histiocytosis",
+          "score": 10
+        }
+      ],
+      "truth_score": 17,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-08",
+    "pmid": "33708704",
+    "pmcid": "PMC7933631",
+    "doi": "10.13107/jocr.2020.v10.i08.1842",
+    "title": "Liquid Absolute Alcohol Based Sclerotherapy - A Boon in Large Grade 3 Aneurysmal Bone Cyst of Proximal Humerus in a Child",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2020,
+    "license": "CC BY-NC-SA 4.0 (JOCR standard licence; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 12 th",
+    "truth_entity_id": "aneurysmal_bone_cyst",
+    "histopathology_quote": "blood-filled anastomosing cystic cavernomatous spaces separated by wall composed of fibroblasts, myofibroblasts, and osteoclast such as giant cells, osteoid, and woven bone confirmed the diagnosis of ABC",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_open",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "density": "lytic",
+      "cortex": "expansion_shell"
+    },
+    "evidence": {
+      "age_group": "A 12-year-old boy ... abutting the growth plate ... intact growth plate",
+      "multiplicity": "a large expansile osteolytic lesion ... involving the proximal humerus",
+      "bone_class": "involving the proximal humerus and abutting the growth plate",
+      "longitudinal": "lesion involving the entire bony segment (proximal metaphyseodiaphyseal region)",
+      "density": "a large expansile osteolytic lesion with characteristic blown out soap bubble appearance",
+      "cortex": "with marked expansion and cortical thinning"
+    },
+    "notes": "Primary ABC confirmed by percutaneous needle biopsy before any treatment. Text also states 'significant cortical destruction' when assigning Enneking stage 3; coded expansion_shell from the primary description ('blown out', 'marked expansion and cortical thinning'). Margin, transverse position, periosteal reaction, soft-tissue mass, matrix and size not stated. No pathological fracture.",
+    "_src": "group2.json",
+    "result": {
+      "rank": 2,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 13
+        },
+        {
+          "id": "aneurysmal_bone_cyst",
+          "score": 12
+        },
+        {
+          "id": "non_ossifying_fibroma",
+          "score": 12
+        },
+        {
+          "id": "simple_bone_cyst",
+          "score": 12
+        },
+        {
+          "id": "fibrous_dysplasia",
+          "score": 10
+        }
+      ],
+      "truth_score": 12,
+      "n_features": 6
+    }
+  },
+  {
+    "case_id": "V1-09",
+    "pmid": "25548701",
+    "pmcid": "PMC4274911",
+    "doi": "10.1155/2014/543959",
+    "title": "Chondroblastoma of the Knee Treated with Resection and Osteochondral Allograft Reconstruction",
+    "journal": "Case Reports in Orthopedics",
+    "year": 2014,
+    "license": "CC BY 3.0",
+    "license_status": "verified",
+    "patient": "M, 16 th",
+    "truth_entity_id": "chondroblastoma",
+    "histopathology_quote": "Core needle biopsy showed mononuclear neoplastic cells with intermixed multinucleated giant cells, tumor cells surrounded by dark blue chicken wire calcifications, and fibrochondroid islands all consistent with a chondroblastoma.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "focal_breach",
+      "matrix": "none",
+      "size_cm": "<2"
+    },
+    "evidence": {
+      "age_group": "a 16-year-old male presented complaining of rest and activity pain",
+      "multiplicity": "a low-attenuation lesion in the medial femoral condyle measuring 13 mm by 16 mm",
+      "bone_class": "lesion in the medial femoral condyle",
+      "longitudinal": "a lobulated well-defined epiphyseal lesion with sclerotic margins",
+      "density": "MRI demonstrated a lytic lesion with sclerotic borders",
+      "margin_lodwick": "well-defined epiphyseal lesion with sclerotic margins",
+      "cortex": "3 mm collapse of the subchondral bone and breach of the chondral surface",
+      "matrix": "with sclerotic margins and without stippled calcifications",
+      "size_cm": "measuring 13 mm by 16 mm"
+    },
+    "notes": "Radiographs described in text only (outside films not reproduced). Physeal status not stated, hence 10-19_unknown; discussion inconsistently calls the patient 18 years old. Cortex coded focal_breach for subchondral/chondral surface breach. Periosteal reaction and soft-tissue mass not stated (only marrow/soft-tissue oedema and effusion on MRI). Transverse position not stated.",
+    "_src": "group2.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "chondroblastoma",
+          "score": 15
+        },
+        {
+          "id": "intraosseous_ganglion_geode",
+          "score": 14
+        },
+        {
+          "id": "giant_cell_tumour_of_bone",
+          "score": 13
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 13
+        },
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 11
+        }
+      ],
+      "truth_score": 15,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-10",
+    "pmid": "42602156",
+    "pmcid": "PMC13473768",
+    "doi": "10.1177/20363613261475673",
+    "title": "Chondromyxoid fibroma in a 24-year-old female: A case report highlighting its rarity, diagnostic challenges, and importance of surgical management",
+    "journal": "Rare Tumors",
+    "year": 2026,
+    "license": "CC BY-NC 4.0 (SAGE Rare Tumors standard licence; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "F, 24 th",
+    "truth_entity_id": "chondromyxoid_fibroma",
+    "histopathology_quote": "an encapsulated cartilaginous tumor composed of lobules separated by mononuclear spindle cells containing well-formed lacunar spaces with bland looking chondrocytes, consistent with CMF",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "endosteal_scalloping",
+      "soft_tissue_mass": "absent",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 24-year-old female presented with a six-year history",
+      "multiplicity": "a lytic lesion in the proximal tibia's metaphyseal region",
+      "bone_class": "a lytic lesion in the proximal tibia's metaphyseal region",
+      "longitudinal": "in the proximal tibia's metaphyseal region",
+      "density": "showed a lytic lesion ... with a soap bubble appearance",
+      "margin_lodwick": "soap bubble appearance, well-defined sclerotic margins",
+      "cortex": "endosteal scalloping without cortical breach or soft tissue extension",
+      "soft_tissue_mass": "without cortical breach or soft tissue extension",
+      "size_cm": "revealing a 6 x 8 cm bone mass involving the proximal fibula extending to the tibia"
+    },
+    "notes": "Prior biopsy preceded resection (diagnostic biopsy only, no treatment altering imaging). Intraoperatively the tumour also involved the proximal fibula; size taken from operative measurement (6 x 8 cm), clinical mass 6 x 6 cm. Transverse position, periosteal reaction and matrix not stated. No cross-sectional imaging.",
+    "_src": "group2.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 13
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 13
+        },
+        {
+          "id": "non_ossifying_fibroma",
+          "score": 12
+        },
+        {
+          "id": "fibrous_dysplasia",
+          "score": 11
+        },
+        {
+          "id": "giant_cell_tumour_of_bone",
+          "score": 11
+        }
+      ],
+      "truth_score": 13,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-11",
+    "pmid": "42164025",
+    "pmcid": "PMC13183785",
+    "doi": "10.1002/ccr3.72742",
+    "title": "Unveiling a Silent Bone Lesion: Pathological Fracture in a Child With Non-Ossifying Fibroma",
+    "journal": "Clinical Case Reports",
+    "year": 2026,
+    "license": "Creative Commons (Wiley Clinical Case Reports OA; exact CC variant not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 11 th",
+    "truth_entity_id": "non_ossifying_fibroma",
+    "histopathology_quote": "fibro-histiocytic spindle cells arranged in a storiform pattern ... Scattered multinucleated giant cells and hemosiderin-laden macrophages were present ... a diagnosis of NOF complicated by pathological fracture was made",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_open",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "soft_tissue_mass": "absent",
+      "periosteal": "none",
+      "matrix": "none",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "An 11-year-old boy ... There was no evidence of physeal involvement",
+      "multiplicity": "a well-defined, lytic, multiloculated lesion measuring approximately 11.8 cm in length",
+      "bone_class": "located in the distal diaphysis-metaphysis region of the femur",
+      "longitudinal": "located in the distal diaphysis-metaphysis region of the femur",
+      "density": "a well-defined, lytic, multiloculated lesion",
+      "margin_lodwick": "a well-defined, lytic, multiloculated lesion ... scalloped, multiseptated appearance",
+      "soft_tissue_mass": "no evidence of physeal involvement, periosteal reaction, extraosseous soft tissue extension",
+      "periosteal": "There was no evidence of physeal involvement, periosteal reaction",
+      "matrix": "extraosseous soft tissue extension, or matrix mineralization",
+      "size_cm": "measuring approximately 11.8 cm in length and 4.1 cm in width"
+    },
+    "notes": "Presented with minimally displaced pathological fracture through the lesion (posteromedial cortex). Sclerotic rim not mentioned, so margin coded IB. Cortex not coded: text mentions 'cortical thinning'/'cortical compromise' and fracture but no code-mappable description; transverse position not stated. Unusually large NOF (11.8 cm), otherwise classic age and site.",
+    "_src": "group2.json",
+    "result": {
+      "rank": 2,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "simple_bone_cyst",
+          "score": 17
+        },
+        {
+          "id": "non_ossifying_fibroma",
+          "score": 16
+        },
+        {
+          "id": "aneurysmal_bone_cyst",
+          "score": 15
+        },
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 15
+        },
+        {
+          "id": "langerhans_cell_histiocytosis",
+          "score": 14
+        }
+      ],
+      "truth_score": 16,
+      "n_features": 10
+    }
+  },
+  {
+    "case_id": "V1-12",
+    "pmid": "41121230",
+    "pmcid": "PMC12538720",
+    "doi": "10.1186/s13256-025-05610-7",
+    "title": "Combined curettage, fibular and iliac bone grafting, and dynamic hip screw fixation for a femoral neck simple bone cyst in a child with excellent functional outcome: a case report",
+    "journal": "Journal of Medical Case Reports",
+    "year": 2025,
+    "license": "CC BY 4.0 (BMC standard licence; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "F, 14 th",
+    "truth_entity_id": "simple_bone_cyst",
+    "histopathology_quote": "Histological evaluation demonstrated features consistent with a simple bone cyst, characterized by fibrous cyst wall tissue infiltrated with mixed inflammatory cells ... without cellular atypia or malignant features.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "transverse": "central",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "expansion_shell",
+      "soft_tissue_mass": "absent",
+      "periosteal": "none"
+    },
+    "evidence": {
+      "age_group": "A 14-year-old Arab female, with no history of smoking",
+      "multiplicity": "a well-defined, radiolucent lesion in the proximal femur",
+      "bone_class": "a well-defined, radiolucent lesion in the proximal femur",
+      "longitudinal": "an expansile, osteolytic lesion involving the femoral neck",
+      "transverse": "the lesion was centrally located with mild cortical expansion",
+      "density": "an expansile, osteolytic lesion involving the femoral neck",
+      "margin_lodwick": "a well-defined, radiolucent lesion in the proximal femur",
+      "cortex": "expansile, osteolytic lesion ... with thinning of the surrounding cortex",
+      "soft_tissue_mass": "absence of periosteal reaction, and no evidence of soft tissue extension",
+      "periosteal": "absence of periosteal reaction"
+    },
+    "notes": "Presented with displaced sub-capital pathological fracture through the cyst. Physeal status not stated, hence 10-19_unknown. Longitudinal coded metaphysis by anatomical mapping of 'femoral neck' (text does not use the word metaphysis for this lesion). Cortex, periosteal and soft-tissue findings from CT. Matrix and size not stated.",
+    "_src": "group2.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "simple_bone_cyst",
+          "score": 21
+        },
+        {
+          "id": "aneurysmal_bone_cyst",
+          "score": 18
+        },
+        {
+          "id": "fibrous_dysplasia",
+          "score": 17
+        },
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 14
+        },
+        {
+          "id": "desmoplastic_fibroma",
+          "score": 14
+        }
+      ],
+      "truth_score": 21,
+      "n_features": 10
+    }
+  },
+  {
+    "case_id": "V1-13",
+    "pmid": "39295701",
+    "pmcid": "PMC11410064",
+    "doi": "10.7759/cureus.67210",
+    "title": "Enchondroma in the Fibular Diaphysis: A Case Report",
+    "journal": "Cureus",
+    "year": 2024,
+    "license": "CC BY 4.0 (Cureus publisher default; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "F, 46 th",
+    "truth_entity_id": "enchondroma",
+    "histopathology_quote": "proliferations of chondrocytes grouped in lobules with low cell density, and a relatively monomorphic and slightly hyperchromic nucleus ... more precisely enchondroma",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "40-59",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "transverse": "eccentric",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "expansion_shell",
+      "soft_tissue_mass": "absent",
+      "periosteal": "none",
+      "matrix": "chondroid",
+      "size_cm": "<2"
+    },
+    "evidence": {
+      "age_group": "A 46-year-old woman presented to our Emergency Orthopedics & Trauma Room",
+      "multiplicity": "the only finding being a solitary bony lesion measuring approximately 12/14 mm",
+      "bone_class": "located in the distal 1/3 fibula shaft",
+      "longitudinal": "located in the distal 1/3 fibula shaft",
+      "transverse": "The lesion has an eccentric location",
+      "density": "the internal matrix appears predominantly radiolucent",
+      "margin_lodwick": "a well-defined sclerotic margin",
+      "cortex": "increased the diameter of the distal diaphysis ... which caused the thinning of the bone cortex (CT)",
+      "soft_tissue_mass": "the surrounding soft tissues appear unremarkable, with no visible soft tissue mass or edema",
+      "periosteal": "no evidence of cortical breakthrough or periosteal reaction on X-ray",
+      "matrix": "a solitary bony lesion, with internal calcifications, sclerotic margin and radiolucent internal matrix (abstract)",
+      "size_cm": "measuring approximately 12/14 mm in the coronal plane"
+    },
+    "notes": "Atypical site (fibular diaphysis), eccentric, age 46. Radiograph: mild cortical thinning without breakthrough; CT additionally showed an undisplaced fracture path through the postero-lateral cortex (minor skiing trauma) - cortex coded expansion_shell from CT, not focal_breach. Body text hedges matrix as 'possible internal calcifications'; abstract states 'internal calcifications'. Diagnosis on resection specimen.",
+    "_src": "group3.json",
+    "result": {
+      "rank": 2,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 15
+        },
+        {
+          "id": "enchondroma",
+          "score": 13
+        },
+        {
+          "id": "fibrous_dysplasia",
+          "score": 13
+        },
+        {
+          "id": "intraosseous_lipoma",
+          "score": 10
+        },
+        {
+          "id": "non_ossifying_fibroma",
+          "score": 10
+        }
+      ],
+      "truth_score": 13,
+      "n_features": 12
+    }
+  },
+  {
+    "case_id": "V1-14",
+    "pmid": "36523692",
+    "pmcid": "PMC9744418",
+    "doi": "10.7759/cureus.31358",
+    "title": "Suave-Kapandji Reconstruction After Excision of the Distal Ulna for Chondrosarcoma: A Case Report",
+    "journal": "Cureus",
+    "year": 2022,
+    "license": "CC BY 4.0 (Cureus publisher default; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 62 th",
+    "truth_entity_id": "chondrosarcoma_central",
+    "histopathology_quote": "a hyaline cartilage neoplasm with a lobular architecture ... The tumor penetrated the cortex multifocally ... consistent with low-grade chondrosarcoma",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "transverse": "central",
+      "density": "lytic",
+      "cortex": "endosteal_scalloping",
+      "soft_tissue_mass": "absent",
+      "periosteal": "none",
+      "matrix": "chondroid"
+    },
+    "evidence": {
+      "age_group": "The patient was a 62-year-old man with no history of neoplasia",
+      "multiplicity": "a pathologic fracture of the distal ulna through a 1 cm x 2 cm centrally located, lytic lesion",
+      "bone_class": "Radiographs of the forearm demonstrated a pathologic fracture of the distal ulna",
+      "longitudinal": "lytic lesion of the distal 1/3 of the diaphysis",
+      "transverse": "a 1 cm x 2 cm centrally located, lytic lesion",
+      "density": "centrally located, lytic lesion of the distal 1/3 of the diaphysis",
+      "cortex": "There was deep endosteal scalloping extending to the periosteum in some locations",
+      "soft_tissue_mass": "There was no soft tissue mass (MRI)",
+      "periosteal": "There was no periosteal reaction",
+      "matrix": "The lesion contained a mineralized matrix suggestive of a cartilaginous neoplasm"
+    },
+    "notes": "Low-grade (grade 1) central chondrosarcoma / central atypical cartilaginous tumour per WHO 5th ed terminology used by the authors. Rare site (distal ulna) and presented with a pathological fracture after minor trauma. Margin not described on radiograph - left uncoded. Size left uncoded: radiograph 1 x 2 cm, resection specimen 2.5 x 1.5 x 1.2 cm. Diagnosis on en bloc resection specimen.",
+    "_src": "group3.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "chondrosarcoma_central",
+          "score": 13
+        },
+        {
+          "id": "enchondroma",
+          "score": 12
+        },
+        {
+          "id": "bone_infarct",
+          "score": 10
+        },
+        {
+          "id": "fibrous_dysplasia",
+          "score": 10
+        },
+        {
+          "id": "bone_metastasis",
+          "score": 9
+        }
+      ],
+      "truth_score": 13,
+      "n_features": 10
+    }
+  },
+  {
+    "case_id": "V1-15",
+    "pmid": "36176838",
+    "pmcid": "PMC9510032",
+    "doi": "10.7759/cureus.28449",
+    "title": "Limb Salvage Surgery With Mega-Prosthesis in a Case of Chondrosarcoma: A Case Report",
+    "journal": "Cureus",
+    "year": 2022,
+    "license": "CC BY 4.0 (Cureus publisher default; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 52 th",
+    "truth_entity_id": "clear_cell_chondrosarcoma",
+    "histopathology_quote": "the postop histopathology report showed clear cell chondrosarcoma; this was later confirmed on immunohistochemistry",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "transverse": "eccentric",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "focal_breach",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 52-year-old male, a driver by occupation",
+      "multiplicity": "the x-ray shows a lytic lesion in the proximal tibia",
+      "bone_class": "a lytic lesion in the proximal tibia",
+      "longitudinal": "lytic lesion in the proximal aspect of the tibia involving the epiphyseal-metaphyseal junction (Fig. 1)",
+      "transverse": "eccentric soft tissue hyperintense lesion in tibial condyle (MRI, Fig. 3)",
+      "density": "the x-ray shows a lytic lesion in the proximal tibia",
+      "margin_lodwick": "The CT scan shows a well-defined expansile lytic region",
+      "cortex": "well-defined expansile lytic region with areas of cortical erosion (CT)",
+      "size_cm": "The lesion approximately measures 7.2X5.8X5.1 cm"
+    },
+    "notes": "Epiphyseal-metaphyseal lytic lesion of proximal tibia with subarticular extension; CT text also says 'meta-diaphyseal region with subarticular extension'. Margin coded from CT (well-defined, no sclerosis mentioned). Cortex: CT shows expansile lesion with areas of cortical erosion - coded focal_breach; expansion_shell is an alternative reading. Soft-tissue mass, periosteal reaction and matrix not explicitly described - left uncoded. Initial CT-guided biopsy suggested CMF/GCT with myxoid change; final resection histopathology plus IHC confirmed clear cell chondrosarcoma.",
+    "_src": "group3.json",
+    "result": {
+      "rank": 2,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "giant_cell_tumour_of_bone",
+          "score": 17
+        },
+        {
+          "id": "clear_cell_chondrosarcoma",
+          "score": 12
+        },
+        {
+          "id": "chondrosarcoma_central",
+          "score": 11
+        },
+        {
+          "id": "skeletal_tuberculosis",
+          "score": 10
+        },
+        {
+          "id": "bone_metastasis",
+          "score": 9
+        }
+      ],
+      "truth_score": 12,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-16",
+    "pmid": "40520752",
+    "pmcid": "PMC12159614",
+    "doi": "10.13107/jocr.2025.v15.i06.5664",
+    "title": "Surgical Management of Snapping Quadriceps Caused by Distal Femur Osteochondroma: A Case Report",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2025,
+    "license": "CC BY-NC-SA 4.0 (JOCR publisher default; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 37 th",
+    "truth_entity_id": "osteochondroma",
+    "histopathology_quote": "Histopathological examination confirmed the diagnosis, showing well-differentiated cartilaginous tissue capped with perichondrium and no evidence of malignant transformation",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "transverse": "juxtacortical_continuous",
+      "density": "sclerotic",
+      "margin_lodwick": "not_applicable",
+      "size_cm": "2-5"
+    },
+    "evidence": {
+      "age_group": "A 37-year-old male presented with a 6-month history of progressive pain and swelling",
+      "multiplicity": "a pedunculated bony outgrowth emanating from the metaphyseal region, consistent with an osteochondroma",
+      "bone_class": "plain radiographs of the distal femur",
+      "longitudinal": "pedunculated bony outgrowth emanating from the metaphyseal region",
+      "transverse": "pedunculated osteochondroma ... bony outgrowth continuous with the cortex and medulla",
+      "density": "a pedunculated bony outgrowth emanating from the metaphyseal region",
+      "margin_lodwick": "surface lesion; no margin described (brief rule)",
+      "size_cm": "The resected specimen, measuring approximately 4 cm in diameter"
+    },
+    "notes": "Solitary pedunculated osteochondroma of the distal femoral metaphysis (anterior aspect). Density coded sclerotic because the lesion is described as a 'bony outgrowth'; no lytic component described. Size taken from resected specimen, not from the radiograph. MRI: cartilage cap <2 cm, no malignant transformation. Diagnosis on excision specimen. | Recoded 1.2.0: continuity coded with new value",
+    "_src": "group3.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "osteochondroma",
+          "score": 13
+        },
+        {
+          "id": "stress_fracture",
+          "score": 9
+        },
+        {
+          "id": "osteoid_osteoma",
+          "score": 8
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 8
+        },
+        {
+          "id": "osteoblastoma",
+          "score": 6
+        }
+      ],
+      "truth_score": 13,
+      "n_features": 8
+    }
+  },
+  {
+    "case_id": "V1-17",
+    "pmid": "25416085",
+    "pmcid": "PMC4251843",
+    "doi": "10.1186/1477-7819-12-354",
+    "title": "A giant periosteal chondroma of the distal femur successfully reconstructed with synthetic bone grafts and a bioresorbable plate: a case report",
+    "journal": "World Journal of Surgical Oncology",
+    "year": 2014,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "M, 17 th",
+    "truth_entity_id": "periosteal_chondroma",
+    "histopathology_quote": "a hyaline cartilage tumor arranged in a lobular pattern and covered by periosteum without cytologic atypia or mitosis ... The final pathological diagnosis was periosteal chondroma",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "transverse": "juxtacortical_surface",
+      "margin_lodwick": "IA",
+      "soft_tissue_mass": "present",
+      "size_cm": ">5",
+      "cortex": "saucerization"
+    },
+    "evidence": {
+      "age_group": "A 17-year-old boy presented to our hospital with mild pain in his right thigh",
+      "multiplicity": "the lesion was located on the anterior surface of the right distal femur",
+      "bone_class": "located on the anterior surface of the right distal femur",
+      "transverse": "located on the anterior surface of the right distal femur with cortical erosion, saucerization of the underlying cortex",
+      "margin_lodwick": "saucerization of the underlying cortex, and a rim of sclerosis",
+      "soft_tissue_mass": "computed tomography (CT) showed an extraskeletal mass with focal calcification",
+      "size_cm": "The mass measured 8.9 cm long by 2.7 cm wide with a maximum height of 3.1 cm",
+      "cortex": "cortical erosion, saucerization of the underlying cortex"
+    },
+    "notes": "Giant (8.9 cm) periosteal chondroma - size atypical; otherwise classic surface lesion with cortical saucerization and sclerotic rim, no intramedullary invasion on MRI. Cortex left uncoded: 'cortical erosion, saucerization of the underlying cortex' has no exact code in the vocabulary (surface scalloping, not endosteal). Longitudinal left uncoded: only 'distal femur' stated. Matrix left uncoded: CT 'focal calcification' without pattern description. Physeal status not stated. Diagnosis on intralesional resection specimen (no preoperative biopsy). | Recoded 1.2.0: saucerization coded with new value",
+    "_src": "group3.json",
+    "result": {
+      "rank": 3,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "osteosarcoma_periosteal",
+          "score": 11
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 8
+        },
+        {
+          "id": "periosteal_chondroma",
+          "score": 7
+        },
+        {
+          "id": "langerhans_cell_histiocytosis",
+          "score": 6
+        },
+        {
+          "id": "osteoblastoma",
+          "score": 6
+        }
+      ],
+      "truth_score": 7,
+      "n_features": 8
+    }
+  },
+  {
+    "case_id": "V1-18",
+    "pmid": "38222229",
+    "pmcid": "PMC10784761",
+    "doi": "10.7759/cureus.50439",
+    "title": "Bizarre Parosteal Osteochondromatous Proliferation (Nora's Lesion) in the Hand: A Case Report and a Review of the Literature",
+    "journal": "Cureus",
+    "year": 2023,
+    "license": "CC BY 4.0 (Cureus publisher default; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 35 th",
+    "truth_entity_id": "bpop_nora_lesion",
+    "histopathology_quote": "reported to be a Nora's lesion with the presence of fibrous tissue, bone, and cartilage harboring enlarged binucleated bizarre chondrocytes",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "solitary",
+      "bone_class": "small_tubular_hand_foot",
+      "longitudinal": "not_applicable",
+      "transverse": "juxtacortical_surface",
+      "density": "sclerotic",
+      "margin_lodwick": "not_applicable",
+      "cortex": "intact",
+      "size_cm": "2-5"
+    },
+    "evidence": {
+      "age_group": "A 35-year-old male patient attended our plastic surgery outpatient department",
+      "multiplicity": "There was no history of any other swelling in the body",
+      "bone_class": "just lying over the shaft of the fifth metacarpal bone",
+      "longitudinal": "metacarpal (not a long bone)",
+      "transverse": "a swelling with dense calcifications just lying over the shaft of the fifth metacarpal bone",
+      "density": "X-rays of the hand showed a swelling with dense calcifications",
+      "margin_lodwick": "surface lesion; no margin described (brief rule)",
+      "cortex": "metacarpal bones were normal in size and shape and apparently normal in outline without any erosions or irregularities",
+      "size_cm": "measuring approximately 3 cm x 2.5 cm in size"
+    },
+    "notes": "Classic BPOP: densely mineralized parosteal mass over the 5th metacarpal shaft without cortical erosion, extending to the 4th intermetacarpal space; 'calcifications were not uniform throughout the swelling'. Size from clinical palpation. Radiographic provisional diagnosis was osteochondroma. Found intra-operatively lying on the periosteum, not adherent. Diagnosis on excision specimen (blue bone, bizarre binucleated chondrocytes).",
+    "_src": "group3.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "bpop_nora_lesion",
+          "score": 12
+        },
+        {
+          "id": "osteochondroma",
+          "score": 8
+        },
+        {
+          "id": "osteosarcoma_parosteal",
+          "score": 8
+        },
+        {
+          "id": "stress_fracture",
+          "score": 7
+        },
+        {
+          "id": "osteoid_osteoma",
+          "score": 6
+        }
+      ],
+      "truth_score": 12,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-19",
+    "pmid": "37252020",
+    "pmcid": "PMC10211411",
+    "doi": "10.4103/sjmms.sjmms_350_22",
+    "title": "Osteoid Osteoma of the Proximal Humerus: A Case Report and Literature Review",
+    "journal": "Saudi Journal of Medicine & Medical Sciences",
+    "year": 2023,
+    "license": "CC BY-NC-SA 4.0 (journal default)",
+    "license_status": "unverified",
+    "patient": "M, 22 th",
+    "truth_entity_id": "osteoid_osteoma",
+    "histopathology_quote": "Histological examination of the lesion confirmed the diagnosis of osteoid osteoma",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "transverse": "cortical",
+      "density": "mixed",
+      "margin_lodwick": "IA",
+      "periosteal": "solid_thin",
+      "matrix": "osteoid",
+      "size_cm": "<2",
+      "clinical_flags": [
+        "night_pain_nsaid_relief"
+      ]
+    },
+    "evidence": {
+      "age_group": "A 22-year-old healthy male patient presented to our clinic",
+      "bone_class": "within the proximal humeral shaft",
+      "longitudinal": "medial aspect of the proximal meta-diaphyseal region of the right proximal humerus",
+      "transverse": "demonstrated the 7-mm intracortical nidus within the proximal humeral shaft",
+      "density": "a small radiolucent nidus within the area of cortical thickening and reactive sclerosis",
+      "margin_lodwick": "small 7-mm well-defined round lucent nidus within the anterior cortex ... with surrounding periosteal sclerosis",
+      "periosteal": "surrounding periosteal sclerosis and thickening of the anterior cortex",
+      "matrix": "A small central calcification is seen within the nidus",
+      "size_cm": "the 7-mm intracortical nidus",
+      "clinical_flags": "The pain increased at night and was relieved by salicylates"
+    },
+    "notes": "Radiograph (frontal/axillary views) shows lucent nidus in thickened sclerotic cortex; CT confirms 7-mm nidus with central calcification. Text once calls it 'multifocal osteoid osteoma' but describes and treats a single nidus, so multiplicity left uncoded. Cortex and soft tissue not explicitly described, left uncoded. 'density: mixed' codes the lucent nidus plus reactive sclerosis. Diagnosis confirmed on core biopsy at CT-guided RFA. Licence: get_copyright_status returned no licence metadata; SJMMS (Wolters Kluwer Medknow) publishes under CC BY-NC-SA 4.0 by default; verify on article page.",
+    "_src": "group4.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "osteoid_osteoma",
+          "score": 20
+        },
+        {
+          "id": "adamantinoma_ofd_spectrum",
+          "score": 12
+        },
+        {
+          "id": "stress_fracture",
+          "score": 12
+        },
+        {
+          "id": "non_ossifying_fibroma",
+          "score": 11
+        },
+        {
+          "id": "osteoblastoma",
+          "score": 8
+        }
+      ],
+      "truth_score": 20,
+      "n_features": 10
+    }
+  },
+  {
+    "case_id": "V1-20",
+    "pmid": "39848079",
+    "pmcid": "PMC11795071",
+    "doi": "10.1016/j.ijscr.2025.110924",
+    "title": "Delayed diagnosis of spinal osteoblastoma presenting with radicular pain and scoliosis: A case report",
+    "journal": "International Journal of Surgery Case Reports",
+    "year": 2025,
+    "license": "CC BY-NC-ND 4.0 (journal default)",
+    "license_status": "unverified",
+    "patient": "M, 19 th",
+    "truth_entity_id": "osteoblastoma",
+    "histopathology_quote": "Histological examination confirmed the diagnosis of osteoblastoma",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_closed",
+      "multiplicity": "solitary",
+      "bone_class": "spine_posterior",
+      "longitudinal": "not_applicable",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "focal_breach",
+      "matrix": "osteoid"
+    },
+    "evidence": {
+      "age_group": "A 19-year-old man with no significant medical history",
+      "multiplicity": "a well-defined lytic lesion centered on the right inferior articular process of L3",
+      "bone_class": "lytic image on the right inferior articular process (IAP) of L3",
+      "longitudinal": "spine posterior element (inferior articular process of L3)",
+      "density": "X-rays ... displayed a lytic image on the right inferior articular process (IAP) of L3",
+      "margin_lodwick": "well-defined lytic lesion ... surrounded by osteocondensation with indistinct borders",
+      "cortex": "A calcified nidus causing cortical disruption",
+      "matrix": "A calcified nidus causing cortical disruption was surrounded by osteocondensation"
+    },
+    "notes": "Radiograph: lytic lesion of L3 right inferior articular process with scoliotic posture; CT adds calcified nidus, cortical disruption and surrounding sclerosis. Pain was nocturnal but 'unresponsive to anti-inflammatory medications', so night_pain_nsaid_relief NOT coded. MRI shows oedema extending into psoas/paravertebral muscles 'without any distinguishable collection' - oedema, not mass, so soft_tissue_mass left uncoded. Size not stated. Licence: get_copyright_status returned 'Copyright © 2025 The Authors. Published by Elsevier Ltd.. All rights reserved' with no CC licence; IJSCR is an Elsevier open-access journal (CC BY-NC-ND 4.0 default) - verify on article page before reuse.",
+    "_src": "group4.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "osteoblastoma",
+          "score": 10
+        },
+        {
+          "id": "osteoid_osteoma",
+          "score": 7
+        },
+        {
+          "id": "intraosseous_lipoma",
+          "score": 4
+        },
+        {
+          "id": "chondroblastoma",
+          "score": 3
+        },
+        {
+          "id": "fibrous_dysplasia",
+          "score": 3
+        }
+      ],
+      "truth_score": 10,
+      "n_features": 8
+    }
+  },
+  {
+    "case_id": "V1-21",
+    "pmid": "38618445",
+    "pmcid": "PMC11009832",
+    "doi": "10.7759/cureus.56052",
+    "title": "Diagnosis and Management of Monostotic Fibrous Dysplasia of the Tibia in an Adolescent Patient: A Case Report",
+    "journal": "Cureus",
+    "year": 2024,
+    "license": "CC BY 4.0 (journal default)",
+    "license_status": "unverified",
+    "patient": "M, 17 th",
+    "truth_entity_id": "fibrous_dysplasia",
+    "histopathology_quote": "histopathology, which showed fibrous tissue composed of spindle cells with tapered nuclei. It also showed bone trabeculae composed of curvilinear woven bone arising from fibrous tissue",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "expansion_shell",
+      "soft_tissue_mass": "absent",
+      "periosteal": "none",
+      "matrix": "ground_glass",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A male patient, 17 years old, presented to the orthopedic department",
+      "multiplicity": "These findings established the diagnosis of MFD [monostotic fibrous dysplasia] of the right tibia",
+      "bone_class": "bony swelling over the mid-shaft of the right tibia",
+      "longitudinal": "a well-defined diaphyseal lesion of size 10.3 x 2.8 cm in the tibia",
+      "density": "An osteolytic lesion with a ground-glass appearance involving the proximal third to the mid-shaft",
+      "margin_lodwick": "well-defined diaphyseal lesion ... with a narrow zone of transition",
+      "cortex": "causing thinning of the anterior and medial cortex ... Cortical thinning and expansion of the affected bone",
+      "soft_tissue_mass": "MRI revealed no evidence of surrounding soft tissue invasion",
+      "periosteal": "There was no evidence of any pathological fracture or periosteal reaction",
+      "matrix": "An osteolytic lesion with a ground-glass appearance",
+      "size_cm": "lesion of size 10.3 x 2.8 cm"
+    },
+    "notes": "Radiograph AP/lateral: multiloculated osteolytic ground-glass lesion, proximal third to mid-shaft tibia, cortical thinning, no periosteal reaction. Margin from MRI ('well-defined ... narrow zone of transition'), no sclerotic rim mentioned -> IB. Physis status not stated -> 10-19_unknown. Transverse position not stated. Cureus articles are CC BY 4.0 by policy; get_copyright_status returned no licence field.",
+    "_src": "group4.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "fibrous_dysplasia",
+          "score": 17
+        },
+        {
+          "id": "adamantinoma_ofd_spectrum",
+          "score": 12
+        },
+        {
+          "id": "non_ossifying_fibroma",
+          "score": 12
+        },
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 10
+        },
+        {
+          "id": "osteoblastoma",
+          "score": 8
+        }
+      ],
+      "truth_score": 17,
+      "n_features": 11
+    }
+  },
+  {
+    "case_id": "V1-22",
+    "pmid": "38192952",
+    "pmcid": "PMC10772315",
+    "doi": "10.7759/cureus.50214",
+    "title": "Adamantinoma: An Uncommon Cause of Bone Pain in a Young Adolescent Male",
+    "journal": "Cureus",
+    "year": 2023,
+    "license": "CC BY 4.0 (journal default)",
+    "license_status": "unverified",
+    "patient": "M, 17 th",
+    "truth_entity_id": "adamantinoma_ofd_spectrum",
+    "histopathology_quote": "a combination of epithelial and fibrous mesenchymal cells; the nest of epithelial cells was seen arranged in a palisading pattern; the histopathological features confirmed the diagnosis of adamantinoma",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "transverse": "cortical",
+      "density": "mixed",
+      "margin_lodwick": "IA",
+      "cortex": "expansion_shell",
+      "soft_tissue_mass": "absent",
+      "periosteal": "none"
+    },
+    "evidence": {
+      "age_group": "A 17-year-old boy presented with a four-year history of pain and swelling in the right leg",
+      "multiplicity": "a well-defined, expansile lytic-sclerotic lesion ... in the proximal tibia",
+      "bone_class": "multiple septa within the lesion in the proximal tibia",
+      "longitudinal": "a defined cortical-based diaphyseal lesion was seen in the anterior aspect of the proximal tibial shaft",
+      "transverse": "cortical-based diaphyseal lesion ... involving the cortex and medulla",
+      "density": "a well-defined, expansile lytic-sclerotic lesion",
+      "margin_lodwick": "well-defined, expansile lytic-sclerotic lesion with a partially sclerotic border",
+      "cortex": "expansile lytic lesion noted along the anterior aspect of the tibia involving the cortex and medulla",
+      "soft_tissue_mass": "There was no evidence of periosteal reaction or any soft tissue involvement",
+      "periosteal": "There was no evidence of periosteal reaction or any soft tissue involvement"
+    },
+    "notes": "Classic adamantinoma: anterior tibial cortex-based, expansile, lytic-sclerotic, septated, partially sclerotic border, narrow zone of transition on MRI. History of tibial fracture at the same site 2 years earlier treated with cast (no surgery/radiation/denosumab); imaging at presentation described without fracture, so case retained. Matrix and size not stated. Cureus articles are CC BY 4.0 by policy; get_copyright_status returned no licence field.",
+    "_src": "group4.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "adamantinoma_ofd_spectrum",
+          "score": 17
+        },
+        {
+          "id": "fibrous_dysplasia",
+          "score": 16
+        },
+        {
+          "id": "non_ossifying_fibroma",
+          "score": 16
+        },
+        {
+          "id": "osteoid_osteoma",
+          "score": 14
+        },
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 13
+        }
+      ],
+      "truth_score": 17,
+      "n_features": 10
+    }
+  },
+  {
+    "case_id": "V1-23",
+    "pmid": "40099094",
+    "pmcid": "PMC11913065",
+    "doi": "10.7759/cureus.79050",
+    "title": "Desmoplastic Fibroma of the Ulna Bone: A Case Report of a 16-Year-Old Girl",
+    "journal": "Cureus",
+    "year": 2025,
+    "license": "CC BY 4.0 (journal default)",
+    "license_status": "unverified",
+    "patient": "F, 16 th",
+    "truth_entity_id": "desmoplastic_fibroma",
+    "histopathology_quote": "a spindle cell lesion composed of mature fibroblasts embedded in abundant collagen with thin-walled, dilated vascular channels, consistent with desmoplastic fibroma",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "density": "lytic",
+      "cortex": "focal_breach",
+      "soft_tissue_mass": "absent",
+      "periosteal": "none",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 16-year-old girl was referred to our tertiary care center",
+      "multiplicity": "No aggressive periosteal reactions or additional lesions were seen",
+      "bone_class": "a destructive right ulna bone lesion detected on plain radiographs",
+      "longitudinal": "an expansive lytic lesion located in the metaphysis, extending into the epiphyseal and diaphyseal regions",
+      "density": "Plain radiographs revealed a distal ulna lytic lesion with cortical thinning, breaches",
+      "cortex": "significant cortical thinning and multiple areas of cortical breakthrough without displacement",
+      "soft_tissue_mass": "The lack of extraosseous soft tissue involvement in our case",
+      "periosteal": "No aggressive periosteal reactions or additional lesions were seen",
+      "size_cm": "The lesion measured 1.5 x 1.6 x 6.4 cm"
+    },
+    "notes": "Radiograph: expansile lytic distal ulna lesion with cortical thinning and breaches; CT metaphyseal-centred extending to epiphysis and diaphysis (MRI text says 'centered at the distal ulna epiphysis' - metaphysis coded from CT). Margin (Lodwick) not explicitly described for this patient in the case text, left uncoded. 'periosteal: none' coded from 'No aggressive periosteal reactions' - slightly weaker than an explicit 'no periosteal reaction'. Transverse location and matrix not stated. Ulna is a rare site but imaging pattern typical. Cureus articles are CC BY 4.0 by policy; get_copyright_status returned no licence field.",
+    "_src": "group4.json",
+    "result": {
+      "rank": 10,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "simple_bone_cyst",
+          "score": 14
+        },
+        {
+          "id": "aneurysmal_bone_cyst",
+          "score": 12
+        },
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 12
+        },
+        {
+          "id": "non_ossifying_fibroma",
+          "score": 11
+        },
+        {
+          "id": "giant_cell_tumour_of_bone",
+          "score": 10
+        }
+      ],
+      "truth_score": 9,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-24",
+    "pmid": "42130999",
+    "pmcid": "PMC13162038",
+    "doi": "10.13107/jocr.2026.v16.i05.7256",
+    "title": "Solitary Diaphyseal Langerhans Cell Histiocytosis of Femur in an Infant - A Case Report",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2026,
+    "license": "CC BY-NC-SA 4.0 (journal default)",
+    "license_status": "unverified",
+    "patient": "M, 8 bulan",
+    "truth_entity_id": "langerhans_cell_histiocytosis",
+    "histopathology_quote": "These findings were histopathologically suggestive of LCH ... the neoplastic cells were positive for S100 (Histiocytic marker) and CD1a (Langerhans cell specific marker)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "0-9",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "focal_breach",
+      "clinical_flags": [
+        "fever_or_infection_signs"
+      ],
+      "periosteal": "present_unspecified"
+    },
+    "evidence": {
+      "age_group": "A 8 months well-nourished boy was brought to our hospital",
+      "multiplicity": "Positron emission tomography computed tomography revealed no other lesions elsewhere",
+      "bone_class": "X-ray of the right femur revealed punched out lytic lesion",
+      "longitudinal": "Diaphyseal lytic lesion with cortical thickening and periosteal reaction",
+      "density": "punched out lytic lesion with periosteal reaction over the shaft region",
+      "margin_lodwick": "punched out lytic lesion",
+      "cortex": "cortical thickening, focal cortical defect, periosteal reaction and surrounding fluid collection",
+      "clinical_flags": "white blood cell count of 20810 cells/cumm and C-reactive protein level of 20.7 mg/dL; these values suggestive of acute osteomyelitis",
+      "periosteal": "periosteal reaction present, type not described"
+    },
+    "notes": "Radiograph: punched-out diaphyseal lytic femoral lesion with cortical thickening and periosteal reaction, mimicking osteomyelitis. Periosteal reaction is explicitly PRESENT but its type (solid/lamellated/etc.) is not described, so 'periosteal' left uncoded rather than guessed - scorer should treat as 'present, type unspecified'. 'IB' coded from 'punched out' (sharply marginated, no sclerotic rim mentioned). Flag fever_or_infection_signs coded from raised WBC/CRP; patient had no fever. Cortex focal_breach from MRI 'focal cortical defect'. Published 2026 (JOCR, Indian Orthopaedic Research Group); JOCR licence is CC BY-NC-SA 4.0 by policy; get_copyright_status returned no licence field. | Recoded 1.2.0: periosteal present_unspecified",
+    "_src": "group4.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "langerhans_cell_histiocytosis",
+          "score": 15
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 13
+        },
+        {
+          "id": "ewing_sarcoma",
+          "score": 11
+        },
+        {
+          "id": "aneurysmal_bone_cyst",
+          "score": 10
+        },
+        {
+          "id": "simple_bone_cyst",
+          "score": 10
+        }
+      ],
+      "truth_score": 15,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-25",
+    "pmid": "40351619",
+    "pmcid": "PMC12064254",
+    "doi": "10.13107/jocr.2025.v15.i05.5566",
+    "title": "Occult Papillary Carcinoma Thyroid with Solitary Appendicular Bone Metastasis in Proximal Humerus - A Case Report",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2025,
+    "license": "CC BY-NC-SA 4.0 (journal standard; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "F, 70s (exact age not given)",
+    "truth_entity_id": "bone_metastasis",
+    "histopathology_quote": "The morphological features, along with immunohistochemistry, confirmed the diagnosis of metastatic papillary thyroid carcinoma (PTC).",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "density": "lytic",
+      "margin_lodwick": "II",
+      "cortex": "destruction",
+      "soft_tissue_mass": "present",
+      "periosteal": "present_unspecified"
+    },
+    "evidence": {
+      "age_group": "A woman in her 70s presented to our tertiary specialist unit",
+      "multiplicity": "Solitary Appendicular Bone Metastasis in Proximal Humerus; FDG avid lytic expansile lesion ... in the right proximal humerus",
+      "bone_class": "lytic lesion involving the proximal part of the humerus",
+      "density": "Plain radiographs revealed an expansile, lytic lesion involving the proximal part of the humerus",
+      "margin_lodwick": "displaying a moth-eaten appearance, endosteal scalloping, and periosteal reaction",
+      "cortex": "cortical breaches at multiple locations; CT: cortical destruction and extension to the adjacent soft-tissue planes",
+      "soft_tissue_mass": "and the presence of a soft-tissue component",
+      "periosteal": "periosteal reaction present but pattern not specified"
+    },
+    "notes": "Primary (papillary thyroid carcinoma) was occult and found only on metastatic work-up, so known_primary_malignancy flag NOT set. Radiograph text is internally inconsistent: 'moth-eaten appearance' yet 'narrow zone of transition'; coded II per explicit moth-eaten wording. Periosteal reaction present but pattern not specified, so periosteal left uncoded. Lesion involves humeral head and upper shaft (epiphysis to diaphysis) so longitudinal left uncoded. Pathological fracture at head-neck junction on CT. | Recoded 1.2.0: periosteal present_unspecified",
+    "_src": "group5.json",
+    "result": {
+      "rank": 2,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "primary_bone_lymphoma",
+          "score": 14
+        },
+        {
+          "id": "bone_metastasis",
+          "score": 12
+        },
+        {
+          "id": "chondrosarcoma_central",
+          "score": 11
+        },
+        {
+          "id": "osteosarcoma_conventional",
+          "score": 11
+        },
+        {
+          "id": "osteosarcoma_telangiectatic",
+          "score": 11
+        }
+      ],
+      "truth_score": 12,
+      "n_features": 8
+    }
+  },
+  {
+    "case_id": "V1-26",
+    "pmid": "41646436",
+    "pmcid": "PMC12867924",
+    "doi": "10.3389/fonc.2026.1503479",
+    "title": "Solitary plasmacytoma of the tibia: literature review and case report",
+    "journal": "Frontiers in Oncology",
+    "year": 2026,
+    "license": "CC BY 4.0 (Frontiers standard; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "F, 34 th",
+    "truth_entity_id": "plasmacytoma_myeloma",
+    "histopathology_quote": "tumor cells were round and oval, resembling mature plasma cells, with positive expressions of CD138, MUM1, CD79a, Kappa ... diagnosed with plasma cell myeloma",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "intact",
+      "soft_tissue_mass": "absent",
+      "periosteal": "none"
+    },
+    "evidence": {
+      "age_group": "A 34-year-old woman with right calf pain for over a month",
+      "multiplicity": "SPECT whole-body bone imaging, which showed no skeletal abnormalities except for increased radioactivity uptake in the right tibia",
+      "bone_class": "low-density bone destruction in the patient's right upper tibia",
+      "density": "X-ray shows a low-density shadow along the longitudinal axis at the proximal end of the right tibia",
+      "margin_lodwick": "without periosteal reaction and sclerotic rims; radiographic and CT findings of this patient are consistent with ... well-defined, homogeneous density, no sclerotic rim",
+      "cortex": "CT showed that the normal trabecular structure of the proximal end of tibia disappeared, the cortical bone was intact",
+      "soft_tissue_mass": "and no obvious soft tissue mass was found",
+      "periosteal": "without periosteal reaction and sclerotic rims"
+    },
+    "notes": "Solitary bone plasmacytoma in an appendicular bone of a young adult; bone marrow, SPEP and Bence-Jones negative. Margin IB relies partly on the authors' statement that this case matches the literature pattern (well-defined, no sclerotic rim); the figure legend itself only states 'no sclerotic rims'. Longitudinal site stated only as 'proximal end'/'upper tibia' without metaphysis/epiphysis wording, so left uncoded. Later local soft-tissue recurrence after surgery not coded (post-treatment).",
+    "_src": "group5.json",
+    "result": {
+      "rank": 21,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "giant_cell_tumour_of_bone",
+          "score": 13
+        },
+        {
+          "id": "clear_cell_chondrosarcoma",
+          "score": 11
+        },
+        {
+          "id": "intraosseous_ganglion_geode",
+          "score": 11
+        },
+        {
+          "id": "simple_bone_cyst",
+          "score": 11
+        },
+        {
+          "id": "bone_infarct",
+          "score": 10
+        }
+      ],
+      "truth_score": 7,
+      "n_features": 8
+    }
+  },
+  {
+    "case_id": "V1-27",
+    "pmid": "42261514",
+    "pmcid": "PMC13242908",
+    "doi": "10.7759/cureus.108491",
+    "title": "Sacral Chordoma: Multimodality Imaging and Radiologic-Pathologic Correlation of a Rare Malignant Sacral Tumor",
+    "journal": "Cureus",
+    "year": 2026,
+    "license": "CC BY 4.0 (Cureus standard; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "F, 63 th",
+    "truth_entity_id": "chordoma",
+    "histopathology_quote": "Large vacuolated physaliphorous cells with abundant eosinophilic cytoplasm were identified, confirming the diagnosis of chordoma",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "solitary",
+      "bone_class": "sacrum",
+      "longitudinal": "not_applicable",
+      "transverse": "central",
+      "density": "lytic",
+      "cortex": "destruction",
+      "soft_tissue_mass": "present",
+      "periosteal": "none",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 63-year-old woman presented with gradually progressive sacral pain for six months",
+      "multiplicity": "a large lobulated expansile destructive lytic lesion involving the sacrum from the S2 vertebral level to the distal sacrococcygeal segments",
+      "bone_class": "destructive lytic lesion involving the sacrum from the S2 vertebral level to the distal sacrococcygeal segments",
+      "longitudinal": "sacrum (not a long bone)",
+      "transverse": "a lobulated destructive lytic lesion centered within the sacrum; characteristic midline location",
+      "density": "CT imaging revealed a large lobulated expansile destructive lytic lesion involving the sacrum",
+      "cortex": "Extensive osseous destruction with cortical breach was present",
+      "soft_tissue_mass": "accompanied by a bulky soft tissue component ... large presacral soft tissue component",
+      "periosteal": "No aggressive periosteal reaction was identified",
+      "size_cm": "lobulated sacral mass measuring approximately 9.8 x 8.2 x 11 cm"
+    },
+    "notes": "Plain radiograph was subtle (non-visualization of distal sacral segments, presacral soft-tissue fullness); lytic/cortex/soft-tissue features taken from CT/MRI as the brief permits. 'Multiple chunky internal calcifications' on CT not mapped to the matrix vocabulary (chordoma calcification is sequestered bone/dystrophic, not chondroid), so matrix left uncoded. Margin not coded because no Lodwick-type wording (well/ill-defined) was given.",
+    "_src": "group5.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "chordoma",
+          "score": 16
+        },
+        {
+          "id": "bone_metastasis",
+          "score": 13
+        },
+        {
+          "id": "chondrosarcoma_central",
+          "score": 12
+        },
+        {
+          "id": "plasmacytoma_myeloma",
+          "score": 12
+        },
+        {
+          "id": "primary_bone_lymphoma",
+          "score": 12
+        }
+      ],
+      "truth_score": 16,
+      "n_features": 10
+    }
+  },
+  {
+    "case_id": "V1-28",
+    "pmid": "40735730",
+    "pmcid": "PMC12301156",
+    "doi": "10.1002/ccr3.70644",
+    "title": "A Rare Cause of Recurrent Left Knee Pain in an Adolescent Male: A Case Report of Distal Femoral Brodie's Abscess",
+    "journal": "Clinical Case Reports",
+    "year": 2025,
+    "license": "CC BY 4.0 (Wiley Clinical Case Reports standard; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 15 th",
+    "truth_entity_id": "osteomyelitis",
+    "histopathology_quote": "Intraoperative cultures indicated the presence of Klebsiella species (deep tissue specimens also sent for histopathological evaluation)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "focal_breach"
+    },
+    "evidence": {
+      "age_group": "A 15-year-old patient in otherwise good health presents ... with left knee pain",
+      "multiplicity": "a properly defined and well-corticated osteolytic lesion with a sclerotic rim on the distal femur",
+      "bone_class": "osteolytic lesion with a sclerotic rim on the distal femur",
+      "longitudinal": "linear abnormal signal intensity at the epiphyseal/metaphyseal junction of the left femur extending superiorly in the medullary cavity",
+      "density": "well-defined osteolytic lesion extending to epiphysis with sclerotic rim",
+      "margin_lodwick": "properly defined and well-corticated osteolytic lesion with a sclerotic rim",
+      "cortex": "at the postero-lateral cortical break that is hypo-intense on T1"
+    },
+    "notes": "Subacute osteomyelitis (Brodie abscess) confirmed microbiologically (Klebsiella on intraoperative culture); MRI penumbra sign. Patient afebrile (99.1 F), ESR/CRP only slightly raised, so fever_or_infection_signs flag NOT set. Lesion straddles the epiphyseal/metaphyseal junction (figure: 'extending to epiphysis'); coded metaphysis as the main site. Physeal status not stated -> 10-19_unknown. Periosteal reaction and soft-tissue mass not mentioned, left uncoded.",
+    "_src": "group5.json",
+    "result": {
+      "rank": 3,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "simple_bone_cyst",
+          "score": 14
+        },
+        {
+          "id": "chondromyxoid_fibroma",
+          "score": 13
+        },
+        {
+          "id": "osteomyelitis",
+          "score": 13
+        },
+        {
+          "id": "aneurysmal_bone_cyst",
+          "score": 12
+        },
+        {
+          "id": "non_ossifying_fibroma",
+          "score": 12
+        }
+      ],
+      "truth_score": 13,
+      "n_features": 7
+    }
+  },
+  {
+    "case_id": "V1-29",
+    "pmid": "31448121",
+    "pmcid": "PMC6688143",
+    "doi": "10.1177/2050313X19869455",
+    "title": "Tuberculosis osteomyelitis of the tibia mimicking Brodie abscess: A case report and review of the literature",
+    "journal": "SAGE Open Medical Case Reports",
+    "year": 2019,
+    "license": "CC BY-NC 4.0",
+    "license_status": "verified",
+    "patient": "M, 65 th",
+    "truth_entity_id": "skeletal_tuberculosis",
+    "histopathology_quote": "caseating granulomas with Langhans giant cells ... M. tuberculosis-specific DNA was detected by real-time PCR ... complex was produced ... in the Lowenstein-Jensen medium",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "transverse": "central",
+      "density": "mixed",
+      "margin_lodwick": "IA",
+      "clinical_flags": [
+        "fever_or_infection_signs"
+      ],
+      "periosteal": "present_unspecified"
+    },
+    "evidence": {
+      "age_group": "A 65-year-old male patient presented to our clinic with pain, swelling and sensitivity in the left leg",
+      "multiplicity": "An expansile lesion with intramedullary sclerosis in the metaphyseal-diaphyseal region (single tibial lesion)",
+      "bone_class": "starting from the tibia, below the diaphyseal region, and extending to the metaphyseal region",
+      "longitudinal": "In the metaphyseal-diaphyseal region, a significant cortex thickness with an irregular contour",
+      "transverse": "In the intramedullary region, areas surrounded with a sclerotic halo and a high fluid density were detected",
+      "density": "Intramedullary sclerosis accompanied by cortical thickness and multifocal radiolucent areas were observed in the direct roentgenograms",
+      "margin_lodwick": "areas surrounded with a sclerotic halo ... the area with high fluid density and a thin sclerotic halo",
+      "clinical_flags": "Chronic sinus orifice, pain, edema and minimal temperature increase were observed in the medial leg",
+      "periosteal": "periosteal reaction present but pattern unspecified"
+    },
+    "notes": "Chronic (12-year) tibial infection with sinus tract and prior antibiotic courses; imaging read as Brodie abscess before TB was proven by histology + PCR + culture. No systemic fever ('No fever was detected'), flag set on the basis of local infection signs (sinus, local warmth). Cortex described as thickened with irregular contour (no vocabulary match) and periosteal reaction present but pattern unspecified, so both left uncoded. 'Multifocal radiolucent areas' are within one bone; multiplicity coded solitary (one bone involved). | Recoded 1.2.0: periosteal present_unspecified",
+    "_src": "group5.json",
+    "result": {
+      "rank": 7,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "osteomyelitis",
+          "score": 15
+        },
+        {
+          "id": "bone_infarct",
+          "score": 12
+        },
+        {
+          "id": "stress_fracture",
+          "score": 10
+        },
+        {
+          "id": "chondrosarcoma_central",
+          "score": 9
+        },
+        {
+          "id": "fibrous_dysplasia",
+          "score": 9
+        }
+      ],
+      "truth_score": 8,
+      "n_features": 9
+    }
+  },
+  {
+    "case_id": "V1-31",
+    "pmid": "31991305",
+    "pmcid": "PMC6994264",
+    "doi": "10.1016/j.ijscr.2019.12.042",
+    "title": "Primary hyperparathyroidism with extensive brown tumours and distal humerus fracture-A case report",
+    "journal": "International Journal of Surgery Case Reports",
+    "year": 2020,
+    "license": "CC BY-NC-ND 4.0 (IJSCR standard); get_copyright_status returned 'All rights reserved' boilerplate",
+    "license_status": "unverified",
+    "patient": "F, 25 th",
+    "truth_entity_id": "brown_tumour",
+    "histopathology_quote": "The biopsy report of the tumour lesion ... showed multiple giant cells and some fibroblasts suggestive of a brown tumour or giant-cell tumour",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "multiple",
+      "bone_class": "long_bone",
+      "density": "lytic",
+      "cortex": "focal_breach",
+      "soft_tissue_mass": "present"
+    },
+    "evidence": {
+      "age_group": "A 25 Year old woman had a trivial trauma 1 month back presented with pain",
+      "multiplicity": "Plain digital radiographs of the affected bones (left proximal tibia, left clavicle and left distal humerus) revealed multiple bony osteolytic expansile lesions",
+      "bone_class": "osteolytic lesion in distal humerus",
+      "density": "multiple bony osteolytic expansile lesions with cortical thinning, diffuse osteoporosis, and sub periosteal bone resorption",
+      "cortex": "MRI: It was a well-defined lesion, and was extending into the soft tissue through a break in the medial cortex",
+      "soft_tissue_mass": "extending into the soft tissue through a break in the medial cortex"
+    },
+    "notes": "Index lesion = distal humerus with pathological fracture; biopsy giant-cell-rich lesion with PTH 532 pg/mL, Ca 10.6 mg/dL, sestamibi-positive parathyroid adenoma -> brown tumour. Radiograph: expansile osteolytic lesions with cortical thinning (expansion_shell pattern) but MRI shows cortical break with soft-tissue extension, probably at the fracture; coded the more advanced cortex finding. Margin 'well-defined' is from MRI only, so margin_lodwick left uncoded. Licence: PubMed copyright line is Elsevier boilerplate; IJSCR articles are normally CC BY-NC-ND 4.0 - confirm on the PMC page. CC BY alternative with weaker radiograph text: PMID 35287634 / PMC8919606 (BMC Endocr Disord 2022, 44M proximal humerus).",
+    "_src": "group5.json",
+    "result": {
+      "rank": 15,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "ewing_sarcoma",
+          "score": 12
+        },
+        {
+          "id": "primary_bone_lymphoma",
+          "score": 11
+        },
+        {
+          "id": "giant_cell_tumour_of_bone",
+          "score": 10
+        },
+        {
+          "id": "osteosarcoma_telangiectatic",
+          "score": 9
+        },
+        {
+          "id": "chondrosarcoma_central",
+          "score": 8
+        }
+      ],
+      "truth_score": 5,
+      "n_features": 6
+    }
+  },
+  {
+    "case_id": "V1-32",
+    "pmid": "42859654",
+    "pmcid": "PMC13653146",
+    "doi": "10.1002/ccr3.73719",
+    "title": "Symptomatic Calcaneal Intraosseous Lipoma Mimicking Refractory Heel Pain: A Case Report and Review of the Literature",
+    "journal": "Clinical Case Reports",
+    "year": 2026,
+    "license": "CC BY 4.0 (Wiley Clinical Case Reports standard; not returned by get_copyright_status)",
+    "license_status": "unverified",
+    "patient": "M, 52 th",
+    "truth_entity_id": "intraosseous_lipoma",
+    "histopathology_quote": "Histopathological examination ... revealed mature adipose tissue with fat necrosis, cystic degeneration ... classified as a Milgram Stage 3 intraosseous lipoma",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "multiplicity": "solitary",
+      "bone_class": "calcaneus",
+      "longitudinal": "not_applicable",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "intact",
+      "periosteal": "none"
+    },
+    "evidence": {
+      "age_group": "A 52-year-old male patient with moderate physical activity presented ... with persistent pain in the left heel",
+      "multiplicity": "a well-defined, radiolucent lesion with distinct margins in the body of the calcaneus",
+      "bone_class": "radiolucent lesion with distinct margins in the body of the calcaneus",
+      "longitudinal": "calcaneus (not a long bone)",
+      "density": "Conventional lateral radiographs revealed a well-defined, radiolucent lesion",
+      "margin_lodwick": "well-defined, radiolucent lesion with distinct margins ... and central calcification",
+      "cortex": "No periosteal reaction or cortical breakthrough was observed",
+      "periosteal": "No periosteal reaction or cortical breakthrough was observed"
+    },
+    "notes": "Central dystrophic calcification (Cockade sign) present; not mapped to matrix vocabulary (none/osteoid/chondroid/ground_glass) so matrix left uncoded. CT noted marked cortical thinning without breakthrough; radiograph wording ('no cortical disruption') used for cortex = intact. MRI not performed (claustrophobia). No sclerotic rim mentioned, hence IB rather than IA.",
+    "_src": "group5.json",
+    "result": {
+      "rank": 1,
+      "excluded_by": [],
+      "top5": [
+        {
+          "id": "intraosseous_lipoma",
+          "score": 13
+        },
+        {
+          "id": "intraosseous_ganglion_geode",
+          "score": 10
+        },
+        {
+          "id": "plasmacytoma_myeloma",
+          "score": 10
+        },
+        {
+          "id": "brown_tumour",
+          "score": 9
+        },
+        {
+          "id": "enchondroma",
+          "score": 9
+        }
+      ],
+      "truth_score": 13,
+      "n_features": 8
+    }
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "case_id": "V4-17",
+    "source_type": "review",
+    "figure": "Fig. 1",
+    "confirmation": "histology_stated",
+    "pmid": "32335707",
+    "pmcid": "PMC7360539",
+    "doi": "10.1007/s00256-020-03449-1",
+    "title": "Radiological findings of denosumab treatment for giant cell tumours of bone",
+    "journal": "Skeletal Radiology",
+    "year": 2020,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "F, 38 th",
+    "truth_entity_id": "giant_cell_tumour_of_bone",
+    "histopathology_quote": "The aim of this review is to illustrate the radiological findings of denosumab treatment on histologically confirmed GCTB.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "density": "lytic",
+      "cortex": "destruction",
+      "soft_tissue_mass": "present"
+    },
+    "evidence": {
+      "age_group": "A 38-year-old female presented with wrist pain and swelling.",
+      "bone_class": "a Campanacci grade 3 expansile lytic GCTB was found in the distal radius meta-epiphysis",
+      "longitudinal": "distal radius meta-epiphysis, extending up to the subchondral bone plate",
+      "density": "a Campanacci grade 3 expansile lytic GCTB",
+      "cortex": "with destruction of the lateral radial cortex and radial styloid articular surface",
+      "soft_tissue_mass": "(after 4 weeks of denosumab) The soft tissue component of the lesion has markedly decreased in size."
+    },
+    "notes": "Coded only from panel (a), plain radiograph at presentation (before denosumab). Panel (b), after 4 weeks of denosumab, was not coded except as evidence that a soft-tissue component existed at baseline. The legend does not state that component for panel (a), so soft_tissue_mass is an inference from panel (b) plus Campanacci grade 3. Longitudinal: the legend says 'meta-epiphysis' reaching the subchondral plate; coded as epiphysis_apophysis. Not stated, so not coded: margin, transverse position, periosteal reaction, matrix, size, multiplicity. Confirmation: the legend has no per-case histology; the review's aim statement says the illustrated cases are histologically confirmed GCTB. Licence verified via get_copyright_status (PMC). Full legend read on the publisher page because the PMC full-text tool strips captions. Selection: query ('giant cell tumor'/'tumour' tiab AND bone AND pictorial/imaging/radiograph AND review[pt], NOT case reports, free full text) sorted newest first. Skipped: 41464121 (malignant transformation; GCTB cases are not primary GCTB), 41312375 (soft-tissue recurrence after surgery), 39795567 (only a PRISMA figure), 38022126 (GCTB radiograph and CT legends with no age), 37370901 (spine; GCT illustrated with CT/MRI only), 37287036 (systematic review), 36950810 (ABC review), 35655736 (institutional case series), 34618411 (not in PMC), 34944917 (registry S-16, excluded). Also screened on the broader query and the brief's example query and found ineligible (no patient-level figure, no age, MRI/CT only, case report, systematic review, or post-treatment): 42382831, 42194473, 41751348, 40092569, 38807896, 38668060 (Fig. 2, 49F: presentation radiograph not described), 41473339, 32601958, 34316126 (sacral GCT figure, no age), 34359548."
+  },
+  {
+    "case_id": "V4-19",
+    "source_type": "review",
+    "figure": "Fig. 2",
+    "confirmation": "not_stated",
+    "pmid": "35941207",
+    "pmcid": "PMC9360065",
+    "doi": "10.1007/s00247-022-05396-6",
+    "title": "Update on aneurysmal bone cyst: pathophysiology, histology, imaging and treatment",
+    "journal": "Pediatric Radiology",
+    "year": 2022,
+    "license": "CC BY 4.0",
+    "license_status": "unverified",
+    "patient": "F, 5 th",
+    "truth_entity_id": "aneurysmal_bone_cyst",
+    "histopathology_quote": "Rapid progression of a proximal humeral aneurysmal bone cyst from a type I to a type II in a 5-year-old girl.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "0-9",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "density": "lytic",
+      "cortex": "endosteal_scalloping",
+      "matrix": "none"
+    },
+    "evidence": {
+      "age_group": "in a 5-year-old girl",
+      "bone_class": "a proximal metadiaphyseal, lytic lesion (asterisk) of the humerus",
+      "longitudinal": "An initial anteroposterior radiograph of the shoulder shows a proximal metadiaphyseal, lytic lesion",
+      "density": "a proximal metadiaphyseal, lytic lesion (asterisk) of the humerus",
+      "cortex": "The lesion causes endosteal scalloping (arrows), is slightly expansile",
+      "matrix": "has no internal septations or matrix"
+    },
+    "notes": "Coded only from panel (a), the initial radiograph. Panel (b), a radiograph 7 months later with no treatment mentioned, shows growth, physeal blurring, expansion with marked cortical thinning, 'no sclerotic border' and 'aggressive periosteal reaction'. Those features belong to a later time point and were NOT coded (margin and periosteal reaction left blank for the initial film). Cortex at (a): endosteal scalloping plus 'slightly expansile'; coded endosteal_scalloping. MRI panels (c, d) not coded. histopathology_quote is the legend's diagnosis, not a histology statement: the legend and the citing text do not mention biopsy or histology for this patient, hence confirmation not_stated. Licence: the Springer article page states CC BY 4.0, but get_copyright_status returned no licence, so it is marked unverified. Legend read from the publisher PDF (the PMC full-text tool strips captions). Selection: query ('aneurysmal bone cyst(s)' tiab AND review[pt]/pictorial/imaging features, NOT case reports/SR/MA, free full text) sorted newest first. Skipped as ineligible: 42929987 (SR), 42877286 (pictorial; ABC Figs. 7-8 are MRI/CT only), 42643969 and 41857607 (no patient-level figure legends retrievable), 42487842 (original study), 41512234/42346904/41188163/40538410/40292395/40385861 (off-topic or systematic), 40485762 (JCOT; full text and legends not retrievable), 40564673/40606728/38774404 (case report/series), 38731012/38068264 (SR), 38449944 (Cureus; ABC radiograph legend with no age; aged figure is MRI only), 38050596 (ABC figure MRI only), 38038377/37035391/36409159/36913318/37852890/37189602 (no aged ABC radiograph figure), 37370901 (CT/MRI only), 36950810 (JPTM; publisher legends not retrievable through allowed fetch, so could not be assessed)."
+  }
+]

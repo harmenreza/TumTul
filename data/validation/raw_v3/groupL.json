@@ -1,0 +1,278 @@
+[
+  {
+    "case_id": "V3-15",
+    "pmid": "41509745",
+    "pmcid": "PMC12778994",
+    "doi": "10.13107/jocr.2025.v15.i12.6516",
+    "title": "High-Grade Pancreatic Neuroendocrine Carcinoma Presenting as Dorsal Spinal Cord Compression: A Diagnostic and Surgical Challenge for the Orthopedic Oncologist",
+    "journal": "Journal of Orthopaedic Case Reports",
+    "year": 2025,
+    "license": "CC BY-NC-SA 4.0 (dugaan menurut kebijakan jurnal JOCR; get_copyright_status hanya memberi '© Indian Orthopaedic Research Group')",
+    "license_status": "unverified",
+    "patient": "M, 20 th",
+    "truth_entity_id": "bone_metastasis",
+    "histopathology_quote": "These findings confirmed the diagnosis of a high-grade neuroendocrine carcinoma, likely metastatic in nature, and effectively ruled out a PNET.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "multiple",
+      "bone_class": "spine_body",
+      "longitudinal": "not_applicable",
+      "soft_tissue_mass": "present"
+    },
+    "evidence": {
+      "age_group": "A 20-year-old male presented with complaints of mid-back pain and progressive weakness of both lower limbs",
+      "multiplicity": "altered marrow signal and heterogeneous post-contrast enhancement involving the D1, D2, and D10 vertebral bodies",
+      "bone_class": "mild loss of definition of the D1–D2 endplates with minimal reduction of anterior vertebral height at D2",
+      "longitudinal": "irregularity and loss of cortical definition at the D1–D2 vertebral levels",
+      "soft_tissue_mass": "An enhancing soft-tissue mass extended into both anterior and posterior epidural spaces at the D1–D2 level"
+    },
+    "notes": "Kueri Q1 (urut pub_date): (metastasis OR metastatic) AND (carcinoma) AND (femur OR humerus OR tibia OR pelvis OR spine OR vertebra OR acetabulum) AND bone AND \"case report\" AND radiograph AND (histopathology OR biopsy) AND free full text[sb]. Dilewati 2: PMC13512739 (tanpa deskripsi radiograf polos, hanya CT/MRI), PMC12981757 (karsinoma mioepitelial primer intraoseus humerus, bukan metastasis). Karsinoma neuroendokrin derajat tinggi pankreas (primer tidak diketahui sebelum lesi tulang → tanpa known_primary_malignancy; tidak ada demam). Density TIDAK dikodekan: radiograf hanya 'destructive vertebral process', sedangkan CT/PET menyebut 'sclerotic changes'/'sclerotic ... metastases' — tidak konsisten (litik vs sklerotik vs campuran). Cortex tidak dikodekan ('loss of cortical definition' tidak spesifik). Lesi juga melibatkan elemen posterior (MRI/intraoperatif 'replacing the posterior elements'); bone_class dikodekan dari radiograf (endplate korpus). Dekompresi dilakukan setelah pencitraan yang dikodekan."
+  },
+  {
+    "case_id": "V3-16",
+    "pmid": "19134213",
+    "pmcid": "PMC2637836",
+    "doi": "10.1186/1757-1626-2-37",
+    "title": "Body aches, tender bones and rapid loss of weight: a case report",
+    "journal": "Cases Journal",
+    "year": 2009,
+    "license": "CC BY 2.0",
+    "license_status": "verified",
+    "patient": "M, 30 th",
+    "truth_entity_id": "bone_metastasis",
+    "histopathology_quote": "A bone marrow biopsy was taken from iliac crest and this showed infiltration of marrow spaces by tumor cells ... These features are suggestive of metastatic adenocarcinoma.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "multiple",
+      "bone_class": "flat_bone",
+      "longitudinal": "not_applicable",
+      "density": "lytic",
+      "clinical_flags": ["fever_or_infection_signs"]
+    },
+    "evidence": {
+      "age_group": "A 30 year old non-smoking male patient presented with intermittent, high-grade nocturnal fever",
+      "multiplicity": "revealed multiple variable sized lytic lesions affecting all visualized bones",
+      "bone_class": "a hypointense mass lesion involving the right iliac bone extending into the sacrum",
+      "longitudinal": "A bone marrow biopsy was taken from iliac crest",
+      "density": "Radiographs of the skull (Figand), spine (Fig) and pelvis (Fig) revealed multiple variable sized lytic lesions",
+      "clinical_flags": "intermittent, high-grade nocturnal fever with night sweats of one year ... We found him febrile"
+    },
+    "notes": "Lanjutan Q1. Dilewati 9 sejak V3-15: PMC12064254 (daftar eksklusi v1/v2), PMC10924691 (metastasis jaringan lunak paha, bukan tulang), PMC10276383 (osteoporosis Cushing, bukan tumor), PMC9808300 (brown tumour), PMC9477559 (tidak ada histopatologi; keluarga menolak biopsi), PMC8310627 (osteolisis pubis pascaradiasi, biopsi negatif), PMC6971357 (kasus anjing), PMC4167269 (angiosarkoma epiteloid, bukan karsinoma), PMID 24825040 (tanpa PMCID). Lesi indeks pelvis (ilium kanan, lokasi biopsi krista iliaka); metastasis adenokarsinoma, primer tidak pasti (diduga paru, massa paru di foto toraks) dan tidak diketahui sebelum lesi tulang → tanpa known_primary_malignancy. Pasien mendapat OAT 1 tahun (bukan terapi pengubah tumor). Diksi histopatologi 'suggestive of'. Massa jaringan lunak tidak dikodekan (pembengkakan klinis 4×5 cm, bukan deskripsi radiologis). Tipikal secara pola litik multipel, atipikal secara klinis (usia muda, demam, meniru TB)."
+  },
+  {
+    "case_id": "V3-17",
+    "pmid": "37007751",
+    "pmcid": "PMC10050980",
+    "doi": "10.5114/pg.2023.126044",
+    "title": "Colorectal adenocarcinoma presenting with a pathological fracture due to a solitary bone metastasis to the tibia: a case report and literature review",
+    "journal": "Przegląd Gastroenterologiczny",
+    "year": 2023,
+    "license": "CC BY-NC-SA 4.0 (dugaan menurut kebijakan jurnal Termedia; get_copyright_status hanya memberi '© 2023 Termedia')",
+    "license_status": "unverified",
+    "patient": "F, 78 th",
+    "truth_entity_id": "bone_metastasis",
+    "histopathology_quote": "Pathological examination, including the immunohistochemical profile of the tumour cells of the leg confirmed the diagnosis of metastatic colorectal carcinoma.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "solitary",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "We report a case of a 78-year-old female patient",
+      "multiplicity": "revealed rectal tumour with no signs of metastases apart from the osteolytic lesion in the fractured left tibia",
+      "bone_class": "a pathologic fracture of the proximal tibial diaphysis was diagnosed on X-ray",
+      "longitudinal": "Plain radiography reveals altered bone structure of the proximal tibial diaphysis",
+      "density": "osteolytic lesion in the diaphysis of the left tibia covering almost all the diameter of the bone in this site"
+    },
+    "notes": "Dilewati 10 sejak V3-16: PMID 17339768 (sisa Q1; tanpa PMCID, kasus anjing); lalu kueri Q2 (urut pub_date): (\"bone metastasis\"[tiab] OR \"skeletal metastasis\"[tiab] OR \"osseous metastasis\"[tiab] OR \"metastatic carcinoma\"[tiab]) AND (\"case report\"[tiab] OR \"Case Reports\"[pt]) AND (radiograph[tiab] OR radiography[tiab] OR X-ray[tiab]) AND (femur OR humerus OR tibia OR pelvis OR acetabulum OR iliac OR spine OR vertebra OR vertebral) AND free full text[sb]: PMC13675879 (tidak ada biopsi lesi tulang), PMC12401037 (meningioma, bukan karsinoma), PMID 40451090 (tanpa PMCID, kerangka kuno), PMC11374275 (histologi lesi femur tidak dinyatakan eksplisit; radiograf hanya fraktur), PMC10999851 (pascadenosumab), PMC10957424 (brown tumour), PMC10864153 (angiosarkoma), PMC10482597 (fraktur pascaradiasi, bukan metastasis), PMC9941037 (hanya biopsi prostat, lesi tulang tidak dibiopsi). TEKS BERTENTANGAN untuk radiograf awal: teks 'Plain radiography did not detect any pathology' vs legenda 'altered bone structure of the proximal tibial diaphysis' → tidak ada fitur morfologis yang dikodekan dari radiograf awal; lokasi dari radiograf fraktur, density dari MSCT. Transverse tidak dikodekan ('covering almost all the diameter' tidak eksplisit sentral). 'Decreased soft tissue transparency' tidak dikodekan sebagai massa. Insisi-drainase kumpulan serosanguin sebelum fraktur (bukan terapi pengubah tumor). Primer rektum tidak diketahui sebelum lesi tulang → tanpa known_primary_malignancy."
+  },
+  {
+    "case_id": "V3-18",
+    "pmid": "35402113",
+    "pmcid": "PMC8982521",
+    "doi": "10.7759/cureus.23814",
+    "title": "A Trail to Diagnosis—Finding the Primary Lesions of Bone Metastasis",
+    "journal": "Cureus",
+    "year": 2022,
+    "license": "CC BY 4.0 (dugaan menurut kebijakan jurnal Cureus; get_copyright_status hanya memberi '© 2022, Shah et al.')",
+    "license_status": "unverified",
+    "patient": "M, 70 th",
+    "truth_entity_id": "bone_metastasis",
+    "histopathology_quote": "Both intraoperative bone biopsy and bone marrow biopsy results were concerning for poorly differentiated adenocarcinoma ... The findings supported the diagnosis of poorly differentiated adenocarcinoma.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "multiple",
+      "bone_class": "long_bone",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "A 70-year-old Caucasian male with a medical history of hypothyroidism",
+      "multiplicity": "multiple lytic lesions in ribs, lumbar spine, sacrum, pelvis, right femoral neck, left iliac crest, and right scapula",
+      "bone_class": "MRI of the right hip showed a large right femoral head and neck junction lesion",
+      "density": "A skeletal survey was ordered, which showed multiple lytic lesions in ribs, lumbar spine, sacrum, pelvis, right femoral neck"
+    },
+    "notes": "Lanjutan Q2. Dilewati 2 sejak V3-17: PMC9477559 (tidak ada histopatologi; sudah dinilai di Q1), PMC9473362 (kasus anjing). Lesi indeks femur proksimal kanan (biopsi intraoperatif saat artroplasti); adenokarsinoma esofagus. Longitudinal tidak dikodekan ('femoral head and neck junction' tidak jelas epifisis vs metafisis). clinical_flags SENGAJA tidak diisi: ada riwayat KSS tonsil >10 tahun lalu dinyatakan sembuh, tetapi primer penyebab (esofagus) tidak diketahui sebelum lesi tulang — sesuai aturan penugasan; peninjau dapat menilai ulang. Bisfosfonat IV + kalsitonin untuk hiperkalsemia diberikan beberapa hari sebelum survei skeletal (dianggap tidak mengubah gambaran). Radiograf panggul awal hanya disebut 'impending fracture'."
+  },
+  {
+    "case_id": "V3-19",
+    "pmid": "42827640",
+    "pmcid": "PMC13631515",
+    "doi": "10.1016/j.radcr.2026.09.012",
+    "title": "Giant expansile humeral lesion with soap-bubble appearance mimicking a primary bone tumor: Multiple myeloma as the final diagnosis",
+    "journal": "Radiology Case Reports",
+    "year": 2026,
+    "license": "CC BY-NC-ND 4.0 (dugaan menurut kebijakan jurnal Radiology Case Reports; get_copyright_status hanya memberi '© 2026 The Author(s).')",
+    "license_status": "unverified",
+    "patient": "M, 60-an th (usia hanya disebut per dekade)",
+    "truth_entity_id": "plasmacytoma_myeloma",
+    "histopathology_quote": "Bone marrow aspirate and trephine biopsy demonstrated a hypercellular marrow with diffuse infiltration by monoclonal plasma cells expressing CD38 and CD138, with kappa light chain restriction.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "multiple",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "density": "lytic",
+      "cortex": "expansion_shell",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A man in his 60s with no known prior medical history",
+      "multiplicity": "Staging contrast-enhanced CT of the thorax, abdomen, and pelvis demonstrated disseminated lytic lesions involving both the axial and appendicular skeleton",
+      "bone_class": "Plain radiographs of the right humerus demonstrated a large long-segment expansile osteolytic lesion",
+      "longitudinal": "centered in the distal humeral diaphysis/metadiaphysis ... arising from the distal metadiaphysis",
+      "density": "a large long-segment expansile osteolytic lesion centered in the distal humeral diaphysis/metadiaphysis",
+      "cortex": "geographic osteolysis (Lodwick type I) with internal septations, marked cortical expansion and thinning",
+      "size_cm": "a large lobulated expansile marrow-based lesion measuring 8.3 × 9.0 × 17.0 cm"
+    },
+    "notes": "Kueri Q3 (urut pub_date): (plasmacytoma OR \"multiple myeloma\") AND bone AND (lytic OR osteolytic) AND (\"case report\"[tiab] OR \"Case Reports\"[pt]) AND (radiograph OR radiography OR X-ray) AND (biopsy OR histopathology) AND free full text[sb]. Dilewati 0 (kandidat pertama). Catatan kelayakan: usia hanya disebut 'in his 60s' (cukup untuk age_group 60+); lesi humerus sendiri TIDAK dibiopsi — penulis menyatakan diagnosis myeloma terkonfirmasi trephine sumsum, bukan plasmasitoma humerus terbukti histologis. Fitur humerus dari radiograf/MRI presentasi awal; multiplicity dari CT staging 2 tahun kemudian (tanpa terapi di antaranya). Margin tidak dikodekan (hanya 'Lodwick type I' tanpa subtipe IA/IB/IC). Periosteal tidak dikodekan ('no ... aggressive periosteal reaction' tidak menyingkirkan reaksi non-agresif). Matrix tidak dikodekan (MRI hanya 'no definite chondroid matrix mineralization'). 'Soft tissue fullness' tidak dikodekan sebagai massa. Soap-bubble ekspansil tulang panjang = atipikal."
+  },
+  {
+    "case_id": "V3-20",
+    "pmid": "42761679",
+    "pmcid": "PMC13588276",
+    "doi": "10.7759/cureus.114795",
+    "title": "Recurrent Epistaxis as a Rare Presentation of Extramedullary Multiple Myeloma",
+    "journal": "Cureus",
+    "year": 2026,
+    "license": "CC BY 4.0 (dugaan menurut kebijakan jurnal Cureus; get_copyright_status hanya memberi '© 2026, Kumar et al.')",
+    "license_status": "unverified",
+    "patient": "M, 54 th",
+    "truth_entity_id": "plasmacytoma_myeloma",
+    "histopathology_quote": "Bone marrow trephine biopsy from the posterior superior iliac spine showed 32% plasma cell infiltration ... Immunohistochemistry confirmed the plasma cell lineage with CD138 positivity",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "multiplicity": "multiple",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "We report a 54-year-old man with an eight-month history of progressive right-sided nasal obstruction",
+      "multiplicity": "Plain radiographs of the skull and humerus demonstrated multiple lytic lesions consistent with myeloma-defining bone disease",
+      "density": "Plain radiographs of the skull and humerus demonstrated multiple lytic lesions"
+    },
+    "notes": "Lanjutan Q3. Dilewati 3 sejak V3-19: PMC13488044 (plasmasitoma maksila, hanya CT, tanpa radiograf polos), PMC13498339 (myeloma IgM, hanya PET-CT/MRI), PMC13541043 (lesi kalvaria, hanya CT/MRI). Presentasi klinis berupa massa sinonasal ekstrameduler (biopsi: infiltrat sel plasma); lesi tulang tidak dibiopsi, myeloma dikonfirmasi trephine sumsum + IHK CD138. Usia: abstrak '54-year-old', badan teks 'in his 50s' (konsisten). bone_class tidak dikodekan (dua kelas: tengkorak dan humerus, tanpa lesi indeks). Tidak ada terapi sebelum pencitraan. Pola tulang tipikal (litik multipel tengkorak/tulang panjang); presentasi klinis atipikal."
+  },
+  {
+    "case_id": "V3-21",
+    "pmid": "42100385",
+    "pmcid": "PMC13143572",
+    "doi": "10.3389/fonc.2026.1833556",
+    "title": "Case Report: A case of non-secretory multiple myeloma presenting with eosinophilia: diagnostic challenges and a focused literature review",
+    "journal": "Frontiers in Oncology",
+    "year": 2026,
+    "license": "CC BY 4.0 (dugaan menurut kebijakan jurnal Frontiers; get_copyright_status hanya memberi '© 2026 Zhong ... Liu.')",
+    "license_status": "unverified",
+    "patient": "M, 56 th",
+    "truth_entity_id": "plasmacytoma_myeloma",
+    "histopathology_quote": "Immunohistochemistry demonstrated CD138 and MUM1 positivity with κ light-chain restriction (κ positive, λ negative), supporting the presence of a clonal plasma-cell neoplasm.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "multiplicity": "multiple",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "On September 10, 2024, a 56-year-old man presented with recurrent low back pain",
+      "multiplicity": "Plain radiography demonstrated multifocal osteolytic lesions involving the skull, spine, ribs, and pelvis.",
+      "density": "Plain radiography demonstrated multifocal osteolytic lesions"
+    },
+    "notes": "Lanjutan Q3. Dilewati 2 sejak V3-20: PMC13571018 (myeloma dengan plasmasitoma MANDIBULA — memenuhi kriteria lain, tetapi mandibula di luar cakupan lokasi v1 dan bukan lokasi khas yang dikecualikan brief [tangan/kaki/kalvaria]; peninjau dapat menukar bila lokasi kraniofasial diterima), PMC13277484 (hanya CT, tanpa radiograf polos). Myeloma non-sekretori dengan eosinofilia; konfirmasi biopsi trephine + IHK + flow cytometry (6,1% sel plasma klonal). bone_class tidak dikodekan (empat lokasi, tanpa lesi indeks). Tidak ada terapi anti-myeloma. Pola radiologis tipikal; klinis atipikal (non-sekretori, eosinofilia)."
+  },
+  {
+    "case_id": "V3-22",
+    "pmid": "41023429",
+    "pmcid": "PMC12743087",
+    "doi": "10.1007/s00256-025-05041-x",
+    "title": "Extra-axial chordoma of the distal femur: a clinical and radiological challenge—case report and literature review",
+    "journal": "Skeletal Radiology",
+    "year": 2025,
+    "license": "CC BY 4.0 (dugaan: artikel OA Springer; get_copyright_status hanya memberi '© 2025. The Author(s).')",
+    "license_status": "unverified",
+    "patient": "M, 20 th",
+    "truth_entity_id": "chordoma",
+    "histopathology_quote": "the tumor cells were diffusely and strongly positive for brachyury and positive for Keratin AE1/AE3 and S100 staining (Fig.C) confirming the diagnosis of an EAC.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "saucerization",
+      "matrix": "none",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 20-year-old male, with no significant previous medical history",
+      "bone_class": "eccentrically located within the distal lateral metaphysis of the left femur",
+      "longitudinal": "eccentrically located within the distal lateral metaphysis of the left femur",
+      "density": "Radiographs revealed an osteolytic lesion with peripheral sclerosis",
+      "margin_lodwick": "Radiographs revealed an osteolytic lesion with peripheral sclerosis",
+      "cortex": "showing cortical erosion with a sclerotic underlying cortex (saucer-shaped defect) without matrix mineralization",
+      "matrix": "without matrix mineralization",
+      "size_cm": "a lobulated and cortically based lesion with extrinsic erosion (measuring 4.1 × 1.5 × 7.1 cm)"
+    },
+    "notes": "Kueri Q4 (urut pub_date): chordoma AND (\"case report\"[tiab] OR \"Case Reports\"[pt]) AND (radiograph OR radiography OR X-ray) AND (biopsy OR histopathology OR histopathological OR brachyury) AND free full text[sb]. Dilewati 15: PMC13584043 (BNCT, bukan kordoma), PMC13693539 (basis kranii, hanya CT), PMC13641844 (kondrosarkoma rekuren pascaterapi), PMC13471692 (C6, hanya MRI), PMID 42817698 (tanpa PMCID), PMC13521981 (seri LITT pada kordoma pascaterapi), PMC13440822 (intradural, hanya MRI), PMC13372670 (klivus rekuren pascaterapi), PMC13369113 (klivus, hanya MRI), PMC13383473 (sakrum, hanya MRI), PMC13168793 (multisentrik, hanya CT/MRI), PMC13242908 (daftar eksklusi), PMC13050046 (tibia: radiograf hanya mendeskripsikan fraktur spiral, tanpa deskripsi lesi; ada lesi T2–T3 sinkron), PMC13110414 (klivus kistik, CT/MRI menurut abstrak), PMC12908790 (kordoma jaringan lunak paha, bukan tulang). Kordoma ekstra-aksial (lokasi atipikal). TEKS BERTENTANGAN untuk transverse → tidak dikodekan: radiograf 'eccentrically located' (intrameduler eksentrik) vs MRI 'cortically based lesion with extrinsic erosion' vs abstrak 'intraossesous'. Cortex (saucerization) dan matrix dari CT. Margin IA dari 'peripheral sclerosis' (radiograf). Multiplicity tidak dikodekan (CT toraks-abdomen hanya menyingkirkan metastasis; tidak ada survei skeletal). Pemakaian NSAID untuk nyeri saat berdiri lama — bukan nyeri malam, flag tidak diisi."
+  },
+  {
+    "case_id": "V3-23",
+    "pmid": "39691762",
+    "pmcid": "PMC11650270",
+    "doi": "10.1016/j.radcr.2024.10.157",
+    "title": "Challenging the giant: A case report on a huge sacrococcygeal chordoma and its radiological insights",
+    "journal": "Radiology Case Reports",
+    "year": 2024,
+    "license": "CC BY-NC-ND 4.0 (dugaan menurut kebijakan jurnal Radiology Case Reports; get_copyright_status hanya memberi '© 2024 The Authors. Published by Elsevier Inc.')",
+    "license_status": "unverified",
+    "patient": "M, 56 th",
+    "truth_entity_id": "chordoma",
+    "histopathology_quote": "The patient underwent surgical excision of the tumor. Subsequent histopathological analysis gave the diagnosis of chordoma of sacral region.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "sacrum",
+      "longitudinal": "not_applicable",
+      "density": "lytic",
+      "cortex": "destruction",
+      "soft_tissue_mass": "present",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 56-year-old male patient presented to the orthopedics department with complaints of chronic lower back pain",
+      "bone_class": "with destruction of the lower sacral vertebrae and coccyx",
+      "longitudinal": "with destruction of the lower sacral vertebrae and coccyx",
+      "density": "A plain radiograph was advised, which showed a large, rounded radiolucent mass lesion with multiple calcifications in the pelvis",
+      "cortex": "Destructive lysis of lower sacral vertebrae and coccyx was noted on CT bone window",
+      "soft_tissue_mass": "Anteriorly, the mass lesion was involving presacral fat and displacing & compressing the rectum.",
+      "size_cm": "The large mass lesion measured 16 × 13 × 13.8 cm in dimensions."
+    },
+    "notes": "Lanjutan Q4. Dilewati 15 sejak V3-22: PMC12925353 (adenoma hipofisis peniru kordoma), PMID 42886980 (tanpa PMCID), PMC12259343 (sarkoma Ewing frontal), PMC12238892 (servikal bawah, hanya MRI), PMC12223637 (torakal, hanya CT/MRI), PMID 40383268 (tanpa PMCID), PMC12208839 (tumor kolisi sela; menurut abstrak tanpa radiograf), PMC12059618 (intrakranial dengan reseksi sebelumnya), PMC11600419 (ekordosis fisalifora, bukan kordoma), PMC11998626 (suprasela; menurut abstrak MRI), PMID 40073404 (tanpa PMCID; prolaktinoma), PMC11875700 (intradural prepontin; menurut abstrak MRI), PMID 36219611 (tanpa PMCID), PMC11871712 (displasia fibrosa), PMC11918552 (infeksi jamur klivus). Konfirmasi histopatologi hanya kalimat di abstrak (tanpa detail morfologi/IHK di badan teks) — dinyatakan eksplisit, diterima. Matrix tidak dikodekan: 'multiple calcifications'/'intralesional calcifications' tidak dicirikan sebagai kondroid/osteoid. Margin tidak dikodekan: CT 'well circumscribed' merujuk pada massa jaringan lunak sedangkan tulang disebut 'destructive lysis' — ambigu. Transverse/multiplicity tidak disebut. Radioterapi adjuvan setelah reseksi (setelah pencitraan yang dikodekan)."
+  }
+]

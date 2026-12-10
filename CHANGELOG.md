@@ -5,6 +5,27 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Changed (2026-12-10) — project files synced after the move to the new project (no data, weight or schema change)
+- Project files checked against GitHub `main` (`3ac84c2`, KB 0.6.4, schema v1.2.0) and the five most recent chats of
+  the original project. The KB data, schema, tools, templates, `web/index.html` (0.6.4 build), README, LICENSES and
+  `docs/HANDOFF-SKORING.md` were already current. Entity files differ from the repository only in JSON formatting.
+- **Stale copy replaced:** `docs/tinjauan-skor-v0.6-hard-constraints.csv` still cited S-06 on the CMF rows; replaced
+  with the repository copy, which cites S-18 as in KB 0.6.1.
+- **Added to the project from the repository:** `docs/tinjauan-skor-v0.6-keluaran.txt`,
+  `docs/tinjauan-sumber-v0.6-keluaran.txt` and the built `web/matrix.html` (KB 0.6.4 sources).
+- `docs/HANDOFF-UI.md`: status updated to prototype version 20, KB 0.6.4, schema v1.2.0; records that the Sumbu B
+  film-sheet mockup (artboards 8–11) exists and awaits three owner decisions; records the original-look design
+  proposals of 2026-11-28 (not approved, nothing applied).
+- **Project-only files added to GitHub** (owner's go-ahead 2026-12-10, branch `project-only-files`): the generators (`build_entities_batch1.py`, `build_entities_batch2.py`),
+  the validation sets and reports (`data/validation/`, `docs/VALIDASI-*`, `validation-brief*`), `docs/SKEMA-DIAGNOSIS.md`,
+  the practice-case form and proposal, `tools/build_form.py`, `tools/validate_cases.py`, `tools/sample_size_p1.py`,
+  `web/form_template.html` and `schema/kb-schema.draft.json`, with the project's README, CHANGELOG, LICENSES and
+  HANDOFF-UI. Checked on the branch: running both generators and `apply_source_overrides.py` reproduces all 37 entity
+  files exactly (JSON-equal); `validate_kb.py` OK; `score_smoke.py` 20/20; `validate_cases.py` reads the v1 set without
+  problems. Before this, the repository's `data/features.json` and
+  `data/sources.json` hold the same features and 41 sources but lack the top-level version and note fields that the
+  project copies carry; the project copies replace them. LICENSES unchanged: no new asset or source.
+
 ### Changed (2026-11-22) — KB 0.6.1, sources only (owner-approved; every weight, rule and prior identical to 0.6.0)
 - **Chondromyxoid fibroma re-cited from S-06 to S-18** (proposal A below, approved by the owner on 2026-11-22).
   `data/entities/chondromyxoid_fibroma.json`: S-06 removed from the 44 claims that cited it and from the entity's

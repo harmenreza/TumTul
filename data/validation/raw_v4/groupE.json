@@ -1,0 +1,159 @@
+[
+  {
+    "case_id": "V4-33",
+    "pmid": "41226078",
+    "pmcid": "PMC12607454",
+    "doi": "10.3390/diagnostics15212786",
+    "title": "Current Position of Nuclear Medicine Imaging in Primary Bone Tumors",
+    "journal": "Diagnostics (Basel)",
+    "year": 2025,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "source_type": "review",
+    "figure": "Fig. 8",
+    "patient": "M, 58 th",
+    "truth_entity_id": "enchondroma",
+    "histopathology_quote": "A 58-year-old male with enchondroma of the right humerus. (legend diagnosis only; no histology/surgery stated)",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "matrix": "chondroid"
+    },
+    "evidence": {
+      "age_group": "A 58-year-old male with enchondroma of the right humerus.",
+      "bone_class": "enchondroma of the right humerus",
+      "longitudinal": "a lobulated intramedullary tumor in the proximal metaphysis (MRI); radiograph: calcifications at the humeral neck",
+      "matrix": "Plain radiograph shows popcorn-like calcifications at the humeral neck."
+    },
+    "notes": "Candidate pool = union of the group-E PubMed queries (enchondroma/cartilaginous-tumour, chondrosarcoma, osteochondroma and lipoma/fat-containing queries, all with review/pictorial/imaging-features filter + free full text), newest first; each review checked for every group-E entity. Skipped (newer): 42997475 (AI review, no patient-specific cases); 42512930, 42383715, 42355823, 42346904 (no figure of this entity; EFORT/condyle figures are charts/AI graphics); 41760307 and 41595116 (no figures); 41464121 (enchondroma shown only as transformed to low-grade chondrosarcoma, Fig. 2 -> used for V4-35). First eligible enchondroma figure in 41226078. 'Intramedullary' stated but central vs eccentric not stated -> transverse not coded. Body text calls it 'a representative case of enchondroma'. PMC licence CC BY 4.0 (MDPI page metadata shows CC BY 3.0 link). Figure legends were read from the publisher HTML (mdpi.com), because the PMC full-text tool strips MDPI legends; PMC/NCBI XML was not reachable (proxy 403 / captcha)."
+  },
+  {
+    "case_id": "V4-35",
+    "pmid": "41464121",
+    "pmcid": "PMC12731371",
+    "doi": "10.3390/diagnostics15243120",
+    "title": "Malignant Transformation of Musculoskeletal Lesions with Imaging-Pathology Correlation-Part 1: Bone Lesions",
+    "journal": "Diagnostics (Basel)",
+    "year": 2025,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "source_type": "review",
+    "figure": "Fig. 2",
+    "patient": "F, 81 th",
+    "truth_entity_id": "chondrosarcoma_central",
+    "histopathology_quote": "Hyaline cartilage matrix shows increased chondrocyte cellularity, permeates, and entraps host bone trabeculae (H&E, x400), findings compatible with low-grade chondrosarcoma.",
+    "confirmation": "histology_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "bone_class": "long_bone",
+      "cortex": "endosteal_scalloping"
+    },
+    "evidence": {
+      "age_group": "Low-grade chondrosarcomatous transformation of enchondroma in an 81-year-old woman.",
+      "bone_class": "(A) Radiograph of the humerus shows typical radiographic region of an enchondroma",
+      "cortex": "features of chondrosarcoma (arrowheads), including (i) extensive endosteal scalloping and (ii) thinning of cortex."
+    },
+    "notes": "Candidate pool = union of the group-E PubMed queries (enchondroma/cartilaginous-tumour, chondrosarcoma, osteochondroma and lipoma/fat-containing queries, all with review/pictorial/imaging-features filter + free full text), newest first; each review checked for every group-E entity. Newest review with an eligible central chondrosarcoma case: Fig. 1 of the same review is a secondary PERIPHERAL chondrosarcoma (rib, HME) so not this entity; Fig. 2 is first eligible. Skipped (newer): 42997475 (no cases), 42512930 (synovial chondrosarcoma only, not central bone CS), 42346904, 41760307, 41595116 (no eligible figure / no figures). Secondary central chondrosarcoma arising in enchondroma (proximal humerus per histology panel). Matrix not described explicitly ('typical radiographic region of an enchondroma') -> matrix not coded; periosteal thickening is a histology finding only -> not coded; longitudinal level not stated on imaging -> not coded. Body text sentences citing Fig. 2 are generic (not patient-specific) and were not coded. Figure legends were read from the publisher HTML (mdpi.com), because the PMC full-text tool strips MDPI legends; PMC/NCBI XML was not reachable (proxy 403 / captcha)."
+  },
+  {
+    "case_id": "V4-36",
+    "pmid": "41226078",
+    "pmcid": "PMC12607454",
+    "doi": "10.3390/diagnostics15212786",
+    "title": "Current Position of Nuclear Medicine Imaging in Primary Bone Tumors",
+    "journal": "Diagnostics (Basel)",
+    "year": 2025,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "source_type": "review",
+    "figure": "Fig. 3 (A-E)",
+    "patient": "M, 54 th",
+    "truth_entity_id": "chondrosarcoma_central",
+    "histopathology_quote": "(A-E) A 54-year-old male with atypical cartilaginous tumor (ACT) of the left distal femur ... Surgical excision confirmed ACT.",
+    "confirmation": "histology_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "matrix": "chondroid"
+    },
+    "evidence": {
+      "age_group": "A 54-year-old male with atypical cartilaginous tumor (ACT) of the left distal femur.",
+      "bone_class": "atypical cartilaginous tumor (ACT) of the left distal femur",
+      "longitudinal": "(A) Bone scintigraphy shows increased uptake in the distal metaphysis.",
+      "matrix": "(B) Radiograph demonstrates stippled calcifications suggestive of a chondroid tumor."
+    },
+    "notes": "Candidate pool = union of the group-E PubMed queries (enchondroma/cartilaginous-tumour, chondrosarcoma, osteochondroma and lipoma/fat-containing queries, all with review/pictorial/imaging-features filter + free full text), newest first; each review checked for every group-E entity. Second review for this entity (41464121 used for V4-35). ACT of a long bone (WHO 5th: appendicular grade-1 equivalent of central chondrosarcoma) mapped to chondrosarcoma_central. Panels F-J of the same figure are a different patient (49-year-old woman, acetabular dedifferentiated chondrosarcoma) and were not coded. MRI 'equivocal cortical erosion' -> cortex not coded. 'Lobulated intramedullary lesion' without central/eccentric -> transverse not coded. CT also shows 'characteristic rings-and-arcs calcification'. Figure legends were read from the publisher HTML (mdpi.com), because the PMC full-text tool strips MDPI legends; PMC/NCBI XML was not reachable (proxy 403 / captcha)."
+  },
+  {
+    "case_id": "V4-37",
+    "pmid": "41226078",
+    "pmcid": "PMC12607454",
+    "doi": "10.3390/diagnostics15212786",
+    "title": "Current Position of Nuclear Medicine Imaging in Primary Bone Tumors",
+    "journal": "Diagnostics (Basel)",
+    "year": 2025,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "source_type": "review",
+    "figure": "Fig. 6",
+    "patient": "F, 16 th",
+    "truth_entity_id": "osteochondroma",
+    "histopathology_quote": "A 16-year-old female with osteochondroma of the right scapula. (legend diagnosis only; no histology/surgery stated)",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "flat_bone",
+      "longitudinal": "not_applicable",
+      "transverse": "juxtacortical_continuous"
+    },
+    "evidence": {
+      "age_group": "A 16-year-old female with osteochondroma of the right scapula. (physeal status not stated)",
+      "bone_class": "osteochondroma of the right scapula",
+      "longitudinal": "osteochondroma of the right scapula (not a long bone)",
+      "transverse": "pedunculated, lobulated osseous lesion arising from the scapular cap, with continuity of the cortex and medulla"
+    },
+    "notes": "Candidate pool = union of the group-E PubMed queries (enchondroma/cartilaginous-tumour, chondrosarcoma, osteochondroma and lipoma/fat-containing queries, all with review/pictorial/imaging-features filter + free full text), newest first; each review checked for every group-E entity. Skipped (newer): 42383715 (EFORT HME-spine review: data charts only), 42355823 (condylar growth review: graphics only), 42110929 (systematic review whose 'illustrative case' is the authors' own case report -> treated as case report), 41464121 (Fig. 1 is secondary peripheral chondrosarcoma, not osteochondroma). Corticomedullary continuity is stated on MRI (radiograph present: 'protruding mixed sclerotic mass at the scapular cap'). Radiograph wording 'mixed sclerotic' is ambiguous for density -> density not coded. Body text: 'a typical case of scapular osteochondroma'. Figure legends were read from the publisher HTML (mdpi.com), because the PMC full-text tool strips MDPI legends; PMC/NCBI XML was not reachable (proxy 403 / captcha)."
+  },
+  {
+    "case_id": "V4-39",
+    "pmid": "28474576",
+    "pmcid": "PMC5418895",
+    "doi": "10.1051/sicotj/2017015",
+    "title": "Imaging review of lipomatous musculoskeletal lesions",
+    "journal": "SICOT-J",
+    "year": 2017,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "source_type": "review",
+    "figure": "Fig. 12",
+    "patient": "F, 61 th",
+    "truth_entity_id": "intraosseous_lipoma",
+    "histopathology_quote": "Intraosseous lipoma: 61-year-old female with chronic left knee pain. (legend diagnosis only; no histology/surgery stated)",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "bone_class": "long_bone",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "periosteal": "none",
+      "soft_tissue_mass": "absent"
+    },
+    "evidence": {
+      "age_group": "Intraosseous lipoma: 61-year-old female with chronic left knee pain.",
+      "bone_class": "a lucent lesion in the right tibial metaphysis",
+      "density": "Radiographs demonstrate a lucent lesion in the right tibial metaphysis",
+      "margin_lodwick": "with sclerotic margins and a narrow zone of transition.",
+      "periosteal": "There is no periosteal reaction or associated soft tissue mass.",
+      "soft_tissue_mass": "There is no periosteal reaction or associated soft tissue mass."
+    },
+    "notes": "Candidate pool = union of the group-E PubMed queries (enchondroma/cartilaginous-tumour, chondrosarcoma, osteochondroma and lipoma/fat-containing queries, all with review/pictorial/imaging-features filter + free full text), newest first; each review checked for every group-E entity. Longitudinal not coded: radiograph says 'tibial metaphysis' but MRI says 'tibial metadiaphyseal lesion' (conflict). Lesion is in the asymptomatic RIGHT knee imaged for comparison (pain was left knee). Skipped (newer): 41583180 (systematic review of case reports; only PRISMA/JBI figures), 40709987 (Figs 1-3 intraosseous lipoma but no patient age anywhere), 40485762 (Fig. 5 intraosseous lipoma, no age), 39513737 (EFORT foot review, Fig. 4A calcaneal lipoma, no age), 37289139 (no intraosseous lipoma figure), 28948289 (Singapore Med J pictorial review, Sep 2017: could not be assessed - PMC tool returns empty text, PMC page behind captcha, publisher page unreachable). Fig. 11 (parosteal lipoma) precedes but is not intraosseous. PubMed pub-type is 'Journal Article' only, but the journal labels it 'Review Article'. Licence from journal page (CC BY 4.0); PubMed copyright tool returned no licence. Legend text taken from PMC full text and checked against sicot-j.org HTML."
+  }
+]
