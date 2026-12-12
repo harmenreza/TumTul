@@ -1,13 +1,22 @@
-# Serah terima sesi UI — 2026-11-19 (diperbarui 2026-12-10)
+# Serah terima sesi UI — 2026-11-19 (diperbarui 2026-12-12)
 
 Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `claude/README.md` dan `claude/CHANGELOG.md`.
 
 ## Keadaan sekarang
 
-- Prototipe TumTul: https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (versi 20, diterbitkan ulang 2026-11-22). KB 0.6.4
+- Prototipe TumTul: https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (versi 24, diterbitkan 2026-12-05). KB 0.6.4
   (hanya sumber; bobot, prior dan aturan sama dengan 0.6.0), skema data v1.2.0, 37 entitas. Untuk pekerjaan skor dan
   sumber, baca `docs/HANDOFF-SKORING.md`.
 - Tema "Negatoskop" (terang/gelap/sistem).
+- Ditambahkan di versi 21–24 (2026-12-05, pull request #4, digabung ke `main` 2026-12-12; hanya tampilan, KB, bobot,
+  skor dan skema tidak berubah):
+  - versi 21: tata letak desktop dua kolom (≥ 1024 px), kode kasus dan tautan "Bagikan" (`#<kode>`), perbaikan baris
+    Sumbu B yang tidak bisa dilipat, daftar Sumbu B kosong sebelum ada fitur diisi, pemberitahuan saat nilai
+    bergantung dihapus, fokus papan tetap di dalam lembar, satu sumber string versi (`KB_VERSION`, `tools/kbversion.py`);
+  - versi 22: lembar "Bandingkan entitas" (dua atau tiga entitas, bobot per baris isian);
+  - versi 23: mode "Latihan" (gambar contoh dengan entitas disembunyikan, tanpa penilaian per fitur);
+  - versi 24: sakelar istilah ID / EN untuk label fitur dan nilai.
+  Rincian dan hasil uji ada di `CHANGELOG.md`.
 - Galeri contoh gambar di Sumbu B: 66 gambar disetujui untuk 32 entitas (`data/images.json` v0.3.1).
   Belum ada gambar: kondrosarkoma sel jernih, kondroma periosteal, hemangioma vertebra, fibroma desmoplastik,
   osteosarkoma periosteal.
@@ -16,6 +25,11 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
   dan melintang) dan piktogram pada pilihan margin Lodwick, reaksi periosteal, matriks.
 - Mockup desain: https://claude.ai/artifact/TtqriTDXt8ourmMVCYXgFN.
 - Lembar tinjauan gambar: https://claude.ai/artifact/QJaFQ1VKudCtcoUHGa1Mi2.
+- Mockup layar isian dengan gambar tulang skematis (2026-12-05, eksplorasi saja): `design/mockup_input.html`,
+  https://claude.ai/artifact/6BeCGsQBrdJVTmWjVVa8NU. Belum diputuskan apakah dipakai.
+- Enam konsep tampilan (A1, A2, B1–B4, 2026-12-10) di kanvas "TumTul UI concept explorations"
+  (https://claude.ai/artifact/U3p3ZUQuwc9dPekPtaKRN5), menunggu pilihan pemilik. Catatan: B3 tumpang tindih dengan
+  "Bandingkan entitas" yang sudah ada di versi 22, dan B4 mirip mode "Latihan" di versi 23.
 
 ## Langkah berikutnya (urutan yang disepakati)
 
@@ -69,8 +83,9 @@ Semua ini hanya tampilan; skema data, bobot dan kode fitur tidak berubah.
 
 ## Cara bekerja di sesi baru
 
-- Sumber kebenaran berkas: proyek ini (teks) dan repo GitHub publik `harmenreza/TumTul` (teks + gambar `web/img/`,
-  kandidat, berkas resolusi penuh `hires/`). Ruang kerja sesi bersifat sementara: klon repo, jangan mengandalkan
+- Sumber kebenaran berkas: repo GitHub publik `harmenreza/TumTul`, cabang `main` (teks + gambar `web/img/`,
+  kandidat, berkas resolusi penuh `hires/`). Sejak 2026-12-12 project TumTul hanya memegang status dan tautan;
+  salinan berkas di project lama tidak lagi diperbarui. Ruang kerja sesi bersifat sementara: klon repo, jangan mengandalkan
   berkas lokal sesi lama.
 - Build: `python3 tools/build_web.py` menyisipkan KB dan `data/images.json` ke `web/template.html` → `web/index.html`.
   Berkas KB (`data/features.json`, `data/sources.json`, `data/entities/*.json`) ada di repo; bila hilang, pulihkan dari
