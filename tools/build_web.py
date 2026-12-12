@@ -4,11 +4,12 @@ Run: python3 tools/build_web.py   (run validate_kb.py first)
 Example images listed in data/images.json are published next to index.html under web/img/.
 """
 import json, pathlib
+from kbversion import kb_version, schema_version
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 features = json.loads((ROOT / "data/features.json").read_text(encoding="utf-8"))["features"]
 sources = json.loads((ROOT / "data/sources.json").read_text(encoding="utf-8"))["sources"]
 entities = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "data/entities").glob("*.json"))]
-kb = {"kb_version": "0.6.4", "features": features, "entities": entities, "sources": sources}
+kb = {"kb_version": kb_version(), "schema_version": schema_version(), "features": features, "entities": entities, "sources": sources}
 imgp = ROOT / "data/images.json"
 images = json.loads(imgp.read_text(encoding="utf-8")) if imgp.exists() else {"images": {}}
 ids = {e["id"] for e in entities}

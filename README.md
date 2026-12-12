@@ -69,10 +69,44 @@ user's entries (unfilled features are not mentioned), never names an entity or a
 scores. Phrase dictionary and assembler live in `web/template.html` (`EK*`, `ekspertise()`, `paintEksp()`) as display
 text outside the data schema; port them to Dart unchanged.
 
+Layout (since 2026-12-05): phone-first with the Fitur / Sumbu A / Sumbu B tabs; at 1024 px and wider the tabs give
+way to two columns (feature tiles left, findings sentence, Sumbu A and Sumbu B right) so results update beside the input.
+
+Case code (since 2026-12-05): "Bagikan" shows a short code of the current feature choices (`TT1-` + one character per
+feature in `data/features.json` order, `-` for an empty feature) that another reader pastes to open the same entries; when the page is served
+the code is also kept in the address as a plain hash (`#TT1-…`), so on claude.ai the Share menu's Copy link
+opens the same entries; opened directly over http(s), "Salin tautan" copies that address. It holds feature choices
+only, never patient data. Any change to the order or number of features or values in `data/features.json` breaks old
+codes: bump the prefix (`TT2-`) when that happens.
+
+Term language (since 2026-12-05): an **ID / EN** switch in the header shows feature and value labels from
+`label_en` instead of `label_id` everywhere they appear (tiles, pickers, location map, Sumbu A, reasons, excluded
+lists, comparison, practice answer, notices). Help texts, definitions, pitfalls, weight notes, captions, the findings
+sentence and the UI wording stay Indonesian: they exist only in Indonesian and translating them would be new KB
+content. Stored per device like the theme (`tumtul-terms`). Code: `lab()`, `applyTerms()` in `web/template.html`.
+
+Practice mode (since 2026-12-05): "Latihan" in the bottom nav shows one approved example image (`data/images.json`)
+with its entity, caption and file title hidden (author, repository and licence stay visible under the image). The
+reader fills in the features as usual and opens the answer: entity, caption, full attribution, and where the reader's
+own entries rank that entity (or which entry excludes it), with the entries that lowered its score and a shortcut to
+compare it with the top-ranked entity. Images are drawn without repeats until all 66 have been shown. The images have
+no coded reference reading, so the reading is not graded; the session tally (opened / rank 1 / top 3 / excluded) lives
+only in the page and is not an accuracy measure. Owner decisions (2026-12-05): file title and source link stay
+hidden until the answer; no per-feature grading; no extra image button inside the picker. Entries made before practice are restored on exit. Code: `prac*`
+functions and `openViewer()` in `web/template.html`.
+
+Entity comparison (since 2026-12-05): "Bandingkan entitas" on Sumbu B (and a button inside each ranked entity) opens a
+sheet with two or three chosen entities side by side: their weights for the reader's entries with the score per
+column, then the values of the features not yet entered whose weights differ by 2 or more ("show all" lists every
+value), the special rules that did not fire, and each entity's pitfalls. Excluded entities can be chosen, so it also
+answers "why not X?". It reads `feature_weights` exactly as `score()` does and changes nothing; with no entries it
+works as a teaching view. Code: `compareHTML()`, `openCompare()` in `web/template.html`.
+
 ## Repository layout
 
 ```
 README.md                     this file
+KB_VERSION                    the knowledge-base version (one line); build_web.py and build_matrix.py read it — bump with every KB release
 LICENSES.md                   licences of code, content, fonts and each source class
 CHANGELOG.md                  running log of changes
 docs/SKEMA-DIAGNOSIS.md       the diagnostic scheme (features, tables, scoring logic, decisions) — ID
@@ -88,6 +122,7 @@ tools/build_entities_batch1.py  generator, batch 1 (19 entities) — single sour
 tools/build_entities_batch2.py  generator, batch 2 (18 entities); imports batch 1 helpers
 tools/validate_kb.py          schema + cross-reference validation (run before every commit)
 tools/score_smoke.py          reference scoring implementation + 18 classic-vignette smoke tests
+tools/kbversion.py            reads KB_VERSION and the schema version (from the title of schema/kb-schema.json) for the built pages
 tools/build_web.py            inlines features + entities + sources into web/template.html → web/index.html
 tools/build_form.py           builds the practice-case reading form web/form.html from web/form_template.html
 docs/FORMULIR-KASUS-PRAKTIK.md  practice-case form: roles, access rules, privacy, data dictionary, export
@@ -101,6 +136,8 @@ tools/fetch_hires.py          fetches full-resolution originals of the picked im
 tools/assemble_images.py      picks + Indonesian captions -> web/img/ + data/images.json (crop, resize, attribution)
 tools/image_picks.json, tools/image_captions_id.json   selected images per entity and our own captions
 web/index.html                built, self-contained prototype (published as a Claude artifact)
+design/mockup_input_template.html, design/mockup_input.html   design mockup of a redrawn input screen (2026-12-05): schematic radiograph + report sentence as the form; not part of the prototype
+tools/build_mockup.py         builds the mockup (inlines feature labels and the report phrase dictionaries; reads only)
 tools/build_matrix.py         builds the scoring-matrix reference page web/matrix.html from web/matrix_template.html (reads the KB, changes nothing)
 web/matrix_template.html      scoring-matrix page (English labels, Negatoskop tokens); published as the artifact "TumTul scoring matrix"
 docs/HANDOFF-UI.md            session handoff: UI work (2026-11-19)
