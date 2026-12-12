@@ -5,6 +5,14 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Changed (2026-12-12) — `docs/HANDOFF-UI.md` brought up to prototype version 24 (documentation only)
+- Status now says prototype version 24 (published 2026-12-05) instead of version 20, and lists what versions 21–24
+  added (desktop layout, case code, comparison sheet, practice mode, ID / EN toggle), merged to `main` via PR #4.
+- Records the input-screen mockup of 2026-12-05 and the six UI concepts of 2026-12-10, both awaiting the owner's
+  decision, and that concepts B3 and B4 overlap the comparison sheet and practice mode already built.
+- Source of truth is now the GitHub repository alone; the project keeps only status and links.
+- No code, data, weight, schema or image change. README and LICENSES unchanged.
+
 ### Changed (2026-12-10) — project files synced after the move to the new project (no data, weight or schema change)
 - Project files checked against GitHub `main` (`3ac84c2`, KB 0.6.4, schema v1.2.0) and the five most recent chats of
   the original project. The KB data, schema, tools, templates, `web/index.html` (0.6.4 build), README, LICENSES and
