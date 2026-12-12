@@ -1,0 +1,93 @@
+[
+  {
+    "case_id": "V4-71",
+    "source_type": "review",
+    "figure": "Fig. 2",
+    "confirmation": "not_stated",
+    "pmid": "42383717",
+    "pmcid": "PMC13326886",
+    "doi": "10.1530/EOR-2025-0222",
+    "title": "Optimizing diagnosis and management of ONFH, FNSF, and SIF",
+    "journal": "EFORT Open Reviews",
+    "year": 2026,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "M, 35 th",
+    "truth_entity_id": "stress_fracture",
+    "histopathology_quote": "",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone"
+    },
+    "evidence": {
+      "age_group": "A 35-year-old male with recurrent left hip pain – femoral neck stress fracture.",
+      "bone_class": "bone marrow edema ... within the medial base of the left femoral neck"
+    },
+    "notes": "Diagnosis is from imaging (caption: 'femoral neck stress fracture'); no biopsy/histology stated. The plain radiograph is described as normal ('AP radiograph of the pelvis (A) demonstrates a normal appearance of the hips'), so no lesion-level radiographic features (density, margin, cortex, periosteal, matrix) can be coded; they are left blank, not inferred. The MRI-only findings (marrow oedema, subtle fracture plane) are not coded. Longitudinal position not coded (femoral neck not named as metaphysis in the text). Selection: query = stress/insufficiency fracture terms [tiab] AND imaging terms AND (review[pt] OR pictorial) AND free full text, excluding case reports/SR/MA, newest first. Skipped: PMC13694430 (Int Orthop 2026, no illustrated patient case with age), PMC13735411 (Cureus 2026, PRISMA-based, figures are flowchart/algorithms only), PMID 42291511/42568699/42058617 (systematic reviews, off-topic). Fig. 1 of this review (59F, femoral head ONFH) was not used for bone_infarct because it is epiphyseal AVN, not a medullary infarct. Fig. 3 (69F, SIF) is a later figure in the same review."
+  },
+  {
+    "case_id": "V4-72",
+    "source_type": "review",
+    "figure": "Fig. 1",
+    "confirmation": "not_stated",
+    "pmid": "39708227",
+    "pmcid": "PMC11663159",
+    "doi": "10.1007/s00402-024-05717-4",
+    "title": "Chronic pelvic insufficiency fractures and their treatment",
+    "journal": "Archives of Orthopaedic and Trauma Surgery",
+    "year": 2024,
+    "license": "Open access, © The Author(s) 2024 (Springer; licence type not returned by API, probably CC BY 4.0)",
+    "license_status": "unverified",
+    "patient": "F, 77 th",
+    "truth_entity_id": "stress_fracture",
+    "histopathology_quote": "",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "multiple",
+      "bone_class": "sacrum"
+    },
+    "evidence": {
+      "age_group": "77-year-old female after lateral fall",
+      "multiplicity": "a new non-displaced pubic ramus fracture on the right side with associated bilateral sacral insufficiency fractures",
+      "bone_class": "associated bilateral sacral insufficiency fractures as sign of the crescendo effect of osteoporotic pelvic fractures"
+    },
+    "notes": "Single illustrated patient followed over time. Plain radiograph described: 'showed in ap pelvis () a non-displaced pubic ramus fracture on the left side'; six months later new right pubic ramus fracture plus bilateral sacral insufficiency fractures (AP pelvis and SPECT-CT). Coded the lesion the caption explicitly labels insufficiency fracture (sacrum); the pubic rami (flat_bone) are also involved. Multiplicity coded from the 6-month presentation (at first presentation only the left pubic ramus was described). No lesion-level density/margin/periosteal features are described, so none were coded. Treatment was surgical fixation (plate, cerclage, cement-augmented transsacral screw); no histology stated. Selection: same stress-fracture query, continuing newest first after the first review (EFORT, V4-71). Skipped: PMC12991885 (Chinese-language SIFK review, no full text returned), PMC12724486 (pelvic insufficiency narrative review, no illustrated patient), PMC12710796 (Cureus navicular review, only schematic figure), PMC12460383 (Skeletal Radiol 'When it is not sacroiliitis': MRI-focused, figure captions not retrievable, no patient-specific text), PMC12610618 (case report + systematic review, excluded), PMID 40466287 and 39947957 (no PMC full text), PMC11873504 (systematic review)."
+  },
+  {
+    "case_id": "V4-73",
+    "source_type": "review",
+    "figure": "Fig. 21",
+    "confirmation": "not_stated",
+    "pmid": "25114385",
+    "pmcid": "PMC4126137",
+    "doi": "10.4103/0971-3026.137026",
+    "title": "Bone tumor mimickers: A pictorial essay",
+    "journal": "Indian Journal of Radiology and Imaging",
+    "year": 2014,
+    "license": "CC BY-NC-SA 3.0",
+    "license_status": "verified",
+    "patient": "M, 61 th",
+    "truth_entity_id": "intraosseous_ganglion_geode",
+    "histopathology_quote": "",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "multiple",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "density": "lytic",
+      "margin_lodwick": "IA"
+    },
+    "evidence": {
+      "age_group": "A 61 year old male with left knee pain.",
+      "multiplicity": "large subarticular lucencies with sclerotic rims (arrows) in the medial and lateral femoral condyles",
+      "bone_class": "AP radiograph of knee shows large subarticular lucencies ... in the medial and lateral femoral condyles",
+      "longitudinal": "large subarticular lucencies ... in the medial and lateral femoral condyles",
+      "density": "AP radiograph of knee shows large subarticular lucencies",
+      "margin_lodwick": "subarticular lucencies with sclerotic rims (arrows)"
+    },
+    "notes": "Figure legend for 'Subchondral cyst (geode)': radiograph also shows 'narrowing of the joint space and osteophytosis ... consistent with degenerative osteoarthritis'; MRI shows 'cystic lesions abutting the narrowed joint space'. Imaging diagnosis, no histology stated. Cortex, periosteal reaction, soft-tissue mass, matrix and size are not described and were not coded. Multiplicity coded as multiple because two separate condylar lesions are described (same bone). Selection deviation: the protocol query for ganglion/geode (intraosseous ganglion / geode / subchondral cyst [tiab] AND review/pictorial AND free full text, newest first) gave no eligible case. Reviewed and skipped: PMC13298875 (JBMR Plus 2026, CT in OA research; Fig. 1 shows subchondral cysts but no patient age), PMC12142328 (J Clin Orthop Trauma 2025 'Cystic bone lesions'; full text empty in the PMC tool and page not reachable), PMC9917649 (JCM 2023 subchondral bone cyst review; patients cited from case reports only, no illustrated case), the remainder off-topic (TMJ/CBCT studies, osteochondral talus reviews, systematic reviews). This pictorial essay was then found through a web search for bone-tumour-mimic pictorial reviews; its abstract does not contain the search terms, which is why the PubMed query missed it. It is not in the S-01..S-30 registry or the v1-v3 PMCID list. Note: the same essay's Fig. 11 (68F stress fracture) has an internally inconsistent caption ('AP radiograph of the hip ... lateral aspect of tibial shaft') and was not used."
+  }
+]

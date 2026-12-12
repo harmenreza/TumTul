@@ -1,0 +1,190 @@
+[
+  {
+    "case_id": "V4-57",
+    "source_type": "review",
+    "figure": "Fig. 1",
+    "pmid": "25412631",
+    "pmcid": "PMC4239579",
+    "doi": "10.3238/arztebl.2014.0741",
+    "title": "The diagnostic imaging of bone metastases",
+    "journal": "Deutsches Arzteblatt international",
+    "year": 2014,
+    "license": "free access (Dtsch Arztebl Int); jenis lisensi tidak tercatat di metadata PubMed/PMC",
+    "license_status": "unverified",
+    "patient": "M, 58 th",
+    "truth_entity_id": "bone_metastasis",
+    "histopathology_quote": "",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "long_bone",
+      "density": "lytic",
+      "clinical_flags": [
+        "known_primary_malignancy"
+      ]
+    },
+    "evidence": {
+      "age_group": "The patient, a 58-year-old man, complained of focal pain in the right arm",
+      "bone_class": "The plain film reveals an osteolytic metastasis in the right humerus",
+      "density": "The plain film reveals an osteolytic metastasis in the right humerus",
+      "clinical_flags": "three months after the resection of a renal-cell carcinoma"
+    },
+    "notes": "Bone metastasis: review yang lebih baru dilewati (urut terbaru): JKSR 2024 PMC10864150 (Fig. 1 radiograf tanpa usia; Fig. 2-3 MRI/CT saja); Diagnostics 2025 PMC12691237 (tanpa figur metastasis); IJGM 2025 PMC12746746 (Fig. 6-7 MRI/CT saja); Radiol Bras 2021 PMC8475168 (pseudolesi vaskular, bukan metastasis); Front Endocrinol 2025 PMC12626828 & PMC12740884 (tanpa figur radiograf pasien); Clin Transl Oncol 2022 PMC9192443 (MRI/scan/PET); Cells 2021 PMC8616226 & PMC8616082 (skema / CT-MRI-PET); Radiologe 2020 PMC7686212 (Fig. 7 radiograf tanpa usia); Contemp Oncol 2017 PMC5611498 (tanpa figur pasien); BJR 2022 PMC9815745/PMC10997009, Semin Nucl Med 2022 PMC7616189, J Orthop Res 2020 PMC7225068 (legenda tak dapat diakses); review nuklir/MRI/biomarker/terapi/intervensi 2016-2019 dilewati karena cakupan. Lokasi longitudinal, margin, dan multiplisitas tidak disebut. Diagnosis tidak dikonfirmasi histologi pada legenda. Akses legenda: alat PubMed full-text membuang legenda figur dan halaman PMC terblokir captcha; legenda dibaca dari salinan penerbit (WebFetch). Review yang hanya tersedia di PMC tanpa salinan penerbit yang dapat diakses tidak dapat diperiksa dan dicatat sebagai dilewati."
+  },
+  {
+    "case_id": "V4-59",
+    "source_type": "review",
+    "figure": "Fig. 15",
+    "pmid": "38244060",
+    "pmcid": "PMC11371865",
+    "doi": "10.1007/s00256-024-04567-w",
+    "title": "Lower extremity infections: Essential anatomy and multimodality imaging findings",
+    "journal": "Skeletal Radiology",
+    "year": 2024,
+    "license": "Open access, © 2024 The Author(s); jenis lisensi tidak tercantum di metadata",
+    "license_status": "unverified",
+    "patient": "M, 27 th",
+    "truth_entity_id": "osteomyelitis",
+    "histopathology_quote": "approximately 20 mL of purulent material was aspirated from three pockets. Frozen section showed a mixed inflammatory infiltrate",
+    "confirmation": "histology_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "Twenty-seven-year-old man with chronic hematogenous OM.",
+      "bone_class": "Coronal T1-weighted MR image (b) of the proximal tibia shows an intraosseous abscess",
+      "density": "Lateral radiograph of the knee (a) demonstrates an irregular area of lucent bone (asterisks) with surrounding reactive sclerosis"
+    },
+    "notes": "Osteomielitis kronik hematogen dengan abses intraoseus (Brodie) menurut teks yang merujuk Fig. 15. Fig. 12-14 dilewati: Fig. 12 artritis septik (radiograf) / OM hanya MRI; Fig. 13 MRI saja; Fig. 14 selulitis, bukan OM. Margin tidak dikodekan: 'irregular area of lucent bone with surrounding reactive sclerosis' ambigu antara IA dan IC. Abses multipel kecil di tulang yang sama (MRI) - multiplisitas tidak dikodekan. Review lebih baru di PubMed dilewati: Children 2026 PMC13297178 (memuat seri kasus); Cureus 2025 PMC12433288 dan J Clin Exp Dent 2025 PMC11994200 (legenda tak dapat diakses); sisanya laporan kasus, terapi, atau CNO/WB-MRI. Akses legenda: alat PubMed full-text membuang legenda figur dan halaman PMC terblokir captcha; legenda dibaca dari salinan penerbit (WebFetch). Review yang hanya tersedia di PMC tanpa salinan penerbit yang dapat diakses tidak dapat diperiksa dan dicatat sebagai dilewati."
+  },
+  {
+    "case_id": "V4-60",
+    "source_type": "review",
+    "figure": "Fig. 3",
+    "pmid": "34945789",
+    "pmcid": "PMC8709091",
+    "doi": "10.3390/jpm11121317",
+    "title": "Bone and Joint Infections: The Role of Imaging in Tailoring Diagnosis to Improve Patients' Care",
+    "journal": "Journal of Personalized Medicine",
+    "year": 2021,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "F, 16 th",
+    "truth_entity_id": "osteomyelitis",
+    "histopathology_quote": "",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "density": "sclerotic",
+      "periosteal": "present_unspecified"
+    },
+    "evidence": {
+      "age_group": "Chronic osteomyelitis of the tibia in a 16-year-old female.",
+      "bone_class": "Chronic osteomyelitis of the tibia in a 16-year-old female.",
+      "density": "Periosteal reaction and sclerotic intramedullary focus are detectable on conventional radiography (A) and CT scan (B).",
+      "periosteal": "Periosteal reaction and sclerotic intramedullary focus are detectable on conventional radiography (A) and CT scan (B)."
+    },
+    "notes": "Fig. 1 (pria 20 th, S. aureus, femur) dilewati: deskripsi lesi ('permeative') diatributkan ke MRI dan satu-satunya deskripsi radiograf adalah pascaoperasi (mikrosfer antibiotik). Fig. 2 artritis septik. Fisis tidak disebut (16 th -> _unknown). Posisi 'intramedullary' tanpa sentral/eksentrik - transverse tidak dikodekan. Review berbeda dari V4-59. Akses legenda: alat PubMed full-text membuang legenda figur dan halaman PMC terblokir captcha; legenda dibaca dari salinan penerbit (WebFetch). Review yang hanya tersedia di PMC tanpa salinan penerbit yang dapat diakses tidak dapat diperiksa dan dicatat sebagai dilewati."
+  },
+  {
+    "case_id": "V4-61",
+    "source_type": "review",
+    "figure": "Fig. 27",
+    "pmid": "37217783",
+    "pmcid": "PMC10421797",
+    "doi": "10.1007/s00247-023-05648-z",
+    "title": "Tuberculosis revisted: classic imaging findings in childhood",
+    "journal": "Pediatric Radiology",
+    "year": 2023,
+    "license": "Open access, © 2023 The Author(s); jenis lisensi tidak tercantum di metadata",
+    "license_status": "unverified",
+    "patient": "M, 3 th",
+    "truth_entity_id": "skeletal_tuberculosis",
+    "histopathology_quote": "",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "0-9",
+      "bone_class": "spine_body",
+      "soft_tissue_mass": "present"
+    },
+    "evidence": {
+      "age_group": "Spine radiographs in a 3-year-old boy who presented with a lump on his back and in whom tuberculosis was confirmed.",
+      "bone_class": "The lateral radiograph shows a thoracic kyphosis due to collapse of the T10 vertebral body (arrow)",
+      "soft_tissue_mass": "The anteroposterior radiograph shows a paravertebral soft tissue mass extending from T8 to T11 (arrow)."
+    },
+    "notes": "'tuberculosis was confirmed' tanpa menyebut metode (histologi/mikrobiologi) -> not_stated. Fig. 1-26 dada/SSP/medula, bukan tulang. Massa paravertebral kemungkinan abses dingin; dikodekan 'present' sesuai teks radiograf. Review lebih baru dilewati: Egypt J Radiol Nucl Med 2024 (doi 10.1186/s43055-024-01191-5; tidak ada di PMC); Children 2024 PMC11592565 (artikel asli dengan seri kasus); Skeletal Radiol 2025 PMC12460557 (figur TB MRI saja); BJR 2024 'Imaging of musculoskeletal tuberculosis' (legenda tanpa usia); Microorganisms 2024 PMC11123694 (figur TB MRI/CT saja). Akses legenda: alat PubMed full-text membuang legenda figur dan halaman PMC terblokir captcha; legenda dibaca dari salinan penerbit (WebFetch). Review yang hanya tersedia di PMC tanpa salinan penerbit yang dapat diakses tidak dapat diperiksa dan dicatat sebagai dilewati."
+  },
+  {
+    "case_id": "V4-63",
+    "source_type": "review",
+    "figure": "Fig. 1",
+    "pmid": "37627135",
+    "pmcid": "PMC10452999",
+    "doi": "10.3390/cancers15164107",
+    "title": "Brown Tumour in Chronic Kidney Disease: Revisiting an Old Disease with a New Perspective",
+    "journal": "Cancers",
+    "year": 2023,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "F, 66 th",
+    "truth_entity_id": "brown_tumour",
+    "histopathology_quote": "",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "60+",
+      "multiplicity": "multiple",
+      "bone_class": "small_tubular_hand_foot",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "X-ray of a 66-year-old female showing multiple radiolucencies in the metacarpals and phalanges",
+      "multiplicity": "multiple radiolucencies in the metacarpals and phalanges (Brown Tumours)",
+      "bone_class": "multiple radiolucencies in the metacarpals and phalanges",
+      "density": "multiple radiolucencies in the metacarpals and phalanges (Brown Tumours)"
+    },
+    "notes": "Korteks tidak dikodekan: 'subperiosteal erosions, with a lace-like appearance of the cortex' (resorpsi subperiosteal) tidak cocok dengan kode korteks yang ada. Status CKD pasien tidak disebut di legenda. Review lebih baru dilewati: Wien Klin Wochenschr 2025/2026 PMC13099684/PMC13099686, Endocr Rev 2025 PMC12259238, J Clin Orthop Trauma 2025 PMC12142328, Front Nucl Med 2025 PMC12591098/PMC12041007, J Clin Med 2025 PMC12525365 (legenda tak dapat diakses / cakupan endokrin-nuklir); JBMR Plus 2025 PMC12548736 (seri kasus); WJCC 2024 PMC10955545 (laporan kasus + review). Akses legenda: alat PubMed full-text membuang legenda figur dan halaman PMC terblokir captcha; legenda dibaca dari salinan penerbit (WebFetch). Review yang hanya tersedia di PMC tanpa salinan penerbit yang dapat diakses tidak dapat diperiksa dan dicatat sebagai dilewati."
+  },
+  {
+    "case_id": "V4-64",
+    "source_type": "review",
+    "figure": "Fig. 2 (kasus 1; dengan Fig. 1 dan Fig. 3)",
+    "pmid": "31359305",
+    "pmcid": "PMC6663953",
+    "doi": "10.1186/s13244-019-0757-z",
+    "title": "Imaging of brown tumours: a pictorial review",
+    "journal": "Insights into Imaging",
+    "year": 2019,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "F, 32 th",
+    "truth_entity_id": "brown_tumour",
+    "histopathology_quote": "",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "multiplicity": "solitary",
+      "bone_class": "craniofacial",
+      "density": "lytic",
+      "margin_lodwick": "IA",
+      "cortex": "expansion_shell"
+    },
+    "evidence": {
+      "age_group": "Our first patient is a previously healthy 32-year-old female",
+      "multiplicity": "there was a single well-defined, corticated, lucent lesion in the body of the left mandible",
+      "bone_class": "a single well-defined, corticated, lucent lesion in the body of the left mandible",
+      "density": "a single well-defined, corticated, lucent lesion in the body of the left mandible",
+      "margin_lodwick": "a single well-defined, corticated, lucent lesion",
+      "cortex": "The subsequent CT confirmed a solitary expansile left mandibular low density lesion with associated cortical thinning"
+    },
+    "notes": "Radiograf = ortopantomogram (OPG). Usia hanya di badan teks yang merujuk Fig. 1-3 (legenda Fig. 2 tanpa usia); Fig. 1 legenda berusia tetapi USG/SPECT-CT. Diagnosis berdasarkan biokimia (PTH 12.8 pmol/L, kalsium normal) dan pencitraan: 'Both biochemical and imaging findings supported the diagnosis of a brown tumour' - tanpa histologi. 'corticated' dikodekan IA (tepi sklerotik); 'expansile ... cortical thinning' (CT) dikodekan expansion_shell. Review berbeda dari V4-63. Akses legenda: alat PubMed full-text membuang legenda figur dan halaman PMC terblokir captcha; legenda dibaca dari salinan penerbit (WebFetch). Review yang hanya tersedia di PMC tanpa salinan penerbit yang dapat diakses tidak dapat diperiksa dan dicatat sebagai dilewati."
+  }
+]

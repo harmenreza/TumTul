@@ -1,0 +1,130 @@
+[
+  {
+    "case_id": "V4-41",
+    "source_type": "review",
+    "figure": "Fig. 4",
+    "confirmation": "not_stated",
+    "pmid": "41726312",
+    "pmcid": "PMC12922674",
+    "doi": "10.5334/jbsr.4198",
+    "title": "Zero Echo Time MRI for Osseous Assessment of Sports-Related Pathology in Athletes: A Pictorial Essay",
+    "journal": "Journal of the Belgian Society of Radiology",
+    "year": 2026,
+    "license": "CC BY 4.0 (journal default; not returned by API)",
+    "license_status": "unverified",
+    "patient": "M, 23 th",
+    "truth_entity_id": "osteoid_osteoma",
+    "histopathology_quote": "Osteoid osteoma of the right femoral diaphysis in a 23-year-old kickboxing male athlete ... ZTE images clearly depict a small cortical nidus ... confirming the diagnosis of osteoid osteoma.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "transverse": "cortical",
+      "periosteal": "present_unspecified"
+    },
+    "evidence": {
+      "age_group": "a 23-year-old male kickboxing athlete presenting with right proximal thigh pain",
+      "bone_class": "Osteoid osteoma of the right femoral diaphysis",
+      "longitudinal": "Anteroposterior radiograph of the right femur demonstrates focal cortical thickening along the medial diaphysis",
+      "transverse": "ZTE images clearly depict a small cortical nidus within the thickened cortex",
+      "periosteal": "MRI demonstrated cortical thickening with periosteal reaction and a subtle central abnormality suggestive of a nidus"
+    },
+    "notes": "Selection: OO query (osteoid osteoma[tiab] AND review/pictorial/imaging features AND free full text, newest first). Skipped 1 review: PMC13664397 (Radiol Bras 2026 pictorial review, Fig. 10 OO is CT only, no radiograph). Also skipped as not reviews or no usable full text: 42645393 (IR review, no figure legends), 42620384 (original study), 42355790 (systematic review), 42243001 (no PMC). Diagnosis is imaging-based (ZTE MRI 'confirming the diagnosis'); no biopsy/histology stated. Periosteal reaction is stated on MRI only; the radiograph states only 'focal cortical thickening', so density/margin left uncoded. Night pain/NSAID response not stated, so no clinical flag. Article typed 'Journal Article' in PubMed but self-titled 'A Pictorial Essay'."
+  },
+  {
+    "case_id": "V4-42",
+    "source_type": "review",
+    "figure": "Figure 1",
+    "confirmation": "not_stated",
+    "pmid": "38050596",
+    "pmcid": "PMC10693843",
+    "doi": "10.1177/18632521231215857",
+    "title": "Tumors and infections of the growing spine",
+    "journal": "Journal of Children's Orthopaedics",
+    "year": 2023,
+    "license": "CC BY-NC 4.0 (SAGE OA default; not returned by API)",
+    "license_status": "unverified",
+    "patient": "F, 6 th",
+    "truth_entity_id": "osteoid_osteoma",
+    "histopathology_quote": "sagittal computed topography reformat showing typical osteoid osteoma of the L5 pars interarticularis. Patient was treated with en bloc excision.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "0-9",
+      "bone_class": "spine_posterior",
+      "longitudinal": "not_applicable",
+      "density": "sclerotic"
+    },
+    "evidence": {
+      "age_group": "A 6-year-old girl with low back pain and positive \"Aspirin effect\"",
+      "bone_class": "sclerosis of the left L5 pedicle ... typical osteoid osteoma of the L5 pars interarticularis",
+      "longitudinal": "osteoid osteoma of the L5 pars interarticularis",
+      "density": "standing posteroanterior lumbar radiograph showing sclerosis of the left L5 pedicle"
+    },
+    "notes": "Second OO review (different from V4-41). Skipped before it, newest first: 41088080, 40859379, 38306554 (case reports); 40996025 (original study); PMC12513755 (no full text returned); PMC11303439 (MRgFUS review, no figure legends); PMC10963685 (no full text returned). Density coded from radiograph (pedicle sclerosis only); the nidus is described on CT without stating its density, so margin left uncoded. Clinical flag NOT coded: legend states 'positive Aspirin effect' (NSAID relief) but night pain is not stated for this patient. Excision is mentioned but histology is not explicitly stated, so not_stated."
+  },
+  {
+    "case_id": "V4-43",
+    "source_type": "review",
+    "figure": "Figure 3 (A-C)",
+    "confirmation": "not_stated",
+    "pmid": "27413280",
+    "pmcid": "PMC4931792",
+    "doi": "10.4103/0971-3026.184413",
+    "title": "Imaging features of primary tumors of the spine: A pictorial essay",
+    "journal": "Indian Journal of Radiology and Imaging",
+    "year": 2016,
+    "license": "CC BY-NC-SA 3.0",
+    "license_status": "verified",
+    "patient": "M, 8 th",
+    "truth_entity_id": "osteoblastoma",
+    "histopathology_quote": "A case of osteoblastoma in an 8-year-old male.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "0-9",
+      "bone_class": "spine_posterior",
+      "longitudinal": "not_applicable",
+      "density": "lytic",
+      "cortex": "expansion_shell"
+    },
+    "evidence": {
+      "age_group": "A case of osteoblastoma in an 8-year-old male",
+      "bone_class": "expansile lytic lesion in left pedicle of L4 vertebra",
+      "longitudinal": "left pedicle of L4 vertebra",
+      "density": "AP Radiograph of lumbar spine—expansile lytic lesion in left pedicle of L4 vertebra",
+      "cortex": "the blown out pedicle with thin imperceptible cortex and varying degree of calcification"
+    },
+    "notes": "Osteoblastoma query (osteoblastoma[tiab] AND review/pictorial/imaging features AND free full text, newest first). Skipped: PMC13664397 (Figs 11-12 CT only); PMC10693843 (Fig. 2 radiograph shows only torticollis, no lesion description; that review is also used for V4-42); case reports 40859473, 39801103, 28210742, 26507845; non-imaging, original or systematic studies 40506925, 38310336, 36455846, 35300290; full text empty: PMC10963685, PMC7960378, PMC4980135; no figure legends in the returned text: PMC10297602, PMC10137469, PMC8999856, PMC8745067, PMC8709302, PMC8267885, PMC7324468, PMC6969005, PMC6391855. In this essay, Fig. 2 (23-year-old, osteoblastoma) is CT myelogram only, so Fig. 3 is the first eligible case. CT shows 'varying degree of calcification', but the matrix type is not specified, so matrix left uncoded. Spinal canal compromise is seen on MRI only; soft tissue left uncoded."
+  },
+  {
+    "case_id": "V4-47",
+    "source_type": "review",
+    "figure": "Fig. 2 (A-B)",
+    "confirmation": "not_stated",
+    "pmid": "38539216",
+    "pmcid": "PMC10967096",
+    "doi": "10.1186/s13018-024-04682-3",
+    "title": "Osteofibrous dysplasia: a narrative review",
+    "journal": "Journal of Orthopaedic Surgery and Research",
+    "year": 2024,
+    "license": "CC BY 4.0 (BMC default; not returned by API)",
+    "license_status": "unverified",
+    "patient": "newborn (sex not stated)",
+    "truth_entity_id": "adamantinoma_ofd_spectrum",
+    "histopathology_quote": "A newborn without birth complication and diagnosed with OFD.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "0-9",
+      "bone_class": "long_bone",
+      "density": "lytic",
+      "cortex": "focal_breach"
+    },
+    "evidence": {
+      "age_group": "A newborn without birth complication and diagnosed with OFD",
+      "bone_class": "The left tibia's frontal and lateral views",
+      "density": "the cortical disruption and oval lucency with cortical thinning",
+      "cortex": "The left tibia's frontal and lateral views explain the cortical disruption and oval lucency with cortical thinning"
+    },
+    "notes": "Adamantinoma/OFD query ((adamantinoma OR osteofibrous dysplasia)[tiab] AND review/pictorial/imaging features AND free full text, newest first). Skipped: PMC13529412 (Cureus 2026; Figs 1-2 radiographs give only 'adult', no numeric age); PMC13398085 (MDPI, no figure legends in the returned text); 40539236 (no PMC); 41464125 (original study); 40860805 (case report); 40225424, 38630141 (not bone adamantinoma); 39355804 (meta-analysis of case reports). Fig. 1 in this review (OFD radiological subtypes) gives no ages; Fig. 2A-B is the first eligible patient. The image is reproduced in the review from a cited case report (Jobke et al., J Pediatr Hematol Oncol 2014); that report's title mentions 'postbioptic regression', but the review legend does not state histology, so not_stated. Typicality 'atypical' because of the congenital/newborn presentation. Diaphyseal position and cortical vs medullary location are not stated, so longitudinal/transverse left uncoded. Cortex coded focal_breach from 'cortical disruption' (thinning also stated)."
+  }
+]

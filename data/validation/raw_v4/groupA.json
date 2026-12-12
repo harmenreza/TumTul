@@ -1,0 +1,231 @@
+[
+  {
+    "case_id": "V4-01",
+    "source_type": "review",
+    "figure": "Fig. 1A",
+    "pmid": "39407770",
+    "pmcid": "PMC11477067",
+    "doi": "10.3390/jcm13195710",
+    "title": "Imaging of Osteosarcoma: Presenting Findings, Metastatic Patterns, and Features Related to Prognosis",
+    "journal": "Journal of Clinical Medicine",
+    "year": 2024,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "M, 11 th",
+    "truth_entity_id": "osteosarcoma_conventional",
+    "confirmation": "not_stated",
+    "histopathology_quote": "an 11-year-old male with osteosarcoma of the proximal tibia (legend states diagnosis only; no biopsy/histology mentioned)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_open",
+      "bone_class": "long_bone",
+      "density": "mixed",
+      "periosteal": "codman"
+    },
+    "evidence": {
+      "age_group": "an 11-year-old male (age <=12 -> open physis per brief rule)",
+      "bone_class": "osteosarcoma of the proximal tibia",
+      "density": "presenting as a mixed (mainly lytic) pattern",
+      "periosteal": "an aggressive periosteal reaction: the 'Codman triangle' type (arrows)"
+    },
+    "notes": "Query: osteosarcoma[tiab] AND (review[pt] OR pictorial[tiab] OR \"imaging features\"[tiab]) AND (radiograph*[tiab] OR imaging[tiab]) AND free full text[sb], sorted newest first. Skipped newer reviews: 41665682 (Radiologie 2026, figures cited only for RMS/US/biopsy/lung mets); 42346904, 42359209, 41464121 (secondary OS in FD/Paget/infarct, not conventional); 41226078 (Fig.1 OS has no radiograph); 40283454 (no ages); 39941818 (Cancers 2025, Figs 1b/4 credited to Radiopaedia.org = registry S-30, skipped for circularity); 40002194 = S-15 excluded; remaining newer hits were biomarker/AI/therapy/systematic reviews or case reports. Entity taken as conventional: legend says 'osteosarcoma', body text cites Fig. 1 under 'high-grade conventional osteosarcomas'. That body sentence is generic and was not coded. Location within the tibia (metaphysis) is not stated, so longitudinal was not coded. Legend text was read via the publisher HTML page (WebFetch, chunked verbatim quotes)."
+  },
+  {
+    "case_id": "V4-02",
+    "source_type": "review",
+    "figure": "Fig. 4",
+    "pmid": "19965301",
+    "pmcid": "PMC2797463",
+    "doi": "10.1102/1470-7330.2009.9043",
+    "title": "The child with bone pain: malignancies and mimickers",
+    "journal": "Cancer Imaging",
+    "year": 2009,
+    "license": "© 2009 International Cancer Imaging Society (free full text; no CC licence stated)",
+    "license_status": "unverified",
+    "patient": "F, 15 th",
+    "truth_entity_id": "osteosarcoma_conventional",
+    "confirmation": "not_stated",
+    "histopathology_quote": "A 15-year-old girl with a 2-month history of left leg pain found to have osteosarcoma (no biopsy/histology mentioned)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "density": "sclerotic",
+      "margin_lodwick": "IC",
+      "periosteal": "spiculated"
+    },
+    "evidence": {
+      "age_group": "A 15-year-old girl",
+      "bone_class": "left leg pain found to have osteosarcoma ... MR image shows the intramedullary extent of the tumor",
+      "density": "shows the poorly marginated, predominantly sclerotic osteosarcoma",
+      "margin_lodwick": "the poorly marginated, predominantly sclerotic osteosarcoma",
+      "periosteal": "with exuberant sunburst periosteal reaction"
+    },
+    "notes": "Second OS case from a different review. Skipped between V4-01 and this one: 39335763 (chest CT pictorial, metastases only); 39314820 (Fig.7 OS is MRI only); 37238285, 32601958, 30915424, 24179411 (spine reviews: OS figures CT/MRI, no ages); 35804163, 35229206 (PET/MR and MRI reviews; legends not retrievable, MRI-focused); 34316126 (Thieme page blocked, legends not retrievable); 29278618 (JBJS Rev 'Team Approach' 12-y M, biopsy-proven conventional OS; legends not retrievable and body text gives no radiograph description); 37336832 (only parosteal OS, no age); remaining hits were non-imaging reviews or case reports. The 'leg' bone is not specified (tibia vs femur), so only bone_class was coded. Density is 'predominantly sclerotic' (not pure), so the explicitly stated margin was coded as IC. Matrix was described only on MRI ('ossified and sclerotic components'), so it was not coded. Entity assumed conventional: the article discusses 'conventional, intramedullary osteosarcoma' and the MRI shows intramedullary extent. Legend text came from a PMC PDF mirror via WebFetch."
+  },
+  {
+    "case_id": "V4-03",
+    "source_type": "review",
+    "figure": "Fig. 7",
+    "pmid": "39407770",
+    "pmcid": "PMC11477067",
+    "doi": "10.3390/jcm13195710",
+    "title": "Imaging of Osteosarcoma: Presenting Findings, Metastatic Patterns, and Features Related to Prognosis",
+    "journal": "Journal of Clinical Medicine",
+    "year": 2024,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "M, 13 th",
+    "truth_entity_id": "osteosarcoma_telangiectatic",
+    "confirmation": "not_stated",
+    "histopathology_quote": "a 13-year-old male with telangiectatic osteosarcoma of the distal femur metaphysis (no biopsy/histology mentioned)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "transverse": "central",
+      "density": "lytic",
+      "periosteal": "lamellated"
+    },
+    "evidence": {
+      "age_group": "of a 13-year-old male",
+      "bone_class": "telangiectatic osteosarcoma of the distal femur metaphysis",
+      "longitudinal": "of the distal femur metaphysis",
+      "transverse": "A central expansile lytic lesion",
+      "density": "A central expansile lytic lesion",
+      "periosteal": "with limited multilayered periosteal reaction"
+    },
+    "notes": "Query: \"telangiectatic osteosarcoma\"[tiab] AND (review[pt] OR pictorial[tiab] OR \"imaging features\"[tiab]) AND free full text[sb], newest first. Skipped: 40485762 (J Clin Orthop Trauma 2025 cystic lesions review; the tool returns empty full text and no reachable page, so it could not be assessed); 40002194 = S-15 excluded. Same review as V4-01 (allowed, different entity). Margin was not coded: the legend says 'sharply ill-defined margins', which contradicts itself. Cortex was not coded: 'expansile' is stated but the cortex is not described. Fluid-fluid levels are MRI-only and not coded."
+  },
+  {
+    "case_id": "V4-04",
+    "source_type": "review",
+    "figure": "Fig. 10",
+    "pmid": "35941207",
+    "pmcid": "PMC9360065",
+    "doi": "10.1007/s00247-022-05396-6",
+    "title": "Update on aneurysmal bone cyst: pathophysiology, histology, imaging and treatment",
+    "journal": "Pediatric Radiology",
+    "year": 2022,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "M, 17 th",
+    "truth_entity_id": "osteosarcoma_telangiectatic",
+    "confirmation": "histology_stated",
+    "histopathology_quote": "c Hematoxylin and eosin staining, magnification 100X: solid areas and cystic spaces (C) filled with blood, fibrous cellular septa (arrowheads), malignant stromal cells (asterisks)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "longitudinal": "metadiaphysis",
+      "transverse": "eccentric",
+      "density": "lytic",
+      "cortex": "focal_breach",
+      "soft_tissue_mass": "present",
+      "periosteal": "codman"
+    },
+    "evidence": {
+      "age_group": "Telangiectatic osteosarcoma in a 17-year-old boy",
+      "bone_class": "radiograph of the knee shows a distal femoral metadiaphyseal ... lesion",
+      "longitudinal": "a distal femoral metadiaphyseal, geographical, eccentric, lytic lesion",
+      "transverse": "geographical, eccentric, lytic lesion (asterisk)",
+      "density": "geographical, eccentric, lytic lesion (asterisk) with no sclerotic border",
+      "cortex": "There is focal destruction of the distal femoral cortex (black arrow)",
+      "soft_tissue_mass": "and an associated soft-tissue mass (white arrows)",
+      "periosteal": "Codman's triangle is present proximally (curved arrow)"
+    },
+    "notes": "Second telangiectatic OS case from a different review. Skipped between V4-03 and this one: 38449944 (Cureus 2024 ABC review, no TOS figure). Margin was not coded: 'geographical ... no sclerotic border' rules out IA, but IB vs IC is not stated. Matrix was not coded: 'focal areas of mineralization' does not state the matrix type. Licence is from the article's own statement in the publisher PDF (the PubMed copyright tool returned none). Legend text came from the publisher PDF via WebFetch (ligature artefacts corrected by the fetcher)."
+  },
+  {
+    "case_id": "V4-05",
+    "source_type": "review",
+    "figure": "Fig. 8",
+    "pmid": "39314820",
+    "pmcid": "PMC11418244",
+    "doi": "10.1177/1759720X241278438",
+    "title": "Bone marrow edema in children: chronic nonbacterial osteomyelitis and its mimickers",
+    "journal": "Therapeutic Advances in Musculoskeletal Disease",
+    "year": 2024,
+    "license": "CC BY-NC 4.0",
+    "license_status": "verified",
+    "patient": "F, 17 th",
+    "truth_entity_id": "ewing_sarcoma",
+    "confirmation": "not_stated",
+    "histopathology_quote": "Single lytic lesion of the ninth right rib ... due to Ewing sarcoma in a 17-year-old girl (no biopsy/histology mentioned)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "multiplicity": "solitary",
+      "bone_class": "flat_bone",
+      "longitudinal": "not_applicable",
+      "density": "lytic"
+    },
+    "evidence": {
+      "age_group": "due to Ewing sarcoma in a 17-year-old girl",
+      "multiplicity": "Single lytic lesion of the ninth right rib",
+      "bone_class": "Single lytic lesion of the ninth right rib",
+      "longitudinal": "ninth right rib (not a long bone)",
+      "density": "Single lytic lesion ... (white arrowhead on the radiograph in a)"
+    },
+    "notes": "Query: \"ewing sarcoma\"[tiab] AND (review[pt] OR pictorial[tiab] OR \"imaging features\"[tiab]) AND (radiograph*[tiab] OR imaging[tiab]) AND free full text[sb], newest first. Skipped: 42062585 (Skeletal Radiol 2026 'Imaging of Ewing sarcoma' review, the most relevant hit; legends not retrievable because the tool strips them, PMC is behind a captcha and the Springer page failed; possibly eligible, needs manual check); 41665682 (no Ewing figure); 41226078 (Fig.2 Ewing is scintigraphy/MRI, no radiograph); 40726870 (no case figures); 40283454 (no ages); 39941818 (Ewing figs lack age or are MRI-only); remaining newer hits were case reports or non-imaging reviews. The soft-tissue mass and 'wide transition zone' are described only on MRI (axial T2fs/HASTE), so they were not coded. Legend text came from a PMC PDF mirror via WebFetch."
+  },
+  {
+    "case_id": "V4-06",
+    "source_type": "review",
+    "figure": "Fig. 3",
+    "pmid": "19965301",
+    "pmcid": "PMC2797463",
+    "doi": "10.1102/1470-7330.2009.9043",
+    "title": "The child with bone pain: malignancies and mimickers",
+    "journal": "Cancer Imaging",
+    "year": 2009,
+    "license": "© 2009 International Cancer Imaging Society (free full text; no CC licence stated)",
+    "license_status": "unverified",
+    "patient": "F, 10 th",
+    "truth_entity_id": "ewing_sarcoma",
+    "confirmation": "not_stated",
+    "histopathology_quote": "A 10-year-old girl with a 1-year history of right leg pain due to Ewing sarcoma (no biopsy/histology mentioned)",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_open",
+      "bone_class": "long_bone",
+      "longitudinal": "diaphysis",
+      "periosteal": "lamellated"
+    },
+    "evidence": {
+      "age_group": "A 10-year-old girl (age <=12 -> open physis per brief rule)",
+      "bone_class": "in the mid-shaft of the right femur",
+      "longitudinal": "thick lamellated, periosteal reaction in the mid-shaft of the right femur",
+      "periosteal": "This AP radiograph shows thick lamellated, periosteal reaction"
+    },
+    "notes": "Second Ewing case from a different review (same review as V4-02, allowed for a different entity). Skipped between V4-05 and this one: 37238285, 32601958, 30915424 (spine reviews, Ewing figs MRI-only or no age); 37189540 (vertebra plana review, no Ewing figure); 35638046 (pooled literature review, no figures); 35804163, 35229206, 21807172 (PET/MR or MRI reviews; legends not retrievable); 26185344 (PET/CT only, no radiograph); 28289810 (facial-bone CT/MRI review, not inspected). The remaining hits were case reports or original studies. The marrow infiltration and soft-tissue edema are MRI-only and were not coded. The legend's closing sentence ('features typical of Ewing sarcoma') restates this patient's findings, and nothing was coded from it beyond them."
+  },
+  {
+    "case_id": "V4-07",
+    "source_type": "review",
+    "figure": "Fig. 1",
+    "pmid": "33304011",
+    "pmcid": "PMC7720670",
+    "doi": "10.1590/0100-3984.2019.0137",
+    "title": "Primary bone lymphoma: pictorial essay",
+    "journal": "Radiologia Brasileira",
+    "year": 2020,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "patient": "M, 36 th",
+    "truth_entity_id": "primary_bone_lymphoma",
+    "confirmation": "not_stated",
+    "histopathology_quote": "The aim of this paper is to describe the most common findings ... in patients with a confirmed diagnosis of primary bone lymphoma (article-level, not figure-specific)",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "long_bone"
+    },
+    "evidence": {
+      "age_group": "A 36-year-old male patient with spontaneous shoulder pain",
+      "bone_class": "texture change in the proximal metaepiphysis of the humerus"
+    },
+    "notes": "Query: (\"primary bone lymphoma\" OR \"primary lymphoma of bone\" OR \"primary osseous lymphoma\" OR \"bone lymphoma\")[tiab] AND (review[pt] OR pictorial[tiab] OR \"imaging features\"[tiab]) AND free full text[sb], newest first. Skipped: 42587742 (Cells 2026 T-cell lymphoma review, no patient figure with age plus radiograph); 36975591 (Diseases 2023, histology figures only); 35804163 (PET/MR review, legends not retrievable); the other hits were case reports or lacked PMC full text. Pictorial essay, PT 'Journal Article'. Radiograph description is minimal ('texture change'), so density, margin and cortex were not coded. Longitudinal was not coded because 'metaepiphysis' has no single code (MRI: metadiaphysis + epiphysis). Typicality is a coder judgement (near-normal radiograph). Confirmation: the legend does not mention biopsy; the article abstract says all patients had confirmed PBL, and Fig. 4 (apparently the same patient) shows CT-guided biopsy, but no result is stated for this patient. Richer Fig. 2 (22-y M, proximal tibia, moth-eaten, wide transition, cortical discontinuity) is the second case in the same essay and was not used under the first-eligible rule. Legend text came from the PubMed full-text tool."
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "pmid": "42877286",
+    "pmcid": "PMC13664397",
+    "doi": "10.1590/0100-3984.2025.0099",
+    "title": "Imaging of primary vertebral tumors and tumor-like lesions in skeletally immature patients: a pictorial review",
+    "journal": "Radiologia Brasileira",
+    "year": 2026,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "source_type": "review",
+    "case_id": "V4-49",
+    "figure": "Fig. 16",
+    "patient": "M, 3 th",
+    "truth_entity_id": "langerhans_cell_histiocytosis",
+    "histopathology_quote": "Classic vertebra plana of the lower thoracic spine in a 3-year-old boy with LCH.",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "0-9",
+      "bone_class": "spine_body",
+      "longitudinal": "not_applicable"
+    },
+    "evidence": {
+      "age_group": "in a 3-year-old boy with LCH",
+      "bone_class": "Conventional radiograph showing complete collapse of the vertebral body",
+      "longitudinal": "vertebra plana of the lower thoracic spine"
+    },
+    "notes": "Radiograph-based case (legend only; body text citing Fig. 16 is generic). Density NOT coded: legend says 'sclerosis of the residual bone' of a collapsed vertebra (compression-related), not a lesion density statement. Multiplicity, margin, cortex, soft tissue, periosteal, matrix not stated. Selection: review ranked 2nd in the newest-first LCH review search (1st, PMID 41748083, is a cystic-lung review without PMC full text); Fig. 16 is the first LCH figure with a radiograph (Fig. 17 CT-only, Fig. 18 MRI of treated LCH)."
+  },
+  {
+    "pmid": "42877286",
+    "pmcid": "PMC13664397",
+    "doi": "10.1590/0100-3984.2025.0099",
+    "title": "Imaging of primary vertebral tumors and tumor-like lesions in skeletally immature patients: a pictorial review",
+    "journal": "Radiologia Brasileira",
+    "year": 2026,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "source_type": "review",
+    "case_id": "V4-51",
+    "figure": "Fig. 14",
+    "patient": "M, 16 th",
+    "truth_entity_id": "vertebral_haemangioma",
+    "histopathology_quote": "Typical L2 vertebral hemangioma in a 16-year-old boy.",
+    "confirmation": "not_stated",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "longitudinal": "not_applicable",
+      "margin_lodwick": "IB",
+      "matrix": "coarse_trabeculae"
+    },
+    "evidence": {
+      "age_group": "in a 16-year-old boy",
+      "longitudinal": "Typical L2 vertebral hemangioma",
+      "margin_lodwick": "Straight arrows in each image indicate a well-defined nodular lesion",
+      "matrix": "thickened vertical trabeculae with alternating hypodense stroma—the corduroy sign—on sagittal CT"
+    },
+    "notes": "NO RADIOGRAPH: imaging is MRI + sagittal CT only; included solely under the spine CT allowance — drop if radiograph is strictly required. Margin IB taken from 'well-defined' (stated across MRI and CT images, no sclerotic rim mentioned). bone_class NOT coded: legend says 'L2 vertebral hemangioma' without specifying body vs posterior elements (body predilection appears only in generic at-a-glance text). Density not stated. First review in newest-first haemangioma search (PMID 42877286 ranked first); Fig. 14 is the first haemangioma figure."
+  },
+  {
+    "pmid": "42877286",
+    "pmcid": "PMC13664397",
+    "doi": "10.1590/0100-3984.2025.0099",
+    "title": "Imaging of primary vertebral tumors and tumor-like lesions in skeletally immature patients: a pictorial review",
+    "journal": "Radiologia Brasileira",
+    "year": 2026,
+    "license": "CC BY 4.0",
+    "license_status": "verified",
+    "source_type": "review",
+    "case_id": "V4-53",
+    "figure": "Fig. 5",
+    "patient": "M, 11 th",
+    "truth_entity_id": "chordoma",
+    "histopathology_quote": "Craniovertebral junction chordoma in an 11-year-old boy.",
+    "confirmation": "not_stated",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "10-19_open",
+      "bone_class": "spine_body",
+      "longitudinal": "not_applicable",
+      "cortex": "destruction",
+      "soft_tissue_mass": "present"
+    },
+    "evidence": {
+      "age_group": "Craniovertebral junction chordoma in an 11-year-old boy",
+      "bone_class": "causing destruction of the inferior clivus, the anterior arch of C1, and most of the C2 body",
+      "longitudinal": "Craniovertebral junction chordoma",
+      "cortex": "a bulky expansile lesion ... causing destruction of the inferior clivus, the anterior arch of C1, and most of the C2 body",
+      "soft_tissue_mass": "A large soft-tissue component extends laterally, into the vertebral canal, to the skull base"
+    },
+    "notes": "NO RADIOGRAPH: sagittal/coronal CT only; included solely under the spine CT allowance. age_group 10-19_open by brief rule (age <=12). bone_class spine_body chosen from 'most of the C2 body', but lesion also involves the clivus (craniofacial) and C1 arch — multi-bone CVJ lesion. Matrix NOT coded: legend says only 'mineralized matrix' (type unspecified); the body sentence citing Fig. 5 ('central lysis with faint calcifications') is a generic entity statement, not used. Density not coded. Typicality 'atypical' = paediatric CVJ chordoma. Selection: the newest-first chordoma-specific search returned no eligible review in the first 14 hits (case reports [Radiol Case Rep, Case Rep Radiol, JNS Case Lessons], an illustrative-case+systematic review, MRI-only, or full text without figure legends in PMC tool output: PMC13605485, PMC13521981, PMC13390142, PMC13162602, PMC12939355, PMC12886257, PMC12591083, PMC12346567, PMC11417372); this Sept-2026 pictorial review (newer than all of those) covers chordoma with a dated illustrated patient, so it is taken as first eligible."
+  }
+]

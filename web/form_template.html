@@ -1,0 +1,592 @@
+<title>TumTul Kasus Praktik</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: research case-report form in the TumTul family. Wide: worklist rail + form column; narrow: stacked,
+   with a sticky action bar. Feature groups are fieldsets of chip radios carrying the app's exact codes. */
+:root {
+  --bg: #eef1f4; --surface: #ffffff; --surface-2: #f5f7f9; --fg: #14202b; --muted: #5b6b7a; --line: #d3dbe3;
+  --accent: #0b6e6a; --accent-fg: #ffffff; --accent-soft: #e3f1f0; --good: #2f7d4f; --good-bg: #e8f4ec;
+  --warn: #9a5c00; --warn-bg: #fdf3e2; --crit: #b3261e; --crit-bg: #fbeaea;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1419; --surface: #161e26; --surface-2: #1c2630; --fg: #e6ebf0; --muted: #98a6b3; --line: #2a3642;
+    --accent: #4fb5ae; --accent-fg: #06201f; --accent-soft: #15302e; --good: #5cb783; --good-bg: #16302a;
+    --warn: #e0a033; --warn-bg: #33270f; --crit: #ef6b63; --crit-bg: #3a1a19; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1419; --surface: #161e26; --surface-2: #1c2630; --fg: #e6ebf0; --muted: #98a6b3; --line: #2a3642;
+  --accent: #4fb5ae; --accent-fg: #06201f; --accent-soft: #15302e; --good: #5cb783; --good-bg: #16302a;
+  --warn: #e0a033; --warn-bg: #33270f; --crit: #ef6b63; --crit-bg: #3a1a19; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 15px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 24px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+h1, h2, h3 { margin: 0; text-wrap: balance; line-height: 1.25; }
+h1 { font-size: 1.15rem; font-weight: 600; } h2 { font-size: 1rem; font-weight: 600; } h3 { font-size: .92rem; font-weight: 600; }
+p { margin: 0; } button, input, select, textarea { font: inherit; color: inherit; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.eyebrow { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.muted { color: var(--muted); }
+.wrap { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+:where(button, select, input, textarea, .chip):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+header.top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding-block: 14px 0; }
+.status { font-size: .8rem; color: var(--muted); }
+.status.err { color: var(--crit); }
+.banner { padding: 9px 12px; border-left: 3px solid var(--warn); background: var(--surface); border-radius: 0 8px 8px 0; font-size: .86rem; color: var(--muted); }
+.banner strong { color: var(--fg); }
+.banner.crit { border-left-color: var(--crit); background: var(--crit-bg); color: var(--fg); }
+.banner.ok { border-left-color: var(--good); }
+
+.tabs { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 4px; width: fit-content; max-width: 100%; flex-wrap: wrap; }
+.tabs button { border: 0; background: none; border-radius: 7px; padding: 8px 14px; color: var(--muted); font-weight: 500; cursor: pointer; }
+.tabs button[aria-selected="true"] { background: var(--accent); color: var(--accent-fg); }
+
+.layout { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 900px) { .layout { grid-template-columns: 260px minmax(0, 1fr); align-items: start; } .rail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); } }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+
+/* worklist */
+.wl { display: flex; flex-direction: column; gap: 4px; max-height: 60vh; overflow: auto; }
+@media (max-width: 899px) { .wl { flex-direction: row; flex-wrap: wrap; max-height: none; } }
+.wl button { display: flex; justify-content: space-between; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--surface-2); border-radius: 8px; padding: 7px 10px; cursor: pointer; text-align: left; }
+.wl button[aria-current="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.st { font-size: .66rem; letter-spacing: .05em; text-transform: uppercase; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.st.draft { border-color: var(--warn); color: var(--warn); } .st.final { border-color: var(--good); color: var(--good); background: var(--good-bg); }
+.st.excl { border-color: var(--crit); color: var(--crit); }
+.empty { color: var(--muted); font-size: .88rem; }
+
+/* form */
+.row2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+label.field { display: flex; flex-direction: column; gap: 4px; font-size: .86rem; color: var(--muted); min-width: 0; }
+input[type="text"], input[type="number"], select, textarea { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; background: var(--surface-2); color: var(--fg); min-width: 0; }
+textarea { min-height: 70px; resize: vertical; }
+fieldset { border: 0; margin: 0; padding: 12px 0 0; border-top: 1px solid var(--line); min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+fieldset:first-of-type { border-top: 0; padding-top: 0; }
+legend { padding: 0; display: contents; }
+.fhead { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.fhead .t { font-weight: 600; font-size: .92rem; }
+.fhead .code { font-size: .72rem; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { position: relative; display: inline-flex; align-items: center; border: 1.5px solid var(--line); background: var(--surface-2); border-radius: 999px; padding: 6px 12px; cursor: pointer; font-size: .86rem; line-height: 1.3; user-select: none; }
+.chip input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.chip.on { border-color: var(--good); background: var(--good-bg); font-weight: 500; }
+.chip.unk { border-style: dashed; color: var(--muted); }
+.chip.unk.on { border-color: var(--muted); background: var(--surface); font-weight: 400; }
+.chip:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+fieldset.off .chips { opacity: .45; pointer-events: none; }
+.fhelp { font-size: .8rem; color: var(--muted); }
+.fhelp.why { color: var(--warn); }
+.notice { font-size: .84rem; padding: 8px 12px; border-radius: 8px; background: var(--warn-bg); color: var(--fg); }
+.attest { display: flex; gap: 10px; align-items: flex-start; font-size: .88rem; background: var(--accent-soft); border-radius: 8px; padding: 10px 12px; }
+.attest input { margin-top: 3px; flex: none; width: 18px; height: 18px; accent-color: var(--accent); }
+.ddx { display: grid; grid-template-columns: 1.4rem minmax(0, 1fr); gap: 6px 8px; align-items: center; }
+.conf { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.actions { position: sticky; bottom: 0; z-index: 5; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; box-shadow: 0 -6px 18px rgba(0,0,0,.06); }
+.actions .meta { font-size: .84rem; color: var(--muted); }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn { border: 1px solid var(--line); background: var(--surface-2); border-radius: 8px; padding: 8px 14px; cursor: pointer; font-size: .88rem; font-weight: 500; }
+.btn.primary { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.msg { font-size: .84rem; } .msg.err { color: var(--crit); } .msg.ok { color: var(--good); }
+
+/* coordinator */
+.tbl-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .86rem; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; white-space: nowrap; }
+th { font-weight: 500; color: var(--muted); font-size: .76rem; letter-spacing: .04em; text-transform: uppercase; }
+tr.sel td { background: var(--accent-soft); }
+td button.link { border: 0; background: none; color: var(--accent); cursor: pointer; padding: 0; font-weight: 500; }
+.guide { display: flex; flex-direction: column; gap: 10px; font-size: .92rem; max-width: 72ch; }
+.guide ol, .guide ul { margin: 0; padding-left: 1.3em; display: flex; flex-direction: column; gap: 5px; }
+code { font-family: var(--font-mono); font-size: .86em; background: var(--surface-2); padding: 1px 5px; border-radius: 4px; }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <h1>TumTul · Formulir Kasus Praktik</h1>
+    <span class="status mono" id="conn">menghubungkan…</span>
+  </header>
+  <p class="banner"><strong>Data riset tanpa identitas.</strong> Jangan menulis nama, nomor rekam medis, tanggal lahir, atau tanggal pemeriksaan di formulir ini. Pasangan kode kasus dengan rekam medis disimpan terpisah oleh koordinator di rumah sakit.</p>
+  <p class="banner crit" id="nodb" hidden></p>
+
+  <div class="tabs" role="tablist" aria-label="Mode">
+    <button role="tab" id="tab-read" aria-selected="true" aria-controls="view-read">Pembacaan</button>
+    <button role="tab" id="tab-coord" aria-selected="false" aria-controls="view-coord" hidden>Koordinator</button>
+    <button role="tab" id="tab-guide" aria-selected="false" aria-controls="view-guide">Petunjuk</button>
+  </div>
+
+  <!-- ===================== READER ===================== -->
+  <section id="view-read" class="layout" role="tabpanel">
+    <aside class="rail panel">
+      <label class="field">Kode pembaca
+        <span style="display:flex;gap:6px"><input type="text" id="reader-code" maxlength="12" placeholder="mis. R1" autocomplete="off"><button type="button" class="btn" id="reader-save">Simpan</button></span>
+      </label>
+      <p class="fhelp" id="reader-msg">Kode diberikan koordinator. Satu kode per orang, dipakai untuk semua kasus.</p>
+      <div class="panel-head"><h2>Daftar kasus</h2><span class="eyebrow" id="wl-count"></span></div>
+      <div class="wl" id="wl"><p class="empty">Memuat daftar kasus…</p></div>
+    </aside>
+
+    <form id="form" class="panel" novalidate>
+      <div class="panel-head"><h2 id="form-title">Pilih kasus dari daftar</h2><span class="st" id="form-st">—</span></div>
+      <p class="notice" id="lock-note" hidden>Pembacaan ini sudah dikirim final dan terkunci. Hubungi koordinator bila perlu koreksi.</p>
+
+      <label class="attest"><input type="checkbox" id="attest"><span>Saya membaca kasus ini dari citra saja. Saya <b>belum</b> melihat hasil histopatologi, laporan radiologi sebelumnya, atau keluaran TumTul untuk kasus ini.</span></label>
+
+      <div class="row2">
+        <label class="field">Modalitas yang tersedia untuk dibaca
+          <span class="chips" id="imgs"></span>
+        </label>
+        <label class="field">Kualitas radiograf
+          <select id="quality"><option value="">— pilih —</option><option value="adequate">Memadai</option><option value="limited">Terbatas (proyeksi kurang / kualitas rendah)</option></select>
+        </label>
+      </div>
+
+      <div id="features"></div>
+      <p class="notice" id="feat-notice" role="status" hidden></p>
+
+      <fieldset>
+        <div class="fhead"><span class="t">Diagnosis banding pembaca</span><span class="code mono">reader_ddx</span></div>
+        <p class="fhelp">Banding Anda sendiri, berurutan, sebelum memakai TumTul. Dipakai untuk membandingkan kinerja pembaca dengan alat.</p>
+        <div class="ddx" id="ddx"></div>
+      </fieldset>
+      <fieldset>
+        <div class="fhead"><span class="t">Keyakinan terhadap banding pertama</span><span class="code mono">reader_confidence</span></div>
+        <div class="chips conf" id="conf"></div>
+      </fieldset>
+      <fieldset>
+        <label class="field">Catatan (tanpa identitas pasien)
+          <textarea id="notes" maxlength="600" placeholder="mis. lesi sebagian tertutup gips; fisis sulit dinilai"></textarea>
+        </label>
+      </fieldset>
+
+      <div class="actions">
+        <span class="meta" id="progress">0 dari 13 fitur</span>
+        <span class="msg" id="save-msg" role="status"></span>
+        <div class="btns">
+          <button type="button" class="btn" id="btn-draft" disabled>Simpan draf</button>
+          <button type="button" class="btn primary" id="btn-final" disabled>Kirim final</button>
+        </div>
+      </div>
+    </form>
+  </section>
+
+  <!-- ===================== COORDINATOR ===================== -->
+  <section id="view-coord" role="tabpanel" hidden>
+    <div class="wrap" style="max-width:none">
+      <p class="banner">Koordinator melihat diagnosis rujukan. <strong>Koordinator sebaiknya tidak menjadi pembaca</strong>, agar blinding terjaga. Pembaca (akses Kontributor) tidak dapat membaca tab ini maupun pembacaan pembaca lain.</p>
+      <div class="panel">
+        <div class="panel-head"><h2>Tambah kasus ke daftar</h2><span class="eyebrow">urut sesuai register biopsi</span></div>
+        <div class="row2">
+          <label class="field">Awalan kode<input type="text" id="gen-prefix" value="TT-P" maxlength="10"></label>
+          <label class="field">Mulai dari nomor<input type="number" id="gen-start" value="1" min="1" max="9999"></label>
+          <label class="field">Jumlah kasus<input type="number" id="gen-n" value="10" min="1" max="200"></label>
+        </div>
+        <div class="btns"><button type="button" class="btn primary" id="gen-add">Tambahkan</button><span class="msg" id="gen-msg"></span></div>
+        <p class="fhelp" id="gen-preview"></p>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h2>Kasus dan pembacaan</h2><span class="eyebrow" id="co-summary"></span></div>
+        <div class="tbl-wrap"><table id="co-table"><thead></thead><tbody></tbody></table></div>
+      </div>
+
+      <div class="panel" id="truth-panel" hidden>
+        <div class="panel-head"><h2 id="truth-title">Diagnosis rujukan</h2><span class="eyebrow">hanya terlihat koordinator</span></div>
+        <div class="row2">
+          <label class="field">Status inklusi
+            <select id="t-incl"><option value="included">Diikutkan</option><option value="excluded">Dikeluarkan</option></select>
+          </label>
+          <label class="field">Alasan dikeluarkan
+            <select id="t-excl"><option value="">—</option><option value="no_radiograph">Tidak ada radiograf</option><option value="out_of_scope">Lokasi di luar cakupan v1</option><option value="no_histology">Tanpa konfirmasi histologi</option><option value="treated">Citra pasca-terapi saja</option><option value="other">Lainnya (tulis di catatan)</option></select>
+          </label>
+        </div>
+        <div class="row2">
+          <label class="field">Diagnosis histopatologi (entitas KB)
+            <select id="t-entity"></select>
+          </label>
+          <label class="field">Bila "di luar KB", tulis diagnosisnya
+            <input type="text" id="t-other" maxlength="80" placeholder="mis. hemangioendotelioma epiteloid">
+          </label>
+        </div>
+        <div class="row2">
+          <label class="field">Cara konfirmasi
+            <select id="t-conf"><option value="">— pilih —</option><option value="core_biopsy">Biopsi jarum / core</option><option value="open_biopsy">Biopsi terbuka</option><option value="curettage_excision">Kuretase / eksisi</option><option value="resection">Reseksi / amputasi</option></select>
+          </label>
+          <label class="field">Tahun histologi<input type="number" id="t-year" min="2000" max="2100" placeholder="mis. 2024"></label>
+        </div>
+        <label class="field">Catatan koordinator (tanpa identitas)<textarea id="t-notes" maxlength="400"></textarea></label>
+        <div class="btns"><button type="button" class="btn primary" id="t-save">Simpan diagnosis rujukan</button><span class="msg" id="t-msg"></span></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h2>Ekspor untuk analisis</h2><span class="eyebrow">format validate_cases.py</span></div>
+        <p class="fhelp">Hanya pembacaan final pada kasus yang diikutkan dan sudah punya diagnosis rujukan. Satu baris per pasangan kasus × pembaca.</p>
+        <div class="btns">
+          <button type="button" class="btn primary" id="ex-json">Unduh JSON</button>
+          <button type="button" class="btn" id="ex-csv">Unduh CSV</button>
+          <button type="button" class="btn" id="ex-copy">Salin JSON</button>
+          <span class="msg" id="ex-msg"></span>
+        </div>
+        <textarea id="ex-out" class="mono" style="min-height:120px;font-size:.78rem" readonly hidden></textarea>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GUIDE ===================== -->
+  <section id="view-guide" class="panel" role="tabpanel" hidden>
+    <div class="guide">
+      <h2>Alur kerja</h2>
+      <ol>
+        <li><b>Koordinator</b> menarik kasus terbukti histologi secara berurutan dari register biopsi, memberi kode (mis. <code>TT-P-001</code>), dan mencatat pasangan kode–rekam medis di berkas terpisah di rumah sakit. Kode dimasukkan ke daftar di tab Koordinator.</li>
+        <li>Koordinator mengisi <b>diagnosis rujukan</b> dan cara konfirmasi. Pembaca tidak dapat melihatnya.</li>
+        <li><b>Pembaca</b> (radiolog/residen, akses Kontributor) membuka citra di PACS hanya dengan kode kasus, tanpa laporan lama, lalu mengisi fitur di tab Pembacaan.</li>
+        <li>Pembaca menulis banding sendiri sebelum memakai TumTul, lalu menekan <b>Kirim final</b>. Pembacaan final terkunci.</li>
+        <li>Setelah semua final, koordinator mengekspor data. Data yang sama juga dapat dibaca langsung untuk analisis.</li>
+      </ol>
+      <h2>Aturan pengisian</h2>
+      <ul>
+        <li>Pilihan dan kode sama persis dengan aplikasi TumTul (fitur versi <span class="mono" id="fv"></span>). Isi dari radiograf; CT/MRI hanya untuk memastikan fitur yang juga dinilai di radiograf.</li>
+        <li>Bila ragu, pilih <b>Tidak diketahui / ragu</b>. Jangan menebak.</li>
+        <li>Aturan isian mengikuti aplikasi: posisi longitudinal hanya untuk tulang panjang; Lodwick hanya untuk lesi litik/campuran yang tidak di permukaan; pasangan yang mustahil dikosongkan otomatis.</li>
+        <li>Untuk banyak pola reaksi periosteal, pilih yang paling agresif.</li>
+        <li>Usia diambil dari surat permintaan; tulis kelompok usianya saja. Status fisis dinilai dari citra.</li>
+      </ul>
+      <h2>Privasi</h2>
+      <ul>
+        <li>Formulir menolak catatan yang memuat deretan angka panjang atau pola tanggal, untuk mencegah nomor rekam medis dan tanggal ikut tersimpan.</li>
+        <li>Pembaca hanya melihat pembacaannya sendiri. Koordinator (Pemilik/Editor) melihat semua pembacaan dan diagnosis rujukan.</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<script id="kb" type="application/json">/*__KB__*/</script>
+<script>
+(function () {
+  const KB = JSON.parse(document.getElementById('kb').textContent);
+  const F = KB.features, ENT = KB.entities;
+  const FORM_VERSION = '1.0';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const labelOf = (f, v) => { const x = F[f] && F[f].values.find(y => y.code === v); return x ? x.label_id : v; };
+  const entName = id => { if (!id) return '—'; if (id.startsWith('other:')) return 'Di luar KB: ' + id.slice(6); const e = ENT.find(x => x.id === id); return e ? e.name_en : id; };
+  $('fv').textContent = KB.features_version;
+
+  // ---------- input rules: keep in sync with web/template.html and docs/SKEMA-DIAGNOSIS.md §2
+  const HIDDEN_VALUES = new Set(['not_applicable']);
+  const DEPENDS = {
+    longitudinal: s => s.bone_class === 'long_bone' ? null : 'Aktif bila tulang = tulang panjang',
+    margin_lodwick: s => !['lytic', 'mixed'].includes(s.density) ? 'Aktif bila densitas litik / campuran'
+      : ['juxtacortical_surface', 'juxtacortical_continuous'].includes(s.transverse) ? 'Tidak dinilai pada lesi permukaan' : null,
+  };
+  const CONFLICTS = [
+    { a: ['transverse', ['juxtacortical_surface', 'juxtacortical_continuous']], b: ['cortex', ['endosteal_scalloping']], why: 'endosteal scalloping berasal dari proses intrameduler' },
+    { a: ['transverse', ['juxtacortical_continuous']], b: ['density', ['lytic']], why: 'lesi yang menyambung dengan tulang induk berisi tulang, tidak litik murni' },
+  ];
+  const IMGS = [['radiograph', 'Radiograf'], ['ct', 'CT'], ['mri', 'MRI']];
+  const NFEAT = Object.keys(F).length;
+
+  // ---------- reading state
+  let cur = null;          // {code, features:{}, imaging:[], quality, ddx:[], confidence, notes, attested, status}
+  let featNotice = '';
+  const blank = code => ({ code, features: {}, imaging: ['radiograph'], quality: '', ddx: ['', '', ''], confidence: null, notes: '', attested: false, status: 'new' });
+
+  // ---------- build feature fieldsets
+  const featRoot = $('features');
+  for (const [code, spec] of Object.entries(F)) {
+    const fs = document.createElement('fieldset'); fs.id = 'fs-' + code;
+    const type = spec.multi ? 'checkbox' : 'radio';
+    const vals = spec.values.filter(v => !HIDDEN_VALUES.has(v.code));
+    fs.innerHTML = `<legend><span class="fhead"><span class="t">${esc(spec.label_id)}${spec.optional ? ' <span class="muted" style="font-weight:400">· opsional</span>' : ''}</span><span class="code mono">${code}</span></span></legend>
+      <div class="chips">${vals.map(v => `<label class="chip" title="${esc(v.help_id || '')}"><input type="${type}" name="f-${code}" value="${v.code}" id="f-${code}-${v.code}">${esc(v.label_id)}</label>`).join('')}
+      ${spec.multi ? '' : `<label class="chip unk"><input type="radio" name="f-${code}" value="" id="f-${code}-unk">Tidak diketahui / ragu</label>`}</div>
+      <p class="fhelp" id="help-${code}"></p>`;
+    fs.addEventListener('change', e => onFeature(code, e.target));
+    featRoot.appendChild(fs);
+  }
+  $('imgs').innerHTML = IMGS.map(([c, l]) => `<label class="chip"><input type="checkbox" name="img" value="${c}" id="img-${c}">${l}</label>`).join('');
+  $('conf').innerHTML = [1, 2, 3, 4, 5].map(n => `<label class="chip"><input type="radio" name="conf" value="${n}" id="conf-${n}">${n}${n === 1 ? ' · sangat ragu' : n === 5 ? ' · sangat yakin' : ''}</label>`).join('');
+  const entOpts = '<option value="">— kosong —</option>' + ENT.map(e => `<option value="${e.id}">${esc(e.name_en)} · ${esc(e.name_id)}</option>`).join('') + '<option value="other">Di luar daftar TumTul</option>';
+  $('ddx').innerHTML = [0, 1, 2].map(i => `<span class="mono muted">${i + 1}</span><select id="ddx-${i}" aria-label="Banding ${i + 1}">${entOpts}</select>`).join('');
+  $('t-entity').innerHTML = entOpts.replace('— kosong —', '— pilih —').replace('Di luar daftar TumTul', 'Di luar KB (tulis di kanan)');
+
+  function conflictsFor(code, v) {
+    const out = [];
+    for (const c of CONFLICTS) for (const [mine, other] of [[c.a, c.b], [c.b, c.a]]) {
+      if (mine[0] !== code || !mine[1].includes(v)) continue;
+      const x = cur.features[other[0]];
+      if (x !== undefined && other[1].includes(x)) out.push({ feat: other[0], val: x, why: c.why });
+    }
+    return out;
+  }
+  function onFeature(code, input) {
+    if (!cur || locked()) return;
+    const spec = F[code];
+    if (spec.multi) {
+      const set = new Set(cur.features[code] || []); input.checked ? set.add(input.value) : set.delete(input.value);
+      if (set.size) cur.features[code] = [...set]; else delete cur.features[code];
+    } else if (input.value === '') { delete cur.features[code]; featNotice = ''; }
+    else {
+      const cf = conflictsFor(code, input.value);
+      featNotice = cf.map(x => `${F[x.feat].label_id}: ${labelOf(x.feat, x.val)} dikosongkan, tidak sesuai dengan ${spec.label_id}: ${labelOf(code, input.value)} (${x.why}).`).join(' ');
+      for (const x of cf) delete cur.features[x.feat];
+      cur.features[code] = input.value;
+    }
+    for (const c of Object.keys(DEPENDS)) if (DEPENDS[c](cur.features) && c in cur.features) delete cur.features[c];
+    dirty = true; paint();
+  }
+
+  // ---------- paint the form from cur
+  let dirty = false;
+  const locked = () => cur && cur.status === 'final';
+  function paint() {
+    const has = !!cur;
+    $('form-title').textContent = has ? `Kasus ${cur.code}` : 'Pilih kasus dari daftar';
+    const st = $('form-st'); st.className = 'st ' + (has ? cur.status : ''); st.textContent = !has ? '—' : cur.status === 'final' ? 'final' : cur.status === 'draft' ? 'draf' : 'baru';
+    $('lock-note').hidden = !locked();
+    const dis = !has || locked();
+    for (const el of $('form').querySelectorAll('input, select, textarea')) el.disabled = dis;
+    let n = 0;
+    for (const [code, spec] of Object.entries(F)) {
+      const fs = $('fs-' + code), v = has ? cur.features[code] : undefined;
+      const why = has && DEPENDS[code] ? DEPENDS[code](cur.features) : null;
+      fs.classList.toggle('off', !!why);
+      for (const inp of fs.querySelectorAll('input')) {
+        inp.checked = spec.multi ? (v || []).includes(inp.value) : inp.value === '' ? v === undefined : v === inp.value;
+        if (why) inp.disabled = true;
+        inp.parentElement.classList.toggle('on', inp.checked);
+      }
+      const help = $('help-' + code);
+      const sel = !spec.multi && v ? spec.values.find(x => x.code === v) : null;
+      help.className = 'fhelp' + (why ? ' why' : ''); help.textContent = why || (sel && sel.help_id) || '';
+      if (v !== undefined && !(Array.isArray(v) && !v.length)) n++;
+    }
+    const fn = $('feat-notice'); fn.textContent = featNotice; fn.hidden = !featNotice;
+    for (const [c] of IMGS) { const i = $('img-' + c); i.checked = has && cur.imaging.includes(c); i.parentElement.classList.toggle('on', i.checked); }
+    $('quality').value = has ? cur.quality : '';
+    for (let i = 0; i < 3; i++) $('ddx-' + i).value = has ? (cur.ddx[i] || '') : '';
+    for (let k = 1; k <= 5; k++) { const i = $('conf-' + k); i.checked = has && cur.confidence === k; i.parentElement.classList.toggle('on', i.checked); }
+    $('notes').value = has ? cur.notes : '';
+    $('attest').checked = has && cur.attested;
+    $('progress').textContent = `${n} dari ${NFEAT} fitur` + (has && n > 0 && n < 6 ? ' · kurang dari 6' : '');
+    const canWrite = has && !locked() && !!db && !!readerCode;
+    $('btn-draft').disabled = !canWrite; $('btn-final').disabled = !canWrite;
+    paintWorklist();
+  }
+  $('form').addEventListener('change', e => {
+    if (!cur || locked()) return;
+    const t = e.target;
+    if (t.name === 'img') cur.imaging = IMGS.map(x => x[0]).filter(c => $('img-' + c).checked);
+    else if (t.id === 'quality') cur.quality = t.value;
+    else if (t.id && t.id.startsWith('ddx-')) cur.ddx[+t.id.slice(4)] = t.value;
+    else if (t.name === 'conf') cur.confidence = +t.value;
+    else if (t.id === 'attest') cur.attested = t.checked;
+    else return;
+    dirty = true; paint();
+  });
+  $('notes').addEventListener('input', () => { if (cur && !locked()) { cur.notes = $('notes').value; dirty = true; } });
+  $('form').addEventListener('submit', e => e.preventDefault());
+
+  // ---------- privacy guard for free text
+  const IDENT = [/\d{6,}/, /\b\d{1,2}[\/.-]\d{1,2}[\/.-]\d{2,4}\b/, /\b(no\.?\s*rm|rekam medis|mrn|nik)\b/i];
+  const looksIdentifying = s => IDENT.some(r => r.test(s || ''));
+
+  // ---------- data layer
+  let db = null, user = null, uid = null, canEdit = false, readerCode = '';
+  let worklist = {}, mine = {}, truth = {}, readers = {}, readings = {};
+  const msg = (id, text, cls) => { const el = $(id); el.textContent = text; el.className = 'msg' + (cls ? ' ' + cls : ''); };
+
+  function paintWorklist() {
+    const codes = Object.keys(worklist).filter(c => worklist[c].included !== false).sort();
+    $('wl-count').textContent = codes.length ? `${codes.filter(c => mine[c] && mine[c].status === 'final').length}/${codes.length} final` : '';
+    const wl = $('wl');
+    if (!db) { wl.innerHTML = '<p class="empty">Daftar kasus memerlukan koneksi ke basis data formulir.</p>'; return; }
+    if (!codes.length) { wl.innerHTML = '<p class="empty">Belum ada kasus. Koordinator menambahkan kode kasus di tab Koordinator.</p>'; return; }
+    wl.innerHTML = codes.map(c => { const s = mine[c] ? mine[c].status : 'new'; return `<button type="button" data-code="${esc(c)}" aria-current="${cur && cur.code === c}"><span class="mono">${esc(c)}</span><span class="st ${s}">${s === 'final' ? 'final' : s === 'draft' ? 'draf' : 'belum'}</span></button>`; }).join('');
+    wl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => openCase(b.dataset.code)));
+  }
+  function openCase(code) {
+    if (dirty && cur && !locked() && cur.code !== code) { msg('save-msg', `Perubahan ${cur.code} belum disimpan. Simpan draf dulu, atau klik lagi untuk membuang.`, 'err'); dirty = false; return; }
+    const d = mine[code];
+    cur = d ? Object.assign(blank(code), JSON.parse(JSON.stringify(d)), { code }) : blank(code);
+    if (!Array.isArray(cur.ddx)) cur.ddx = ['', '', '']; while (cur.ddx.length < 3) cur.ddx.push('');
+    featNotice = ''; dirty = false; msg('save-msg', ''); paint();
+    if (window.innerWidth < 900) $('form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  async function save(final) {
+    if (!cur || !db || !uid) return;
+    if (!readerCode) { msg('save-msg', 'Isi dan simpan kode pembaca dulu.', 'err'); return; }
+    if (looksIdentifying(cur.notes)) { msg('save-msg', 'Catatan tampak memuat nomor atau tanggal. Hapus identitas pasien dulu.', 'err'); return; }
+    if (final) {
+      const miss = [];
+      if (!cur.attested) miss.push('pernyataan blinding');
+      for (const k of ['age_group', 'bone_class', 'density']) if (!cur.features[k]) miss.push(F[k].label_id.toLowerCase());
+      if (!cur.ddx[0]) miss.push('banding pertama');
+      if (!cur.confidence) miss.push('keyakinan');
+      if (miss.length) { msg('save-msg', 'Belum lengkap untuk final: ' + miss.join(', ') + '.', 'err'); return; }
+    }
+    const body = {
+      case_code: cur.code, reader_code: readerCode, status: final ? 'final' : 'draft',
+      features: cur.features, imaging: cur.imaging, quality: cur.quality, ddx: cur.ddx.slice(0, 3), confidence: cur.confidence,
+      notes: cur.notes, attested: cur.attested, form_version: FORM_VERSION, features_version: KB.features_version,
+      saved_at: new Date().toISOString().slice(0, 10)
+    };
+    if (final) body.submitted_at = body.saved_at;
+    $('btn-draft').disabled = $('btn-final').disabled = true; msg('save-msg', 'Menyimpan…');
+    try {
+      await db.doc(`readings/${uid}/cases/${cur.code}`).set(body);
+      cur.status = body.status; mine[cur.code] = body; dirty = false;
+      msg('save-msg', final ? 'Terkirim final.' : 'Draf tersimpan.', 'ok');
+    } catch (e) { msg('save-msg', e && e.code === 'invalid_argument' ? 'Akses Anda hanya-baca. Minta akses Kontributor ke koordinator.' : 'Gagal menyimpan (' + (e && e.code) + '). Coba lagi.', 'err'); }
+    paint();
+  }
+  $('btn-draft').addEventListener('click', () => save(false));
+  $('btn-final').addEventListener('click', () => save(true));
+
+  $('reader-save').addEventListener('click', async () => {
+    const v = $('reader-code').value.trim().toUpperCase();
+    if (!/^[A-Z][A-Z0-9-]{0,11}$/.test(v)) { $('reader-msg').textContent = 'Kode diawali huruf, hanya huruf/angka/tanda hubung, maks. 12 karakter.'; return; }
+    if (!db || !uid) return;
+    try { await db.doc(`readings/${uid}`).set({ reader_code: v, updated_at: new Date().toISOString().slice(0, 10) }); readerCode = v; $('reader-msg').textContent = `Tersimpan sebagai ${v}.`; paint(); }
+    catch (e) { $('reader-msg').textContent = 'Gagal menyimpan kode (' + (e && e.code) + ').'; }
+  });
+
+  // ---------- coordinator
+  let tSel = null;
+  function genCodes() {
+    const p = $('gen-prefix').value.trim().toUpperCase(), s = +$('gen-start').value, n = +$('gen-n').value;
+    if (!/^[A-Z][A-Z0-9-]{0,9}$/.test(p) || !(s >= 1) || !(n >= 1 && n <= 200)) return [];
+    return Array.from({ length: n }, (_, i) => `${p}-${String(s + i).padStart(3, '0')}`);
+  }
+  const genPrev = () => { const c = genCodes(); $('gen-preview').textContent = c.length ? `Akan ditambahkan: ${c[0]} … ${c[c.length - 1]} (${c.length} kode). Kode yang sudah ada dilewati.` : 'Periksa awalan (huruf/angka), nomor awal, dan jumlah (1–200).'; };
+  ['gen-prefix', 'gen-start', 'gen-n'].forEach(id => $(id).addEventListener('input', genPrev)); genPrev();
+  $('gen-add').addEventListener('click', async () => {
+    const codes = genCodes().filter(c => !worklist[c]); if (!codes.length) { msg('gen-msg', 'Tidak ada kode baru.', 'err'); return; }
+    $('gen-add').disabled = true; msg('gen-msg', 'Menambahkan…');
+    try { for (const c of codes) await db.doc('worklist/' + c).set({ case_code: c, included: true, added_at: new Date().toISOString().slice(0, 10) }); msg('gen-msg', `${codes.length} kode ditambahkan.`, 'ok'); }
+    catch (e) { msg('gen-msg', 'Gagal menambah (' + (e && e.code) + ').', 'err'); }
+    $('gen-add').disabled = false;
+  });
+
+  function paintCoord() {
+    const codes = Object.keys(worklist).sort();
+    const rIds = Object.keys(readers).sort((a, b) => (readers[a].reader_code || '').localeCompare(readers[b].reader_code || ''));
+    const head = `<tr><th>Kode</th><th>Inklusi</th><th>Diagnosis rujukan</th><th>Konfirmasi</th>${rIds.map(r => `<th class="mono">${esc(readers[r].reader_code || '?')}</th>`).join('')}</tr>`;
+    $('co-table').querySelector('thead').innerHTML = head;
+    const body = $('co-table').querySelector('tbody');
+    if (!codes.length) { body.innerHTML = `<tr><td colspan="${4 + rIds.length}" class="empty">Daftar kasus kosong. Tambahkan kode kasus di atas.</td></tr>`; }
+    else body.innerHTML = codes.map(c => {
+      const t = truth[c] || {}; const w = worklist[c];
+      return `<tr class="${tSel === c ? 'sel' : ''}"><td><button type="button" class="link mono" data-code="${esc(c)}">${esc(c)}</button></td>
+        <td>${w.included === false ? `<span class="st excl">keluar</span>` : '<span class="st final">ikut</span>'}</td>
+        <td>${t.truth_entity_id ? esc(entName(t.truth_entity_id)) : '<span class="muted">belum</span>'}</td>
+        <td>${esc(t.confirmation || '')}</td>
+        ${rIds.map(r => { const d = (readings[r] || {})[c]; return `<td>${d ? `<span class="st ${d.status}">${d.status === 'final' ? 'final' : 'draf'}</span>` : '<span class="muted">—</span>'}</td>`; }).join('')}</tr>`;
+    }).join('');
+    body.querySelectorAll('button.link').forEach(b => b.addEventListener('click', () => openTruth(b.dataset.code)));
+    const nFinal = rIds.reduce((s, r) => s + Object.values(readings[r] || {}).filter(d => d.status === 'final').length, 0);
+    $('co-summary').textContent = `${codes.length} kasus · ${Object.values(truth).filter(t => t.truth_entity_id).length} berdiagnosis · ${rIds.length} pembaca · ${nFinal} pembacaan final`;
+  }
+  function openTruth(c) {
+    tSel = c; const t = truth[c] || {}; const w = worklist[c] || {};
+    $('truth-panel').hidden = false; $('truth-title').textContent = `Diagnosis rujukan · ${c}`;
+    $('t-incl').value = w.included === false ? 'excluded' : 'included'; $('t-excl').value = w.exclusion_reason || '';
+    const id = t.truth_entity_id || ''; $('t-entity').value = id.startsWith('other:') ? 'other' : id; $('t-other').value = id.startsWith('other:') ? id.slice(6) : '';
+    $('t-conf').value = t.confirmation || ''; $('t-year').value = t.histology_year || ''; $('t-notes').value = t.notes || '';
+    msg('t-msg', ''); paintCoord(); $('truth-panel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+  $('t-save').addEventListener('click', async () => {
+    if (!tSel) return;
+    const incl = $('t-incl').value === 'included', ent = $('t-entity').value, other = $('t-other').value.trim();
+    if (!incl && !$('t-excl').value) { msg('t-msg', 'Pilih alasan dikeluarkan.', 'err'); return; }
+    if (ent === 'other' && !other) { msg('t-msg', 'Tulis diagnosis di luar KB.', 'err'); return; }
+    if (looksIdentifying($('t-notes').value) || looksIdentifying(other)) { msg('t-msg', 'Teks tampak memuat nomor atau tanggal. Hapus identitas dulu.', 'err'); return; }
+    const year = $('t-year').value ? +$('t-year').value : null;
+    try {
+      await db.doc('worklist/' + tSel).update({ included: incl, exclusion_reason: incl ? '' : $('t-excl').value });
+      await db.doc('truth/' + tSel).set({ case_code: tSel, truth_entity_id: ent === 'other' ? 'other:' + other : ent, confirmation: $('t-conf').value, histology_year: year, notes: $('t-notes').value, saved_at: new Date().toISOString().slice(0, 10) });
+      msg('t-msg', 'Tersimpan.', 'ok');
+    } catch (e) { msg('t-msg', 'Gagal menyimpan (' + (e && e.code) + ').', 'err'); }
+  });
+
+  function exportRows() {
+    const out = [];
+    for (const r of Object.keys(readings)) for (const [c, d] of Object.entries(readings[r] || {})) {
+      const t = truth[c], w = worklist[c];
+      if (!d || d.status !== 'final' || !t || !t.truth_entity_id || !w || w.included === false) continue;
+      out.push({ case_id: `${c}/${d.reader_code}`, case_code: c, reader_code: d.reader_code, source_type: 'practice', confirmation: t.confirmation || 'histology',
+        truth_entity_id: t.truth_entity_id, features: d.features, reader_ddx: (d.ddx || []).filter(Boolean), reader_confidence: d.confidence,
+        imaging: d.imaging, quality: d.quality, notes: d.notes, histology_year: t.histology_year, form_version: d.form_version, features_version: d.features_version, submitted_at: d.submitted_at });
+    }
+    return out.sort((a, b) => a.case_id.localeCompare(b.case_id));
+  }
+  function toCSV(rows) {
+    const fk = Object.keys(F);
+    const cols = ['case_id', 'case_code', 'reader_code', 'truth_entity_id', 'confirmation', ...fk, 'reader_ddx_1', 'reader_ddx_2', 'reader_ddx_3', 'reader_confidence', 'imaging', 'quality'];
+    const cell = v => { const s = Array.isArray(v) ? v.join('|') : v == null ? '' : String(v); return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
+    return [cols.join(','), ...rows.map(r => cols.map(k => cell(fk.includes(k) ? r.features[k] : k.startsWith('reader_ddx_') ? r.reader_ddx[+k.slice(-1) - 1] : k === 'imaging' ? r.imaging : r[k])).join(','))].join('\n');
+  }
+  async function offer(name, data) {
+    const rows = exportRows(); if (!rows.length) { msg('ex-msg', 'Belum ada pembacaan final yang siap diekspor.', 'err'); return; }
+    const dl = await claude.use('downloads');
+    const text = name.endsWith('.csv') ? toCSV(rows) : JSON.stringify(rows, null, 2);
+    if (!dl) { $('ex-out').hidden = false; $('ex-out').value = text; msg('ex-msg', 'Unduhan tidak tersedia di tampilan ini; salin dari kotak di bawah.', 'err'); return; }
+    try { await dl.save({ filename: name, data: text }); msg('ex-msg', `${rows.length} baris diekspor.`, 'ok'); }
+    catch (e) { msg('ex-msg', e && e.code === 'unavailable' ? 'Unduhan tidak tersedia; gunakan Salin JSON.' : 'Unduhan dibatalkan.', ''); }
+  }
+  $('ex-json').addEventListener('click', () => offer('tumtul_praktik_' + new Date().toISOString().slice(0, 10) + '.json'));
+  $('ex-csv').addEventListener('click', () => offer('tumtul_praktik_' + new Date().toISOString().slice(0, 10) + '.csv'));
+  $('ex-copy').addEventListener('click', () => {
+    const rows = exportRows(); const text = JSON.stringify(rows, null, 2); const box = $('ex-out'); box.hidden = false; box.value = text;
+    navigator.clipboard.writeText(text).then(() => msg('ex-msg', `${rows.length} baris disalin.`, 'ok'), () => { box.select(); msg('ex-msg', 'Teks terpilih; tekan Ctrl/Cmd+C.', ''); });
+  });
+
+  // ---------- tabs
+  const TABS = { 'tab-read': 'view-read', 'tab-coord': 'view-coord', 'tab-guide': 'view-guide' };
+  for (const t of Object.keys(TABS)) $(t).addEventListener('click', () => { for (const [a, b] of Object.entries(TABS)) { $(a).setAttribute('aria-selected', String(a === t)); $(b).hidden = a !== t; } });
+
+  // ---------- connect
+  paint();
+  (async () => {
+    const timer = setTimeout(() => { $('conn').textContent = 'basis data belum terjangkau…'; $('conn').className = 'status mono err'; }, 10000);
+    db = await claude.use('db'); user = await claude.use('user');
+    if (!db || !user) {
+      clearTimeout(timer); $('conn').textContent = 'luring'; $('conn').className = 'status mono err';
+      const nd = $('nodb'); nd.hidden = false; nd.innerHTML = '<strong>Formulir tidak terhubung ke basis data.</strong> Buka tautan ini di claude.ai dengan akun yang diberi akses Kontributor oleh koordinator. Tanpa itu, isian tidak dapat disimpan.';
+      paint(); return;
+    }
+    uid = await user.id(); canEdit = await user.canEdit();
+    if (!uid) { clearTimeout(timer); $('conn').textContent = 'tanpa identitas'; const nd = $('nodb'); nd.hidden = false; nd.innerHTML = '<strong>Masuk ke claude.ai</strong> untuk menyimpan pembacaan.'; paint(); return; }
+    $('tab-coord').hidden = !canEdit;
+    const live = () => { clearTimeout(timer); $('conn').textContent = 'tersambung'; $('conn').className = 'status mono'; };
+    const fail = e => { $('conn').textContent = 'galat basis data (' + (e && e.code) + ')'; $('conn').className = 'status mono err'; };
+    db.collection('worklist').onSnapshot(s => { if (!s.metadata.fromCache) live(); worklist = {}; s.docs.forEach(d => worklist[d.id] = d.data()); paint(); if (canEdit) paintCoord(); }, fail);
+    db.doc(`readings/${uid}`).onSnapshot(s => { if (s.exists) { readerCode = s.data().reader_code || ''; $('reader-code').value = readerCode; $('reader-msg').textContent = readerCode ? `Membaca sebagai ${readerCode}.` : $('reader-msg').textContent; } paint(); }, fail);
+    db.collection(`readings/${uid}/cases`).onSnapshot(s => {
+      mine = {}; s.docs.forEach(d => mine[d.id] = d.data());
+      if (cur && !dirty && mine[cur.code]) { const c = cur.code; cur = Object.assign(blank(c), JSON.parse(JSON.stringify(mine[c])), { code: c }); }
+      paint();
+    }, fail);
+    if (canEdit) {
+      db.collection('truth').onSnapshot(s => { truth = {}; s.docs.forEach(d => truth[d.id] = d.data()); paintCoord(); }, fail);
+      const subs = {};
+      db.collection('readings').onSnapshot(s => {
+        readers = {}; s.docs.forEach(d => readers[d.id] = d.data());
+        for (const r of Object.keys(readers)) if (!subs[r]) subs[r] = db.collection(`readings/${r}/cases`).onSnapshot(q => { readings[r] = {}; q.docs.forEach(d => readings[r][d.id] = d.data()); paintCoord(); }, fail);
+        paintCoord();
+      }, fail);
+    }
+  })();
+})();
+</script>

@@ -1,0 +1,236 @@
+[
+  {
+    "case_id": "V3-24",
+    "pmid": "41080313", "pmcid": "PMC12508602", "doi": "10.7759/cureus.91869",
+    "title": "Monomelic, Multicentric, Metachronous Primary Chondrosarcoma of the Lower Limb: A Case Report",
+    "journal": "Cureus", "year": 2025,
+    "license": "not stated by API (copyright © 2025 Kantiwal et al.; Cureus publishes under CC BY 4.0 by default)",
+    "license_status": "unverified",
+    "patient": "M, 71 th",
+    "truth_entity_id": "chondrosarcoma_central",
+    "histopathology_quote": "Hyaline cartilage with increased cellularity and extensive myxoid change ... mild to moderate nuclear atypia ... consistent with Grade 2 chondrosarcoma",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "60+",
+      "bone_class": "long_bone",
+      "longitudinal": "epiphysis_apophysis",
+      "density": "mixed",
+      "margin_lodwick": "IC",
+      "cortex": "focal_breach",
+      "soft_tissue_mass": "present",
+      "clinical_flags": ["known_primary_malignancy"]
+    },
+    "evidence": {
+      "age_group": "A 71-year-old man presented with a painless, progressive swelling on the medial aspect of his left leg",
+      "bone_class": "lytic-sclerotic lesion involving the medial tibial condyle",
+      "longitudinal": "lytic-sclerotic lesion involving the medial tibial condyle ... well-defined epiphyseal-metaphyseal mass (MRI)",
+      "density": "radiographs at presentation revealed a lytic-sclerotic lesion involving the medial tibial condyle",
+      "margin_lodwick": "marked cortical irregularity, and a wide transition zone",
+      "cortex": "Current radiographs revealed an aggressive lytic lesion with mild sclerosis and cortical breach involving the medial tibial condyle",
+      "soft_tissue_mass": "MRI confirmed ... multiple cortical breaches and an extra-osseous soft-tissue component",
+      "clinical_flags": "Five years earlier (2018), he had undergone resection of the left first metatarsal and great toe for a Grade 2 chondrosarcoma"
+    },
+    "notes": "Search: chondrosarcoma AND \"case report\" AND radiograph AND (histopathology OR biopsy) AND free full text[sb], sorted pub_date (newest first). 8 candidates skipped before this one: 42244434 (veterinary, cat); 42428399 (Ollier, benign chondroid lesion, not the target entity); 42428390 (enchondroma, not the target entity); 42339487 (Maffucci, breast papillomatosis, no bone case); 41906181 (maxillary chondrosarcoma, craniofacial site where chondrosarcoma is not characteristic); 41994059 (chondroblastic osteosarcoma of the palate, not the target entity); 41815453 (mandibular chondrosarcoma, craniofacial); 41281815 (hand enchondroma, not the target entity). Index tibial lesion never treated before the described imaging; the prior metatarsal chondrosarcoma was resected in 2018 at a different site, so the case was judged eligible. Longitudinal: the radiograph places the lesion in the medial tibial condyle and MRI calls it epiphyseal-metaphyseal; coded by the condylar (epiphyseal) epicentre. Margin coded from the radiograph ('wide transition zone'); MRI's 'well-defined' refers to another modality and was not treated as a conflict. Multiplicity left uncoded: the title says 'multicentric' (metachronous), but PET-CT at this presentation shows only the tibial lesion. Grade differs between the abstract ('low-grade') and the body ('Grade 2'); this is not a coded feature. Transverse position, periosteal reaction and matrix not stated."
+  },
+  {
+    "case_id": "V3-25",
+    "pmid": "39357488", "pmcid": "PMC11471749", "doi": "10.1016/j.ijscr.2024.110391",
+    "title": "A total en bloc spondylectomy and reconstruction of vertebra thoracal IV-VI in primary large chondrosarcoma: A rare surgical case report",
+    "journal": "Int J Surg Case Rep", "year": 2024,
+    "license": "PubMed record states 'Copyright © 2024 The Author(s). Published by Elsevier Ltd. All rights reserved.'; no CC licence returned (IJSCR is normally CC BY 4.0)",
+    "license_status": "unverified",
+    "patient": "M, 36 th",
+    "truth_entity_id": "chondrosarcoma_central",
+    "histopathology_quote": "The patient had undergone a biopsy procedure 23 days prior to admission with the result of chondrosarcoma grade I at thoracal region vertebrae.",
+    "typicality": "atypical",
+    "features": {
+      "age_group": "20-39",
+      "longitudinal": "not_applicable",
+      "density": "sclerotic",
+      "cortex": "destruction",
+      "soft_tissue_mass": "present",
+      "size_cm": ">5"
+    },
+    "evidence": {
+      "age_group": "A 36-year-old male was referred to our hospital with back pain radiating to the legs",
+      "longitudinal": "heterogenous mass ... arising from T5–6 vertebrae (non-long bone)",
+      "density": "Initial radiographs were obtained and showed expansile sclerotic lesion at right posterior aspect of 5th to 6th costae",
+      "cortex": "destructing the spinous process, transversus process, costovertebral junction, and posterior costae of T5–6",
+      "soft_tissue_mass": "The mass was 12.99 × 7.63 × 13.10 cm in size, expanding to cutis and subcutis layers",
+      "size_cm": "The mass was 12.99 × 7.63 × 13.10 cm in size"
+    },
+    "notes": "Same search as V3-24, continuing down the list. 4 candidates skipped after V3-24: 40278985 (posterior maxilla, craniofacial); 40208098 (jugular foramen / skull base, craniofacial); 39669032 (enchondroma protuberans, not the target entity); 39524266 (femoral neck osteochondroma, not the target entity). Only a diagnostic biopsy preceded the imaging, which is not tumour-altering. bone_class left uncoded (conflicting localisation): the radiograph places the lesion at the 'posterior aspect of 5th to 6th costae' (flat bone), while MRI and the text describe a mass 'arising from T5–6 vertebrae' that destroys the posterior elements (spine_posterior). Margin not coded (sclerotic lesion; only MRI says 'irregular border'). Matrix not described beyond 'sclerotic'. The 'moth-eaten destruction and interrupted periosteal reaction' in the abstract is a generic discussion statement, not this patient, so neither feature was coded. Multiplicity: only a clinical 'solitaire lump' is stated, so not coded. Conventional grade I chondrosarcoma; the report does not say whether it is central or peripheral."
+  },
+  {
+    "case_id": "V3-26",
+    "pmid": "35145661", "pmcid": "PMC8802051", "doi": "10.1016/j.amsu.2022.103270",
+    "title": "Enneking type III resection of pubic chondrosarcoma: A case report",
+    "journal": "Ann Med Surg (Lond)", "year": 2022,
+    "license": "not stated by API (© 2022 Published by Elsevier Ltd on behalf of IJS Publishing Group Ltd; journal normally CC BY-NC-ND 4.0 or CC BY 4.0)",
+    "license_status": "unverified",
+    "patient": "M, 56 th",
+    "truth_entity_id": "chondrosarcoma_central",
+    "histopathology_quote": "histopathologic study was in favor of chondrosarcoma grade I ... histopathological study of resected specimen confirmed the diagnosis and chondrosarcoma grading",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "multiplicity": "solitary",
+      "bone_class": "flat_bone",
+      "longitudinal": "not_applicable",
+      "density": "lytic",
+      "cortex": "destruction"
+    },
+    "evidence": {
+      "age_group": "The case involved a 56-year-old male without any personal or familial diseases",
+      "multiplicity": "thoracoabdominal CT-scan and a whole-body scintigraphy without any pathological findings",
+      "bone_class": "osteolytic and aggressive lesion of right superior pubic rami",
+      "longitudinal": "right superior pubic rami (pelvis, non-long bone)",
+      "density": "Pelvic x-ray and CT-scan displayed an osteolytic and aggressive lesion of right superior pubic rami",
+      "cortex": "osteolytic and aggressive lesion of right superior pubic rami with posterior cortical destruction"
+    },
+    "notes": "Same search as V3-24, continuing down the list. 11 candidates skipped after V3-25: 39462146 (intra-articular osteochondroma, not the target entity); 39445060 (extraskeletal mesenchymal chondrosarcoma, not the target entity); 39184881 (Ewing sarcoma of the mandible); 38420231 (BPOP); 37789632 (parosteal osteosarcoma of the temporal bone); 37398515 (secondary peripheral chondrosarcoma arising from a pelvic osteochondroma, not central/primary); 37363592 (Ollier disease, secondary to enchondromatosis); 37124839 (fibrous dysplasia of the maxilla); 34526474 (no PMCID); 35484609 (mandibular cartilage tumour, craniofacial); 35647122 (dedifferentiated chondrosarcoma, not conventional). Radiograph and CT are described together ('Pelvic x-ray and CT-scan displayed...'). The 3 × 2 cm size refers to the palpated mass on clinical examination, not to imaging, so size_cm was not coded. Margin (only 'aggressive', no Lodwick descriptor), matrix, periosteal reaction and soft-tissue mass not stated; the bladder 'mass effect' on MRI was not taken as an explicit soft-tissue mass. Only a surgical biopsy preceded the resection, and imaging came before it."
+  },
+  {
+    "case_id": "V3-27",
+    "pmid": "42428390", "pmcid": "PMC13348417", "doi": "10.13107/jocr.2026.v16.i07.7668",
+    "title": "Resolution of Proximal Humerus Enchondroma in a 53-Year-Old Female with Curettage and Bone Substitution: A Case Report",
+    "journal": "J Orthop Case Rep", "year": 2026,
+    "license": "not stated by API (Copyright © Indian Orthopaedic Research Group; JOCR normally CC BY-NC-SA 4.0)",
+    "license_status": "unverified",
+    "patient": "F, 53 th",
+    "truth_entity_id": "enchondroma",
+    "histopathology_quote": "Histopathological examination revealed lobules of hyaline cartilage with mild cellularity and mild nuclear atypia, consistent with enchondroma.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "40-59",
+      "bone_class": "long_bone",
+      "longitudinal": "metaphysis",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "endosteal_scalloping"
+    },
+    "evidence": {
+      "age_group": "A 53-year-old female presented with complaints of right shoulder pain for 1 year",
+      "bone_class": "well-defined osteolytic lesion involving the proximal metaphysis of the right humerus",
+      "longitudinal": "osteolytic lesion involving the proximal metaphysis of the right humerus",
+      "density": "Plain radiographs ... revealed a well-defined osteolytic lesion",
+      "margin_lodwick": "revealed a well-defined osteolytic lesion involving the proximal metaphysis",
+      "cortex": "Computed tomography (CT) scan of the shoulder demonstrated endosteal scalloping and cortical thinning"
+    },
+    "notes": "Search: enchondroma AND \"case report\" AND radiograph AND (histopathology OR biopsy) AND free full text[sb], sorted pub_date (newest first). 1 candidate skipped: 42428399 (Ollier disease; the core biopsy only 'favoring a benign chondroid lesion', with no explicit diagnosis of enchondroma, and the lesions are multiple/syndromic). Before surgery the patient had only analgesics and physiotherapy, which do not alter the tumour. Radiograph: 'well-defined' with no mention of sclerosis, so IB. Matrix not described on the radiograph (the lesion is called 'osteolytic'; the abstract's 'lobulated intramedullary cartilaginous lesion' refers to MRI), so matrix not coded. Transverse position (only 'intramedullary' on MRI, not central vs eccentric), periosteal reaction and soft-tissue mass not stated. Typicality 'typical' for site and age; note there is no visible chondroid matrix and there is endosteal scalloping (a mimic of low-grade chondrosarcoma)."
+  },
+  {
+    "case_id": "V3-28",
+    "pmid": "41281815", "pmcid": "PMC12636802", "doi": "10.13107/jocr.2025.v15.i11.6332",
+    "title": "Enchondroma of Hands: A Surgical Dilemma and Our Experience",
+    "journal": "J Orthop Case Rep", "year": 2025,
+    "license": "not stated by API (Copyright © Indian Orthopaedic Research Group; JOCR normally CC BY-NC-SA 4.0)",
+    "license_status": "unverified",
+    "patient": "M, 21 th (Case 1 of a 3-case series)",
+    "truth_entity_id": "enchondroma",
+    "histopathology_quote": "Histopathology showed lobules of mature hyaline cartilage containing small, uniform chondrocytes in lacunae, without nuclear atypia or mitoses, confirming benign enchondroma.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "small_tubular_hand_foot",
+      "longitudinal": "not_applicable",
+      "density": "lytic",
+      "margin_lodwick": "IB",
+      "cortex": "expansion_shell",
+      "matrix": "chondroid"
+    },
+    "evidence": {
+      "age_group": "A 21-year-old male presented with a 2-month history of painless swelling of the left little finger",
+      "bone_class": "bony swelling was palpable over the proximal phalanx",
+      "longitudinal": "proximal phalanx (small tubular bone, not a long bone)",
+      "density": "Radiographs revealed a well-circumscribed, expansile lytic lesion with chondroid matrix",
+      "margin_lodwick": "Radiographs revealed a well-circumscribed, expansile lytic lesion",
+      "cortex": "a well-circumscribed, expansile lytic lesion with chondroid matrix",
+      "matrix": "expansile lytic lesion with chondroid matrix, consistent with enchondroma"
+    },
+    "notes": "Same search as V3-27, continuing down the list. 5 candidates skipped after V3-27: 42453969 (veterinary, dog rib osteochondroma); 42339487 (Maffucci syndrome, report about breast papillomatosis, with no bone radiograph and no bone histology described); 42316162 (extraosseous osteochondroma of the hypothenar soft tissue, not the target entity); 41947116 (lumbar epidural/extraforaminal chondroma, extraosseous, MRI only, no plain radiograph described); 42191392 (no PMCID; Garré osteomyelitis). The paper is a 3-case series, and Case 1 (the first eligible case in the series) was taken. Hand enchondroma is a characteristic site, so allowed under the brief. Cortex: 'expansile' coded as expansion_shell; a shell is not explicitly described. Multiplicity not stated for Case 1. Periosteal reaction and soft-tissue mass not stated."
+  },
+  {
+    "case_id": "V3-29",
+    "pmid": "42699892", "pmcid": "PMC13544720", "doi": "10.1097/RC9.0000000000000877",
+    "title": "A rare case of anterior inferior iliac spine osteochondroma causing external snapping hip syndrome: a case report",
+    "journal": "Int J Surg Case Rep", "year": 2026,
+    "license": "not stated by API (Copyright © 2026 The Author(s), Wolters Kluwer Health; IJSCR normally CC BY 4.0)",
+    "license_status": "unverified",
+    "patient": "M, 20 th",
+    "truth_entity_id": "osteochondroma",
+    "histopathology_quote": "Histopathological evaluation demonstrated a bone tumor with a cartilaginous cap containing chondrocytes within lacunar spaces, consistent with osteochondroma",
+    "typicality": "typical",
+    "features": {
+      "age_group": "20-39",
+      "bone_class": "flat_bone",
+      "longitudinal": "not_applicable",
+      "transverse": "juxtacortical_continuous",
+      "cortex": "intact",
+      "soft_tissue_mass": "absent"
+    },
+    "evidence": {
+      "age_group": "A 20-year-old male college student ... presented with a 3-year history of a painful snapping sensation over the left hip",
+      "bone_class": "Plain radiograph showed a bony outgrowth arising from the anterior aspect of the left iliac bone",
+      "longitudinal": "left iliac bone / AIIS (pelvis, non-long bone)",
+      "transverse": "sessile, corticated bony lesion continuous with the cortex and medullary cavity of the left AIIS",
+      "cortex": "absence of aggressive features such as cortical destruction or soft tissue extension",
+      "soft_tissue_mass": "absence of aggressive features such as cortical destruction or soft tissue extension"
+    },
+    "notes": "Search: osteochondroma AND \"case report\" AND radiograph AND (histopathology OR biopsy) AND free full text[sb], sorted pub_date (newest first). 1 candidate skipped: 42851732 (calcaneal osteochondroma; foot site where osteochondroma is not characteristic, so it fails the brief's location rule, applied the same way as for the jaw chondrosarcomas). Plain radiograph described ('bony outgrowth arising from the anterior aspect of the left iliac bone'); corticomedullary continuity is stated on CT, so juxtacortical_continuous. Cortex and soft-tissue codes come from the paper's own case-specific statement excluding parosteal osteosarcoma ('absence of ... cortical destruction or soft tissue extension'). No family history and no other lesions mentioned; multiplicity not explicitly stated, so not coded. Density, margin and matrix not stated. Typicality 'typical' for morphology and age; the AIIS/pelvis is an uncommon site."
+  },
+  {
+    "case_id": "V3-30",
+    "pmid": "42428401", "pmcid": "PMC13348394", "doi": "10.13107/jocr.2026.v16.i07.7612",
+    "title": "Posterior Scapular Osteochondroma in a Pediatric Patient: An Uncommon Presentation of a Common Benign Tumor",
+    "journal": "J Orthop Case Rep", "year": 2026,
+    "license": "not stated by API (Copyright © Indian Orthopaedic Research Group; JOCR normally CC BY-NC-SA 4.0)",
+    "license_status": "unverified",
+    "patient": "M, 6 th",
+    "truth_entity_id": "osteochondroma",
+    "histopathology_quote": "Sections showed mature hyaline cartilage cap with endochondral ossification and underlying trabecular bone. No malignant features were noted.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "0-9",
+      "bone_class": "flat_bone",
+      "longitudinal": "not_applicable",
+      "transverse": "juxtacortical_continuous"
+    },
+    "evidence": {
+      "age_group": "A 6-year-old male child presented with a swelling over the left upper back",
+      "bone_class": "exophytic lesion arising from the posterior margin of the left scapula at the junction of the body and spine",
+      "longitudinal": "left scapula (flat bone, non-long bone)",
+      "transverse": "Plain radiographs showed a well-defined exophytic lesion with cortical and medullary continuity"
+    },
+    "notes": "Same search as V3-29, continuing down the list. 2 candidates skipped after V3-29: 42244434 (veterinary, cat); 42609621 (two apposed metatarsal osteochondromas, so not solitary, and a foot site). Margin not coded: 'well-defined' describes an exophytic surface lesion, where Lodwick grading does not apply. The 9 × 6 × 4 cm size and 'solitary' come from clinical examination of the swelling, not from imaging, so size_cm and multiplicity were not coded. MRI 'no evidence of infiltration' was not taken as an explicit statement of absent soft-tissue mass. Density, cortex, periosteal reaction and matrix not stated. Typicality 'typical' for morphology and age; the posterior scapula is an uncommon site."
+  },
+  {
+    "case_id": "V3-31",
+    "pmid": "25789014", "pmcid": "PMC4356406", "doi": "10.3892/ol.2015.2889",
+    "title": "Periosteal chondroma of the femur: A case report and review of the literature",
+    "journal": "Oncol Lett", "year": 2015,
+    "license": "CC BY 3.0",
+    "license_status": "verified",
+    "patient": "F, 14 th",
+    "truth_entity_id": "periosteal_chondroma",
+    "histopathology_quote": "Microscopic examination revealed lobules of hyaline cartilage composed of chondrocytes ... cytological atypia was not observed ... A diagnosis of periosteal chondroma was therefore determined.",
+    "typicality": "typical",
+    "features": {
+      "age_group": "10-19_unknown",
+      "bone_class": "long_bone",
+      "transverse": "juxtacortical_surface",
+      "density": "lytic",
+      "matrix": "chondroid",
+      "size_cm": "2-5"
+    },
+    "evidence": {
+      "age_group": "A 14-year-old female presented ... with a twomonth history of a gradually increasing mass in the right lower thigh",
+      "bone_class": "a solid tumor of 5×4 cm in diameter, with specks of calcification, which was associated with the right distal femur bone",
+      "transverse": "MRI showed a sharply delineated subperiosteal lobulated mass at the bone surface",
+      "density": "Radiographs revealed an overhanging edge and a radiolucent shadow with stippled calcification",
+      "matrix": "a radiolucent shadow with stippled calcification",
+      "size_cm": "Computed tomography (CT) imaging showed a solid tumor of 5×4 cm in diameter"
+    },
+    "notes": "Search: periosteal chondroma AND \"case report\" AND radiograph AND (histopathology OR biopsy) AND free full text[sb], sorted pub_date (newest first); only 4 hits in total. 3 candidates skipped: 42191392 (no PMCID; Garré osteomyelitis); 39669032 (enchondroma protuberans of the hand, a different entity); 39462146 (intra-articular osteochondroma). A broader search without the 'case report'/radiograph terms returns newer papers, but it was not used, so the query template stays the same across entities. Physeal status not stated at age 14, so 10-19_unknown. Longitudinal not coded ('distal femur' only). Cortex not coded: the radiograph's 'overhanging edge' implies a buttress, but saucerization is not named, and CT 'destruction of local regions of bone' conflicts with 'No aggressive radiological appearance' (rule 3). Soft-tissue mass not coded: CT calls the lesion itself 'a soft tissue mass', while pathology states 'no penetration to the medullary cavity and surrounding soft tissues', which conflict (rule 3). Margin not graded (surface lesion; only MRI 'sharply delineated'). Periosteal reaction not stated. The excision biopsy came after the described imaging, and there was no prior treatment."
+  }
+]
