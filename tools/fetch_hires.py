@@ -4,6 +4,7 @@
 Commons: the original file (or a 2560 px rendition if the original is larger than 25 MB).
 PMC: the largest image file for the figure in the public PMC Open Access S3 bucket.
 Writes hires/<entity>/<n>.<ext> and hires/manifest.json (pixel size per image). Runs on GitHub Actions.
+Since 2026-12-13 the output folders live only on branch arsip/gambar-kandidat; run this there, not on main.
 """
 import io, json, pathlib, re, sys, time, urllib.parse
 from PIL import Image

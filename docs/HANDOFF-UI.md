@@ -83,8 +83,9 @@ Semua ini hanya tampilan; skema data, bobot dan kode fitur tidak berubah.
 
 ## Cara bekerja di sesi baru
 
-- Sumber kebenaran berkas: repo GitHub publik `harmenreza/TumTul`, cabang `main` (teks + gambar `web/img/`,
-  kandidat, berkas resolusi penuh `hires/`). Sejak 2026-12-12 project TumTul hanya memegang status dan tautan;
+- Sumber kebenaran berkas: repo GitHub publik `harmenreza/TumTul`, cabang `main` (teks + gambar `web/img/`).
+  Folder kandidat dan berkas resolusi penuh (`candidates/`, `candidates_pmc/`, `hires/`, `pool_sizes/`) sejak
+  2026-12-13 hanya ada di cabang `arsip/gambar-kandidat`. Sejak 2026-12-12 project TumTul hanya memegang status dan tautan;
   salinan berkas di project lama tidak lagi diperbarui. Ruang kerja sesi bersifat sementara: klon repo, jangan mengandalkan
   berkas lokal sesi lama.
 - Build: `python3 tools/build_web.py` menyisipkan KB dan `data/images.json` ke `web/template.html` → `web/index.html`.
@@ -93,9 +94,10 @@ Semua ini hanya tampilan; skema data, bobot dan kode fitur tidak berubah.
 - Terbitkan ulang prototipe ke URL artifact yang sama; gambar dikirim lewat peta `files` dengan `root` = `web`
   (berkas yang tidak dikirim tetap ada).
 - Ruang kerja tidak dapat menjangkau Wikimedia, Europe PMC atau Radiopaedia; pengambilan gambar dijalankan lewat
-  GitHub Actions di repo (`fetch-commons.yml`, `fetch-pmc.yml` dengan input `gap`, `fetch-hires.yml` otomatis saat
-  `tools/image_picks.json` didorong). Mendorong `tools/fetch_pmc.py` atau `tools/pmc_queries.json` memicu putaran
-  pertama secara otomatis; batalkan bila tidak dimaksud.
+  GitHub Actions di repo (`fetch-commons.yml`, `fetch-pmc.yml` dengan input `gap`, `fetch-hires.yml`,
+  `measure-pool.yml`). Sejak 2026-12-13 semuanya hanya dijalankan manual dari cabang `arsip/gambar-kandidat`
+  (pemicu otomatis saat push dihapus; di `main` alur kerja menolak berjalan). Lalu jalankan
+  `tools/assemble_images.py` dari `main` dengan checkout cabang arsip sebagai argumen `repo`.
 - `tools/assemble_images.py` menulis status yang sama untuk semua rekaman; setelah menjalankannya, tandai kembali
   gambar yang sudah disetujui sebagai `approved`.
 - Uji tanpa kepala (Playwright, lebar 400 px, terang dan gelap) sebelum menerbitkan.

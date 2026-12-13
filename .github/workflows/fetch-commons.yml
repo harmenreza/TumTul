@@ -6,12 +6,12 @@ on:
         description: "Entity ids separated by spaces (empty = all)"
         required: false
         default: ""
-  push:
-    paths: ["tools/commons_queries.json", "tools/fetch_commons.py"]
 permissions:
   contents: write
 jobs:
   fetch:
+    # Image folders live on the archive branch only (2026-12-13): run this from branch arsip/gambar-kandidat, never main.
+    if: github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:

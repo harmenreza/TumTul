@@ -7,6 +7,8 @@ permissions:
   contents: write
 jobs:
   measure:
+    # Image folders live on the archive branch only (2026-12-13): run this from branch arsip/gambar-kandidat, never main.
+    if: github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:

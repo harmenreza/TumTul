@@ -10,12 +10,12 @@ on:
         description: "1 = use tools/pmc_queries_gap.json"
         required: false
         default: "0"
-  push:
-    paths: ["tools/pmc_queries.json", "tools/fetch_pmc.py"]
 permissions:
   contents: write
 jobs:
   fetch:
+    # Image folders live on the archive branch only (2026-12-13): run this from branch arsip/gambar-kandidat, never main.
+    if: github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:

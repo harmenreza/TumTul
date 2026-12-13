@@ -5,6 +5,19 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Removed (2026-12-13) — image-search folders moved off `main` to branch `arsip/gambar-kandidat` (no data, weight or schema change)
+- `candidates/`, `candidates_pmc/`, `hires/` and `pool_sizes/` (1,305 files, about 170 MB) are deleted from `main`.
+  They are kept unchanged on branch `arsip/gambar-kandidat`, created from `main` at `c5c63cb` (after PR #4 and #6). Git
+  history is not rewritten, so the files also stay reachable in every earlier commit.
+- Checked before removal: the build (`build_web.py`, `build_matrix.py`, `build_form.py`), the validator, the smoke
+  tests and the 66 approved images do not read these folders; the approved images are in `web/img/` and
+  `data/images.json`, both unchanged. Only the image-search tools use them: `fetch_commons.py`, `fetch_pmc.py`,
+  `fetch_hires.py`, `measure_pool.py` (write) and `assemble_images.py` (reads; takes the repo path as an argument).
+- The four image workflows no longer run on push and skip any run on `main`; run them by hand from the archive
+  branch. Tool docstrings, README, LICENSES (§6), `docs/HANDOFF-UI.md` and `docs/HANDOFF-SKORING.md` say so.
+- `tools/__pycache__/score_smoke.cpython-313.pyc` was still tracked on `main` despite PR #4; removed (already in
+  `.gitignore`).
+
 ### Changed (2026-12-12) — `docs/HANDOFF-UI.md` brought up to prototype version 24 (documentation only)
 - Status now says prototype version 24 (published 2026-12-05) instead of version 20, and lists what versions 21–24
   added (desktop layout, case code, comparison sheet, practice mode, ID / EN toggle), merged to `main` via PR #4.

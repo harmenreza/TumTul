@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Measure original pixel size of every candidate for the given entities (Commons from manifest, PMC by download).
-Writes pool_sizes/<entity>.json: [{source, key, label?, w, h, url}] — used to find higher-resolution replacements."""
+Writes pool_sizes/<entity>.json: [{source, key, label?, w, h, url}] — used to find higher-resolution replacements.
+Since 2026-12-13 the output folders live only on branch arsip/gambar-kandidat; run this there, not on main."""
 import io, json, pathlib, sys, time
 from PIL import Image
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))

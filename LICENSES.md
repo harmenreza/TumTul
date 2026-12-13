@@ -81,6 +81,9 @@ source title with link, author(s), repository, licence with link, and changes ma
 
 - Only CC0, public domain, CC BY and CC BY-SA are accepted for images (no NC, no ND, no "free use" or
   "no known restrictions" statements, no figures reprinted from third parties inside an article).
+- Candidate images screened but not used (`candidates/`, `candidates_pmc/`, full-resolution originals in `hires/`)
+  are no longer on `main`; they are kept on branch `arsip/gambar-kandidat` with their manifests (source, author, licence).
+  They are not part of the app and are not redistributed with it.
 - Patient identity: all images are previously published, de-identified figures; the app never takes
   images from users and never analyses images.
 

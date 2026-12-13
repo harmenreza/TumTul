@@ -5,6 +5,7 @@ Runs on a GitHub Actions runner. Keeps only articles whose licence (read from th
 CC BY, CC BY-SA or CC0, and only figures whose caption mentions a radiograph. Writes
 candidates_pmc/manifest.json, candidates_pmc/thumbs/<entity>/NN.jpg and candidates_pmc/sheets/<entity>.jpg.
 Candidates are not approvals; the owner chooses the final images.
+Since 2026-12-13 the output folders live only on branch arsip/gambar-kandidat; run this there, not on main.
 """
 import io, json, os, pathlib, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET

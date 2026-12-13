@@ -11,6 +11,7 @@ downloads a 640 px thumbnail, and writes:
   candidates/sheets/<entity>.jpg   numbered contact sheet for screening
 
 Nothing here is an approval: the owner chooses the final three per entity in data/images.json.
+Since 2026-12-13 the output folders live only on branch arsip/gambar-kandidat; run this there, not on main.
 """
 import html, io, json, pathlib, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 from PIL import Image, ImageDraw

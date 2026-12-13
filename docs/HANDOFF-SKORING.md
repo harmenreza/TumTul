@@ -47,7 +47,8 @@ Skema, validator, dan uji asap sudah masuk repo (PR #3); generator dan data vali
 
 **Hanya ada di repo, tidak di proyek:** `web/matrix.html` (hasil build), `web/img/` (66 gambar),
 `docs/tinjauan-skor-v0.6-keluaran.txt` dan `docs/tinjauan-sumber-v0.6-keluaran.txt` (keluaran skrip tinjauan),
-serta folder kandidat gambar (`candidates/`, `candidates_pmc/`, `hires/`, `pool_sizes/`).
+serta folder kandidat gambar (`candidates/`, `candidates_pmc/`, `hires/`, `pool_sizes/`), yang sejak 2026-12-13 hanya
+ada di cabang `arsip/gambar-kandidat`, tidak di `main`.
 
 **Ada di keduanya:** `data/entities/`, `data/features.json`, `data/images.json`, `data/sources.json`, `tools/` lain,
 `web/template.html`, `web/index.html`, `web/matrix_template.html`, dokumen tinjauan dan usulan, README, LICENSES,

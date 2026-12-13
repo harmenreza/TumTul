@@ -3,7 +3,8 @@
 
 Input:  picks JSON  {entity: [["commons", file_title, crop?] | ["pmc", pmcid, fig_label, crop?], ...]}
         captions JSON {entity: [caption_id, ...]}  (our own words, same order as picks)
-        candidate manifests from the TumTul GitHub repo (candidates/, candidates_pmc/)
+        candidate manifests from the TumTul GitHub repo (candidates/, candidates_pmc/, hires/); since 2026-12-13
+        these live only on branch arsip/gambar-kandidat: pass a checkout of that branch as the first argument (repo)
 Output: web/img/<entity>-<n>.jpg (max 1600 px from the full-resolution original, JPEG q84; min 500 px) and data/images.json (status from --status).
 """
 import json, pathlib, re, sys
