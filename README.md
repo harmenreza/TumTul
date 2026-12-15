@@ -132,6 +132,8 @@ web/template.html             prototype UI (Indonesian), scoring JS mirrors scor
 data/images.json              example-image registry for the Sumbu B gallery (separate from the KB schema); only status "approved" is shown
 web/img/                      example radiographs (JPEG, 500–1600 px); files kept in GitHub harmenreza/TumTul
 tools/fetch_commons.py, tools/fetch_pmc.py   candidate fetchers (run as GitHub Actions; Commons + PMC open access)
+                              image-search outputs (candidates/, candidates_pmc/, hires/, pool_sizes/, ±170 MB) live only on
+                              branch arsip/gambar-kandidat since 2026-12-13; run the fetch workflows from that branch, never main
 tools/fetch_hires.py          fetches full-resolution originals of the picked images (GitHub Action)
 tools/assemble_images.py      picks + Indonesian captions -> web/img/ + data/images.json (crop, resize, attribution)
 tools/image_picks.json, tools/image_captions_id.json   selected images per entity and our own captions
@@ -270,3 +272,10 @@ that calls the case atypical, unusual, rare-site, aggressive, mimic or misdiagno
 cropping; licence CC0 / public domain / CC BY / CC BY-SA only. Every image is approved by the owner before it is
 shown. Status 2026-11-17: 66 approved images for 32 of 37 entities; none yet for clear cell chondrosarcoma,
 periosteal chondroma, vertebral haemangioma, desmoplastic fibroma and periosteal osteosarcoma.
+
+The approved images (`web/img/`) and their registry (`data/images.json`) stay on `main` and are all the build needs.
+The image-search working folders (`candidates/`, `candidates_pmc/`, `hires/`, `pool_sizes/`) were moved off `main`
+on 2026-12-13 and are kept unchanged on branch `arsip/gambar-kandidat`. For a new image search: run the fetch workflows
+(Actions → Run workflow → branch `arsip/gambar-kandidat`; they refuse to run on `main`), then run
+`tools/assemble_images.py <checkout of arsip/gambar-kandidat> <repo root> …` from `main` so only `web/img/` and
+`data/images.json` change there. Merge `main` into the archive branch first if the fetch tools have changed.
