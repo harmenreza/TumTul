@@ -4,7 +4,7 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
 
 ## Keadaan sekarang
 
-- Prototipe TumTul: https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (versi 24, diterbitkan 2026-12-05). KB 0.6.4
+- Prototipe TumTul: https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (versi 25, diterbitkan 2026-12-23). KB 0.6.4
   (hanya sumber; bobot, prior dan aturan sama dengan 0.6.0), skema data v1.2.0, 37 entitas. Untuk pekerjaan skor dan
   sumber, baca `docs/HANDOFF-SKORING.md`.
 - Tema "Negatoskop" (terang/gelap/sistem).
