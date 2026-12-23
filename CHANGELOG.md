@@ -5,6 +5,18 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Added (2026-12-23, evening) — first image for clear cell chondrosarcoma (no KB, weight or schema change)
+- Wider search at the owner's request: about 150 PMC open-access articles screened by licence and figure caption.
+  `clear_cell_chondrosarcoma-1`: shoulder radiograph and axial CT of a lytic, calcified lesion of the proximal humeral
+  epiphysis (Manfrini et al., Clin Sarcoma Res 2014, Fig. 1a–b, CC BY 4.0, PMC4186744).
+- Approved by the owner on 2026-12-23 as an exception: the source reports two synchronous lesions ("multiple or metastatic"), which the
+  typical-case rule excludes, and panel b is CT. `tools/image_review_2026_12c.json` added. Now 79 approved images,
+  every one of the 37 entities has at least one; LICENSES §6 CC BY 48 → 49. Published the same day as prototype
+  artifact version 27 (public).
+- Looked at and not used: Kim and Lee, Cancers 2023, Fig. 12 (723 × 420 px, CT and MRI only, lesion very small);
+  Eurorad case 2183 (licence not verified; owner decided against it); Elojeimy et al. 2013 (CC BY-NC-ND);
+  PMC4131066 (source calls the case unusual); PMC7026311 (distal ulna, atypical site).
+
 ### Added (2026-12-23, later) — first image for vertebral haemangioma (no KB, weight or schema change)
 - `vertebral_haemangioma-1`: sagittal and axial CT with the corduroy and polka-dot signs (Kato et al., J Orthop Surg
   Res 2024, Fig. 2A–B, CC BY 4.0, PMC11127296), from a source the owner suggested. It is CT, not a

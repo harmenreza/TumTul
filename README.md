@@ -89,7 +89,7 @@ Practice mode (since 2026-12-05): "Latihan" in the bottom nav shows one approved
 with its entity, caption and file title hidden (author, repository and licence stay visible under the image). The
 reader fills in the features as usual and opens the answer: entity, caption, full attribution, and where the reader's
 own entries rank that entity (or which entry excludes it), with the entries that lowered its score and a shortcut to
-compare it with the top-ranked entity. Images are drawn without repeats until all 78 have been shown. The images have
+compare it with the top-ranked entity. Images are drawn without repeats until all 79 have been shown. The images have
 no coded reference reading, so the reading is not graded; the session tally (opened / rank 1 / top 3 / excluded) lives
 only in the page and is not an accuracy measure. Owner decisions (2026-12-05): file title and source link stay
 hidden until the answer; no per-feature grading; no extra image button inside the picker. Entries made before practice are restored on exit. Code: `prac*`
@@ -271,15 +271,17 @@ Button "Lihat contoh gambar" on each ranked entity opens up to three typical rad
 and full attribution. Selection rules (owner): pre-treatment radiographs only; most typical case only (no source
 that calls the case atypical, unusual, rare-site, aggressive, mimic or misdiagnosed); longest side ≥ 500 px after
 cropping; licence CC0 / public domain / CC BY / CC BY-SA only. Every image is approved by the owner before it is
-shown. Status 2026-12-23: 78 approved images for 36 of 37 entities; none yet for clear cell chondrosarcoma.
-One exception to radiographs-only, approved by the owner on 2026-12-23: vertebral haemangioma is shown on CT
-(corduroy and polka-dot signs), because no suitable open radiograph was found.
+shown. Status 2026-12-23: 79 approved images, at least one for each of the 37 entities.
+Two exceptions, each approved by the owner on 2026-12-23 because no better open image was found: vertebral
+haemangioma is shown on CT (corduroy and polka-dot signs); clear cell chondrosarcoma is shown as a radiograph with a CT
+panel, from a source that reports two synchronous lesions (the humeral lesion shown has the classic appearance).
 
 Quality review 2026-12-23: the 66 images approved until then were looked at again. 14 were replaced by the same figure at higher
 resolution (taken from the article PDF), 6 lost a white frame, 23 new images were added and 12 weak ones retired
 (status `rejected`, not shown); the owner approved this on 2026-12-23. The list is `tools/image_review_2026_12.json`;
 `tools/refresh_images.py <that file> --approve` rebuilds the files and the registry. The CT image for vertebral
-haemangioma comes from `tools/image_review_2026_12b.json`.
+haemangioma comes from `tools/image_review_2026_12b.json`. The image for clear cell chondrosarcoma comes from
+`tools/image_review_2026_12c.json`.
 
 The approved images (`web/img/`) and their registry (`data/images.json`) stay on `main` and are all the build needs.
 The image-search working folders (`candidates/`, `candidates_pmc/`, `hires/`, `pool_sizes/`) were moved off `main`

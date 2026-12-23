@@ -73,15 +73,16 @@ Registry: `data/images.json`; files: `web/img/`. Every image carries, directly u
 source title with link, author(s), repository, licence with link, and changes made ("diperkecil", or
 "dipotong ke panel radiograf, diperkecil"). Captions are our own words, not the source captions.
 
-| Licence class | Images (approved, 2026-12-23, typical-only, ≥500 px; 78 total) | Obligation |
+| Licence class | Images (approved, 2026-12-23, typical-only, ≥500 px; 79 total) | Obligation |
 |---|---|---|
-| CC BY 2.0 / 2.5 / 3.0 / 4.0 | 48 | Attribution, link to licence, indicate changes |
+| CC BY 2.0 / 2.5 / 3.0 / 4.0 | 49 | Attribution, link to licence, indicate changes |
 | CC BY-SA 2.0 / 3.0 (incl. 3.0 DE) / 4.0 | 28 | As CC BY; a modified image (cropped/resized) is shared under the same licence — the app's image files are therefore offered under the image's own CC BY-SA licence, separate from the app's code/content licence |
 | CC0 / public domain | 2 | None (attribution kept as good practice) |
 
 - 2026-12-23: 23 images added (all CC BY) and 12 retired after owner approval; the table counts approved images only.
   Higher-resolution versions come from the same articles under the same licences.
 - 2026-12-23: one CT image added for vertebral haemangioma (CC BY 4.0, PMC11127296), approved by the owner and counted above.
+- 2026-12-23: one image added for clear cell chondrosarcoma (CC BY 4.0, PMC4186744), approved by the owner and counted above.
 - Only CC0, public domain, CC BY and CC BY-SA are accepted for images (no NC, no ND, no "free use" or
   "no known restrictions" statements, no figures reprinted from third parties inside an article).
 - Candidate images screened but not used (`candidates/`, `candidates_pmc/`, full-resolution originals in `hires/`)

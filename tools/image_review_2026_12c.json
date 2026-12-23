@@ -1,0 +1,25 @@
+{
+ "_note": "Wider search 2026-12-23 for clear cell chondrosarcoma (about 150 PMC open-access articles screened by licence and figure caption). Candidate only, not shown until the owner approves. The source reports two synchronous lesions (title: 'Multiple or metastatic'), so showing it is an exception to the typical-case rule; the humeral lesion itself has the classic appearance. Panel B is CT. Same format as image_review_2026_12.json.",
+ "upgrade": {},
+ "trim": [],
+ "captions": {},
+ "retire": [],
+ "add": [
+  {
+   "file": "clear_cell_chondrosarcoma-1",
+   "pdf": [
+    "PMC4186744",
+    0
+   ],
+   "crop": [
+    0,
+    0,
+    1,
+    0.344
+   ],
+   "label": "Fig. 1a–b",
+   "changes": "dipotong ke panel radiograf dan CT (a dan b), diperkecil",
+   "caption_id": "Bahu kanan, radiograf AP dan CT aksial (laki-laki 43 tahun): lesi litik di epifisis humerus proksimal dengan kalsifikasi intralesi, korteks menipis tanpa destruksi; CT memperlihatkan kalsifikasi matriks seperti popcorn."
+  }
+ ]
+}
