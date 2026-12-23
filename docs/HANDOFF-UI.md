@@ -4,7 +4,7 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
 
 ## Keadaan sekarang
 
-- Prototipe TumTul: https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (versi 26, diterbitkan 2026-12-23). KB 0.6.4
+- Prototipe TumTul: https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (versi 27, diterbitkan 2026-12-23). KB 0.6.4
   (hanya sumber; bobot, prior dan aturan sama dengan 0.6.0), skema data v1.2.0, 37 entitas. Untuk pekerjaan skor dan
   sumber, baca `docs/HANDOFF-SKORING.md`.
 - Tema "Negatoskop" (terang/gelap/sistem).
@@ -17,10 +17,11 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
   - versi 23: mode "Latihan" (gambar contoh dengan entitas disembunyikan, tanpa penilaian per fitur);
   - versi 24: sakelar istilah ID / EN untuk label fitur dan nilai.
   Rincian dan hasil uji ada di `CHANGELOG.md`.
-- Galeri contoh gambar di Sumbu B: 78 gambar disetujui untuk 36 entitas (`data/images.json` v0.4.0), setelah tinjauan
-  kualitas 23 Des 2026 (`tools/image_review_2026_12.json` dan `..._12b.json`). Prototipe publik versi 26 (23 Des 2026)
-  memuat 78 gambar ini; antarmukanya sama dengan versi 24. Hemangioma vertebra memakai CT atas persetujuan pemilik
-  (satu-satunya pengecualian dari aturan hanya radiograf). Belum ada gambar: kondrosarkoma sel jernih.
+- Galeri contoh gambar di Sumbu B: 79 gambar disetujui, semua 37 entitas punya gambar (`data/images.json` v0.4.0),
+  setelah tinjauan kualitas 23 Des 2026 (`tools/image_review_2026_12.json`, `..._12b.json`, `..._12c.json`). Prototipe
+  publik versi 27 (23 Des 2026) memuat 79 gambar ini; antarmukanya sama dengan versi 24. Dua pengecualian atas
+  persetujuan pemilik: hemangioma vertebra memakai CT; kondrosarkoma sel jernih memakai radiograf dan CT dari kasus
+  dua lesi sinkron.
 - Ringkasan "Deskripsi temuan" bergaya ekspertise sudah diterapkan (2026-11-19).
 - Elemen visual orisinal yang sudah diterapkan (2026-11-19): lembar "Lokasi lesi" (diagram tulang potongan memanjang
   dan melintang) dan piktogram pada pilihan margin Lodwick, reaksi periosteal, matriks.
@@ -68,9 +69,7 @@ Semua ini hanya tampilan; skema data, bobot dan kode fitur tidak berubah.
 ## Keputusan pemilik yang masih terbuka
 
 - Piktogram: pemilik diminta menilai Codman, cangkang, dan beda IC dengan II; gambar ulang bila kurang tepat.
-- Satu entitas tanpa gambar (kondrosarkoma sel jernih): (a) pemilik mengirim tautan kasus tipikal, atau (b) mengizinkan gambar Radiopaedia
-  CC BY-NC-SA untuk entitas itu (aplikasi harus tetap gratis dan tanpa iklan). Aturan gambar saat ini hanya
-  menerima CC0, domain publik, CC BY, CC BY-SA.
+- Semua entitas sudah punya gambar (23 Des 2026). Aturan gambar tetap: hanya CC0, domain publik, CC BY, CC BY-SA.
 
 ## Aturan tetap
 
