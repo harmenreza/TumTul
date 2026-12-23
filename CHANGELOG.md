@@ -5,6 +5,12 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Added (2026-12-23, later) — candidate image for vertebral haemangioma (not shown; no KB, weight or schema change)
+- `vertebral_haemangioma-1`: sagittal and axial CT with the corduroy and polka-dot signs (Kato et al., J Orthop Surg
+  Res 2024, Fig. 2A–B, CC BY 4.0, PMC11127296), from a source the owner suggested. Status `candidate`. It is CT, not a
+  radiograph, so showing it is an exception to the radiograph-only rule and needs the owner's explicit approval.
+- `tools/image_review_2026_12b.json` added; `tools/refresh_images.py` accepts an optional `changes` text per image.
+
 ### Changed (2026-12-23) — quality review of the 66 example images (no KB, weight, scoring or schema change)
 - All 66 approved images looked at again for resolution, artefacts, burnt-in marks and whether the lesion is visible.
 - **Same figure, higher resolution (14 images):** the JPEGs in the PMC Open Access bucket are scaled down; the article

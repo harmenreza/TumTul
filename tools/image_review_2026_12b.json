@@ -1,0 +1,25 @@
+{
+ "_note": "Owner-suggested source, 2026-12-23 (PMC11127296). First image for vertebral haemangioma. It is CT, not a radiograph: an exception to the radiograph-only rule that needs the owner's explicit approval. Same format as image_review_2026_12.json.",
+ "upgrade": {},
+ "trim": [],
+ "captions": {},
+ "retire": [],
+ "add": [
+  {
+   "file": "vertebral_haemangioma-1",
+   "pdf": [
+    "PMC11127296",
+    2
+   ],
+   "crop": [
+    0,
+    0,
+    1,
+    0.3285
+   ],
+   "label": "Fig. 2A–B",
+   "changes": "dipotong ke panel CT (A dan B), diperkecil",
+   "caption_id": "CT sagital dan aksial (laki-laki 50 tahun, asimtomatik): trabekula vertikal menebal di korpus vertebra, tampak sebagai garis-garis vertikal (tanda corduroy) pada potongan sagital dan bintik-bintik (tanda polka-dot) pada potongan aksial."
+  }
+ ]
+}

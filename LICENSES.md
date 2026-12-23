@@ -81,6 +81,7 @@ source title with link, author(s), repository, licence with link, and changes ma
 
 - 2026-12-23: 23 images added (all CC BY) and 12 retired after owner approval; the table counts approved images only.
   Higher-resolution versions come from the same articles under the same licences.
+- 2026-12-23: one candidate added for vertebral haemangioma (CC BY 4.0, PMC11127296), status `candidate`, not counted above.
 - Only CC0, public domain, CC BY and CC BY-SA are accepted for images (no NC, no ND, no "free use" or
   "no known restrictions" statements, no figures reprinted from third parties inside an article).
 - Candidate images screened but not used (`candidates/`, `candidates_pmc/`, full-resolution originals in `hires/`)

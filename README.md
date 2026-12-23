@@ -277,7 +277,8 @@ vertebral haemangioma.
 Quality review 2026-12-23: the 66 images approved until then were looked at again. 14 were replaced by the same figure at higher
 resolution (taken from the article PDF), 6 lost a white frame, 23 new images were added and 12 weak ones retired
 (status `rejected`, not shown); the owner approved this on 2026-12-23. The list is `tools/image_review_2026_12.json`;
-`tools/refresh_images.py <that file> --approve` rebuilds the files and the registry.
+`tools/refresh_images.py <that file> --approve` rebuilds the files and the registry. One further candidate, not shown:
+a CT image for vertebral haemangioma (`tools/image_review_2026_12b.json`), which would be the first non-radiograph.
 
 The approved images (`web/img/`) and their registry (`data/images.json`) stay on `main` and are all the build needs.
 The image-search working folders (`candidates/`, `candidates_pmc/`, `hires/`, `pool_sizes/`) were moved off `main`

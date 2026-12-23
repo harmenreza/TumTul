@@ -1139,6 +1139,20 @@
     "changes": "diperkecil, bingkai putih dipotong",
     "status": "approved"
    }
+  ],
+  "vertebral_haemangioma": [
+   {
+    "file": "img/vertebral_haemangioma-1.jpg",
+    "caption_id": "CT sagital dan aksial (laki-laki 50 tahun, asimtomatik): trabekula vertikal menebal di korpus vertebra, tampak sebagai garis-garis vertikal (tanda corduroy) pada potongan sagital dan bintik-bintik (tanda polka-dot) pada potongan aksial.",
+    "source_title": "Vertebral hemangiomas: a review on diagnosis and management (Journal of Orthopaedic Surgery and Research, 2024), Fig. 2A–B",
+    "source_url": "https://doi.org/10.1186/s13018-024-04799-5",
+    "author": "Kato K, Teferi N, Challa M et al.",
+    "repository": "Journal of Orthopaedic Surgery and Research via PubMed Central (PMC11127296)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel CT (A dan B), diperkecil",
+    "status": "candidate"
+   }
   ]
  }
 }
