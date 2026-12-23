@@ -5,6 +5,36 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Changed (2026-12-23, night) — combined UI direction built into the prototype (display only; no KB, weight, scoring or schema change)
+The owner chose one UI direction on 2026-12-23: input from the 5 December mockup, live differential (concept B1) and the
+result as a film sheet (concept A2) from the 10 December canvas. "Bagaimana jika" (B2) follows later and is not built.
+- **Two steps instead of three:** *Fitur* and *Banding* (Sumbu A and Sumbu B now share one sheet). From 1024 px the
+  two stand side by side as before.
+- **Input:** the tile grid, the bottom-sheet pickers and the location sheet are replaced by one schematic film that
+  redraws from the entries, an editor for one feature at a time (feature buttons, value chips with the existing
+  pictograms, help text, "Keterangan tiap pilihan", "Berikutnya"), and the report sentence with one blank per feature.
+  A tap on the bone places the lesion and fills long bone, longitudinal and transverse position; a tap on the lesion,
+  the cortex or the outside of the cortex opens that part. Bones other than long bones get a plain section schema.
+  On a phone the film stays in view while the editor scrolls. Dependency and conflict rules are the same code as before;
+  a chip that would clear another entry says so before it is chosen.
+- **Live differential:** a film strip "Banding saat ini" under the form, recomputed after every entry: the last entry,
+  entities excluded or brought back by it, the change at rank 1, and the top rows marked "naik n / turun n / baru
+  masuk / kembali" against the ranking before that entry. Its head sticks above the bottom nav. It only compares two
+  outputs of the unchanged `rank()`.
+- **Result as a film sheet:** identity block (KB version, entity count, "bukan data pasien"), typed findings strip with
+  Salin, Sumbu A as a 0–9 scale with a wax-pencil tick (the coloured badge is gone; zones are named under the scale),
+  Sumbu B rows with a step wedge (one step = 3 points; larger only when the top score exceeds 24), tied entities held
+  by a bracket, behaviour as a neutral word. The sheet is dark in both themes; the lightbox frame follows the theme.
+- **Ranked rows shown: 7 (plus ties with the 7th, up to 10) instead of 5**, so the sheet and the live list show the
+  same entities. "Fitur yang paling mengubah peringkat" still looks at the first five, as before.
+- Fixed on the way: the empty practice panel was visible as an empty box on the assessment screen.
+- Fonts added: Barlow Semi Condensed and Courier Prime (SIL OFL 1.1; LICENSES §5).
+- Unchanged and re-tested: `score()`, `rank()`, `axisA()`, case code and `#TT1-…` address, ID / EN terms, practice
+  mode, comparison sheet, gallery, share sheet, theme switch.
+- Headless test (Chrome via Playwright; 360, 400, 820, 1280 and 1440 px; light and dark): 38 checks pass, no page
+  errors, no horizontal overflow. `validate_kb.py` OK, `score_smoke.py` 20/20.
+- **Not published:** the public prototype artifact stays at version 27 until the owner allows a republish.
+
 ### Added (2026-12-23, evening) — first image for clear cell chondrosarcoma (no KB, weight or schema change)
 - Wider search at the owner's request: about 150 PMC open-access articles screened by licence and figure caption.
   `clear_cell_chondrosarcoma-1`: shoulder radiograph and axial CT of a lytic, calcified lesion of the proximal humeral

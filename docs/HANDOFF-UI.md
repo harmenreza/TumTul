@@ -1,4 +1,4 @@
-# Serah terima sesi UI — 2026-11-19 (diperbarui 2026-12-12)
+# Serah terima sesi UI — 2026-11-19 (diperbarui 2026-12-23)
 
 Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `claude/README.md` dan `claude/CHANGELOG.md`.
 
@@ -7,7 +7,20 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
 - Prototipe TumTul: https://claude.ai/artifact/DsM6XAJos65GTAABAw79AX (versi 27, diterbitkan 2026-12-23). KB 0.6.4
   (hanya sumber; bobot, prior dan aturan sama dengan 0.6.0), skema data v1.2.0, 37 entitas. Untuk pekerjaan skor dan
   sumber, baca `docs/HANDOFF-SKORING.md`.
-- Tema "Negatoskop" (terang/gelap/sistem).
+- **Arah UI gabungan (pilihan pemilik 23 Des 2026) sudah dibangun di `web/template.html`**, belum diterbitkan ke
+  prototipe publik (masih versi 27; penerbitan ulang menunggu izin pemilik):
+  - dua langkah: **Fitur** dan **Banding** (Sumbu A dan B dalam satu lembar);
+  - input dari mockup 5 Des: gambar lesi skematis yang digambar ulang dari isian, penyunting satu fitur, dan kalimat
+    deskripsi dengan satu bagian kosong per fitur; tulang selain tulang panjang memakai potongan skematis;
+  - diagnosis banding langsung (B1): strip "Banding saat ini" di bawah formulir, dihitung ulang tiap satu fitur diisi,
+    dengan tanda naik / turun / baru masuk / kembali; di layar lebar menyatu dengan lembar Banding;
+  - hasil sebagai lembar film (A2): blok identitas, strip ketikan deskripsi temuan, Sumbu A sebagai skala 0–9 dengan
+    tanda pensil lilin, Sumbu B dengan tangga densitas (1 anak tangga = 3 poin) dan kurung untuk skor seri.
+  Dengan ini langkah no. 2 dan no. 3 di bawah selesai; tiga keputusan lembar film mengikuti kanvas A2: seluruh panel
+  gelap, strip absolut (1 anak tangga = 3 poin), tanpa takik dan tulisan tepi film.
+  Belum dibangun: B2 "bagaimana jika" (menyusul). Daftar Sumbu B kini menampilkan 7 baris (ditambah yang seri dengan
+  baris ke-7, paling banyak 10), bukan 5.
+- Tema "Negatoskop" (terang/gelap/sistem); permukaan film (gambar skematis, banding langsung, lembar film) selalu gelap.
 - Ditambahkan di versi 21–24 (2026-12-05, pull request #4, digabung ke `main` 2026-12-12; hanya tampilan, KB, bobot,
   skor dan skema tidak berubah):
   - versi 21: tata letak desktop dua kolom (≥ 1024 px), kode kasus dan tautan "Bagikan" (`#<kode>`), perbaikan baris
@@ -27,24 +40,21 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
   dan melintang) dan piktogram pada pilihan margin Lodwick, reaksi periosteal, matriks.
 - Mockup desain: https://claude.ai/artifact/TtqriTDXt8ourmMVCYXgFN.
 - Lembar tinjauan gambar: https://claude.ai/artifact/QJaFQ1VKudCtcoUHGa1Mi2.
-- Mockup layar isian dengan gambar tulang skematis (2026-12-05, eksplorasi saja): `design/mockup_input.html`,
-  https://claude.ai/artifact/6BeCGsQBrdJVTmWjVVa8NU. Belum diputuskan apakah dipakai.
+- Mockup layar isian dengan gambar tulang skematis (2026-12-05): `design/mockup_input.html`,
+  https://claude.ai/artifact/6BeCGsQBrdJVTmWjVVa8NU. Dipakai sebagai layar Fitur sejak 2026-12-23.
 - Enam konsep tampilan (A1, A2, B1–B4, 2026-12-10) di kanvas "TumTul UI concept explorations"
-  (https://claude.ai/artifact/U3p3ZUQuwc9dPekPtaKRN5), menunggu pilihan pemilik. Catatan: B3 tumpang tindih dengan
-  "Bandingkan entitas" yang sudah ada di versi 22, dan B4 mirip mode "Latihan" di versi 23.
+  (https://claude.ai/artifact/U3p3ZUQuwc9dPekPtaKRN5). Pemilik memilih A2 dan B1 (2026-12-23); B2 menyusul; B3 sudah
+  ada sebagai "Bandingkan entitas" (versi 22) dan B4 mirip mode "Latihan" (versi 23).
 
 ## Langkah berikutnya (urutan yang disepakati)
 
 1. ~~Ringkasan bergaya ekspertise (ide no. 5)~~ — **selesai 2026-11-19**: strip "Deskripsi temuan" (varian B, terlipat
    dua baris, dibuka dengan ketukan) di atas hasil Sumbu A dan B, dengan tombol Salin. Kamus frasa: `EK`, `EK_NEG`,
    `EK_AGE`, `EK_CLIN`; perangkai: `ekspertise()`; tampilan: `paintEksp()` di `web/template.html`.
-2. **Sumbu B sebagai lembar film** (ide no. 3): skor sebagai strip densitas (step-wedge), entitas seri diikat satu kurung.
-   **Mockup sudah dibuat 2026-11-19** di kanvas mockup (baris ketiga, artboard 8–11), memakai peringkat asli KB.
-   Prototipe belum diubah. Menunggu tiga keputusan pemilik: (a) varian A (panel ikut tema) atau B (seluruh panel
-   menjadi lembar film gelap, disarankan); (b) strip relatif terhadap skor teratas atau absolut (mis. 1 anak tangga =
-   3 poin); (c) takik dan tulisan tepi film di varian B dipertahankan atau dibuang.
-3. Sumbu A sebagai skala bertanda 0–9 (ide no. 4).
-4. Polesan: detail negatoskop, logo/ikon aplikasi, suara teks ruang baca (ide no. 6–8).
+2. ~~Sumbu B sebagai lembar film (ide no. 3)~~ — **selesai 2026-12-23** sebagai bagian arah UI gabungan (lihat di atas).
+3. ~~Sumbu A sebagai skala bertanda 0–9 (ide no. 4)~~ — **selesai 2026-12-23**.
+4. B2 "bagaimana jika" (menyusul, atas keputusan pemilik 2026-12-23).
+5. Polesan: detail negatoskop, logo/ikon aplikasi, suara teks ruang baca (ide no. 6–8).
 
 Semua langkah di atas hanya tampilan; skema data, bobot dan kode fitur tidak berubah.
 
@@ -101,9 +111,10 @@ Semua ini hanya tampilan; skema data, bobot dan kode fitur tidak berubah.
 - `tools/assemble_images.py` menulis status yang sama untuk semua rekaman; setelah menjalankannya, tandai kembali
   gambar yang sudah disetujui sebagai `approved`.
 - Uji tanpa kepala (Playwright, lebar 400 px, terang dan gelap) sebelum menerbitkan.
-- Kode UI terkait: `PICTO`, `pic()`, `choose()`, `mapHTML()`, `openMap()`, `openSheet()` di `web/template.html`.
+- Kode UI terkait di `web/template.html`: input `drawFilm()`, `geo()`, `paintInput()`, `goFeat()`, `choose()`,
+  `setVal()`, `PICTO`, `pic()`; banding langsung `track()`, `moveOf()`, `paintLive()`; lembar film `update()`,
+  `topOf()`, `paintEksp()`. `mapHTML()`, `openMap()` dan `openSheet()` sudah dihapus (digantikan gambar skematis).
 
 ## Kalimat pembuka yang disarankan untuk sesi baru
 
-> Lanjutkan TumTul dari `docs/HANDOFF-UI.md`. Untuk langkah no. 2 (Sumbu B sebagai lembar film) keputusan saya
-> atas mockup adalah: varian …, strip …, takik … .
+> Lanjutkan TumTul dari `docs/HANDOFF-UI.md`. Arah UI gabungan sudah dibangun; kerjakan: … (mis. B2 "bagaimana jika").

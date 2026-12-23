@@ -53,24 +53,60 @@ in the header (Sistem / Terang / Gelap; stored per device only).
 | `--sel`, `--link` (teal) | #2E5C63 | #7FB6BC | what the user entered and what is cited |
 | `--warn` / `--crit` | #8A5A12 / #8E2F22 | #D9A653 / #E8806A | Axis A scale, notices |
 
-Rules: no red/green on the ranked list (behaviour pills are neutral; the label carries the meaning);
-all text pairs ≥ 4.5:1. Fonts: Source Serif 4 (headings, entity names), IBM Plex Sans (UI),
-IBM Plex Mono (scores) — all SIL OFL 1.1; bundled in the Flutter app (see `LICENSES.md` §5).
+Rules: no red/green on the ranked list (behaviour is written as a neutral word; the label carries the meaning);
+all text pairs ≥ 4.5:1. Fonts: Source Serif 4 (headings, the sentence form), IBM Plex Sans (UI),
+IBM Plex Mono (version labels, film tags), and on the film surfaces Barlow Semi Condensed (film sheet, live list) and
+Courier Prime (typed findings strip) — all SIL OFL 1.1; bundled in the Flutter app (see `LICENSES.md` §5).
 The same tokens are to be mapped to a Flutter `ThemeData` light/dark pair.
 
-Original visual elements (since 2026-11-19): location is entered on a bone diagram (longitudinal section +
-cross-section) instead of two list pickers, and the options for margin, periosteal reaction and matrix carry
-schematic pictograms drawn for this project (radiograph convention: light = dense, dark = lucent). Defined in
-`web/template.html` (`PICTO`, `mapHTML`); to be redrawn as Flutter `CustomPainter`/SVG assets from the same paths.
+Film surfaces (since 2026-12-23) keep one fixed palette in both themes, because a radiograph is dark either way:
 
-Findings summary (since 2026-11-19): above the results of Sumbu A and Sumbu B a collapsible strip "Deskripsi temuan"
+| Token | Value | Role |
+|---|---|---|
+| `--film` / `--film-2` | #0A141C / #14222D | film base: schematic film, live list, film sheet |
+| `--film-ink` / `--film-soft` / `--film-muted` | #F1F5F7 / #DCE4E9 / #A9B7C1 | text on film |
+| `--film-line` / `--film-edge` | #2A3A46 / #5B6B77 | rules, empty wedge steps |
+| `--wax` | #F4C531 | wax-pencil marks the app makes: active part of the drawing, Sumbu A tick, movement in the ranking, links on film; never a filled button |
+| `--paper` / `--paper-ink` | #E9EFF3 / #10202B | the typed findings strip |
+| `--lightbox` | #DFE7EC (light) / #25333E (dark) | frame around a film |
+
+**Combined UI (since 2026-12-23, owner's choice of 2026-12-23).** The assessment has two steps, *Fitur* and *Banding*:
+
+- *Fitur* — input from the 5 December mockup (`design/mockup_input.html`): one schematic film that redraws from the
+  entries, an editor for one feature at a time (a row of feature buttons, then value chips with the pictograms), and the
+  report sentence with one blank per feature. A tap on the bone places the lesion (fills long bone, longitudinal and
+  transverse position at once); a tap on the lesion, the cortex beside it or the outside of the cortex opens that part
+  in the editor; a tap on a blank opens that feature. The whole-bone drawing exists for long bones only; any other bone
+  gets a plain section (cortex and medulla) on which everything else draws the same way. On a phone the film stays in
+  view while the editor scrolls. The drawing is a schema of the reader's own entries, never a patient image.
+- *Live differential* (concept B1) — under the form, a film strip "Banding saat ini" that is recomputed after every
+  entry: the last entry, which entities it excluded or brought back, what happened at rank 1, and the top rows with
+  "naik n / turun n / baru masuk / kembali" against the ranking before that entry. Its head sticks above the bottom
+  nav while the list is below the fold. From 1024 px the same line and marks sit on the film sheet instead.
+- *Banding* — the result as one film sheet (concept A2): identity block (KB version, "bukan data pasien"), the typed
+  findings strip with Salin, Sumbu A as a 0–9 scale with a wax-pencil tick, and Sumbu B as ranked rows with a step
+  wedge (one step = 3 points; a larger step only when the top score exceeds 24, stated in the section head), tied
+  entities held by one bracket, reasons with weights and sources under each row.
+
+All of it is display: `score()`, `rank()`, `axisA()`, the dependency and conflict rules, the case code, practice mode
+and the comparison sheet are unchanged, and nothing reads an image. The ranked list now shows the first 7 rows (plus
+ties with the 7th, up to 10) instead of 5, to match the live list. Code in `web/template.html`: `drawFilm()`, `geo()`,
+`paintInput()`, `goFeat()` (input); `track()`, `moveOf()`, `paintLive()` (live differential); `update()`, `topOf()`,
+`paintEksp()` (film sheet). Concept B2 ("bagaimana jika") is not built yet.
+
+Original visual elements (since 2026-11-19): the options for margin, periosteal reaction and matrix carry
+schematic pictograms drawn for this project (radiograph convention: light = dense, dark = lucent), defined in
+`web/template.html` (`PICTO`); to be redrawn as Flutter `CustomPainter`/SVG assets from the same paths. The location
+sheet of that date (longitudinal section + cross-section) was replaced on 2026-12-23 by the schematic film.
+
+Findings summary (since 2026-11-19; a typed strip on the film sheet since 2026-12-23): "Deskripsi temuan"
 assembles the filled features into one expertise-style description sentence, with a copy button. It only restates the
 user's entries (unfilled features are not mentioned), never names an entity or a behaviour, and reads no weights or
 scores. Phrase dictionary and assembler live in `web/template.html` (`EK*`, `ekspertise()`, `paintEksp()`) as display
 text outside the data schema; port them to Dart unchanged.
 
-Layout (since 2026-12-05): phone-first with the Fitur / Sumbu A / Sumbu B tabs; at 1024 px and wider the tabs give
-way to two columns (feature tiles left, findings sentence, Sumbu A and Sumbu B right) so results update beside the input.
+Layout (since 2026-12-05; two steps since 2026-12-23): phone-first with the Fitur / Banding tabs; at 1024 px and wider
+the tabs give way to two columns (input left, film sheet right) so results update beside the input.
 
 Case code (since 2026-12-05): "Bagikan" shows a short code of the current feature choices (`TT1-` + one character per
 feature in `data/features.json` order, `-` for an empty feature) that another reader pastes to open the same entries; when the page is served
@@ -80,7 +116,7 @@ only, never patient data. Any change to the order or number of features or value
 codes: bump the prefix (`TT2-`) when that happens.
 
 Term language (since 2026-12-05): an **ID / EN** switch in the header shows feature and value labels from
-`label_en` instead of `label_id` everywhere they appear (tiles, pickers, location map, Sumbu A, reasons, excluded
+`label_en` instead of `label_id` everywhere they appear (editor title and chips, Sumbu A, reasons, excluded
 lists, comparison, practice answer, notices). Help texts, definitions, pitfalls, weight notes, captions, the findings
 sentence and the UI wording stay Indonesian: they exist only in Indonesian and translating them would be new KB
 content. Stored per device like the theme (`tumtul-terms`). Code: `lab()`, `applyTerms()` in `web/template.html`.
@@ -139,7 +175,7 @@ tools/assemble_images.py      picks + Indonesian captions -> web/img/ + data/ima
 tools/refresh_images.py       applies an image-review file (tools/image_review_*.json): higher-resolution versions, new candidates
 tools/image_picks.json, tools/image_captions_id.json   selected images per entity and our own captions
 web/index.html                built, self-contained prototype (published as a Claude artifact)
-design/mockup_input_template.html, design/mockup_input.html   design mockup of a redrawn input screen (2026-12-05): schematic radiograph + report sentence as the form; not part of the prototype
+design/mockup_input_template.html, design/mockup_input.html   design mockup of a redrawn input screen (2026-12-05): schematic radiograph + report sentence as the form; built into the prototype on 2026-12-23, kept as the design record
 tools/build_mockup.py         builds the mockup (inlines feature labels and the report phrase dictionaries; reads only)
 tools/build_matrix.py         builds the scoring-matrix reference page web/matrix.html from web/matrix_template.html (reads the KB, changes nothing)
 web/matrix_template.html      scoring-matrix page (English labels, Negatoskop tokens); published as the artifact "TumTul scoring matrix"
@@ -233,6 +269,8 @@ KB 0.6.0 in numbers: 1584 weighted claims (192 at +3, 248 at +2, 382 at +1, 179 
 - [x] v0.6.3 UI: ties shown explicitly; sparse-input warning (< 6 features); impossible value pairs blocked
 - [x] v0.6.7 UI: "Negatoskop" colour theme, serif/sans/mono type system, light/dark/system switch
 - [x] Scoring reference views: flow diagram (Whiteboard) and full entity × feature-value matrix (2026-11-21)
+- [x] Combined UI direction chosen by the owner and built into the prototype (2026-12-23): schematic-film input,
+      live differential, result as a film sheet; "bagaimana jika" (B2) to follow
 - [ ] Share prototype with colleagues as an educational tool, without accuracy claims; collect feedback
 - [x] Practice-case reading form (digital, same codes as the app, reader blinding, export) — `docs/FORMULIR-KASUS-PRAKTIK.md`
 - [x] Research proposal for the practice-case validation drafted (two stages: diagnostic accuracy on 200 cases,
