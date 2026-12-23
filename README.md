@@ -279,7 +279,8 @@ Quality review 2026-12-23: the 66 images approved until then were looked at agai
 resolution (taken from the article PDF), 6 lost a white frame, 23 new images were added and 12 weak ones retired
 (status `rejected`, not shown); the owner approved this on 2026-12-23. The list is `tools/image_review_2026_12.json`;
 `tools/refresh_images.py <that file> --approve` rebuilds the files and the registry. The CT image for vertebral
-haemangioma comes from `tools/image_review_2026_12b.json`.
+haemangioma comes from `tools/image_review_2026_12b.json`. A candidate for clear cell chondrosarcoma, not shown, is in
+`tools/image_review_2026_12c.json`.
 
 The approved images (`web/img/`) and their registry (`data/images.json`) stay on `main` and are all the build needs.
 The image-search working folders (`candidates/`, `candidates_pmc/`, `hires/`, `pool_sizes/`) were moved off `main`

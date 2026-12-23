@@ -274,6 +274,20 @@
     "status": "approved"
    }
   ],
+  "clear_cell_chondrosarcoma": [
+   {
+    "file": "img/clear_cell_chondrosarcoma-1.jpg",
+    "caption_id": "Bahu kanan, radiograf AP dan CT aksial (laki-laki 43 tahun): lesi litik di epifisis humerus proksimal dengan kalsifikasi intralesi, korteks menipis tanpa destruksi; CT memperlihatkan kalsifikasi matriks seperti popcorn.",
+    "source_title": "Multiple or metastatic clear cell chondrosarcoma: a case report (Clinical Sarcoma Research, 2014), Fig. 1a–b",
+    "source_url": "https://doi.org/10.1186/2045-3329-4-12",
+    "author": "Manfrini M, Fiscina S, Righi A et al.",
+    "repository": "Clinical Sarcoma Research via PubMed Central (PMC4186744)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf dan CT (a dan b), diperkecil",
+    "status": "candidate"
+   }
+  ],
   "desmoplastic_fibroma": [
    {
     "file": "img/desmoplastic_fibroma-1.jpg",
