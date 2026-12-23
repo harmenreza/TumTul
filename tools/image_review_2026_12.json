@@ -1,0 +1,49 @@
+{
+ "_note": "Image quality review 2026-12-23. 'upgrade': same figure as already approved, taken from the article PDF in the PMC Open Access bucket, where it is embedded at higher resolution. 'trim': white frame removed from the existing file. 'add': new candidate, not shown until the owner approves. 'retire': shown until the owner approves its replacement. pdf = [PMCID, index of the image as numbered by pdfimages]; crop = [x0, y0, x1, y1] as fractions.",
+ "upgrade": {
+  "adamantinoma_ofd_spectrum-2": {"pdf": ["PMC6011161", 0]},
+  "aneurysmal_bone_cyst-3": {"pdf": ["PMC9360065", 6]},
+  "bpop_nora_lesion-1": {"pdf": ["PMC10784761", 5]},
+  "chondromyxoid_fibroma-1": {"pdf": ["PMC2983082", 0]},
+  "chordoma-1": {"pdf": ["PMC10233321", 2]},
+  "chordoma-2": {"pdf": ["PMC10217758", 26]},
+  "fibrous_dysplasia-1": {"pdf": ["PMC11009832", 2]},
+  "fibrous_dysplasia-3": {"pdf": ["PMC3529877", 0], "caption_id": "Toraks lateral: lesi intrameduler ekspansil berlobulasi di iga dengan bagian tengah ground-glass dan korteks menipis."},
+  "intraosseous_ganglion_geode-3": {"pdf": ["PMC11008917", 2]},
+  "langerhans_cell_histiocytosis-2": {"pdf": ["PMC6702438", 4]},
+  "osteoid_osteoma-1": {"pdf": ["PMC2747406", 7], "aspect": 0.6907},
+  "osteomyelitis-2": {"pdf": ["PMC6032807", 27]},
+  "osteosarcoma_parosteal-1": {"pdf": ["PMC3850780", 8]},
+  "primary_bone_lymphoma-2": {"pdf": ["PMC8415166", 0]}
+ },
+ "trim": ["adamantinoma_ofd_spectrum-1", "bone_infarct-2", "chondrosarcoma_central-1", "intraosseous_ganglion_geode-2", "osteosarcoma_parosteal-2", "stress_fracture-2"],
+ "captions": {
+  "osteosarcoma_conventional-1": "Tungkai bawah lateral: lesi campuran litik-sklerotik di diafisis proksimal tibia dengan matriks osteoid dan massa jaringan lunak terosifikasi di posterior."
+ },
+ "retire": ["aneurysmal_bone_cyst-1", "aneurysmal_bone_cyst-2", "chondroblastoma-1", "ewing_sarcoma-1", "fibrous_dysplasia-3", "giant_cell_tumour_of_bone-1", "giant_cell_tumour_of_bone-2", "langerhans_cell_histiocytosis-1", "osteoblastoma-1", "osteosarcoma_conventional-2", "osteosarcoma_telangiectatic-1", "skeletal_tuberculosis-1"],
+ "add": [
+  {"file": "aneurysmal_bone_cyst-4", "pdf": ["PMC9360065", 11], "crop": [0, 0, 0.301, 1], "label": "Fig. 12a", "caption_id": "Tibia proksimal lateral (laki-laki 16 tahun): lesi litik eksentrik, berbatas tegas, ekspansil di metafisis dengan cangkang kalsifikasi tipis di tepi (panah)."},
+  {"file": "aneurysmal_bone_cyst-5", "pdf": ["PMC9360065", 2], "crop": [0, 0, 0.169, 1], "label": "Fig. 3a", "caption_id": "Tibia proksimal AP (perempuan 10 tahun): lesi litik eksentrik, berbatas tegas, ekspansil di metadiafisis dekat fisis (bintang)."},
+  {"file": "chondroblastoma-2", "pdf": ["PMC11978305", 2], "crop": [0.03, 0, 0.555, 1], "label": "Figure 3A", "caption_id": "Lutut kanan AP (laki-laki 16 tahun): lesi litik bulat eksentrik di epifisis femur distal, tanpa kalsifikasi atau halo sklerotik; fisis sudah menutup."},
+  {"file": "desmoplastic_fibroma-1", "pdf": ["PMC4114711", 0], "crop": [0.004, 0.01, 0.585, 0.985], "label": "Figure 1A and B", "caption_id": "Femur distal AP dan lateral: lesi osteolitik eksentrik di kondilus medial tanpa reaksi periosteal."},
+  {"file": "ewing_sarcoma-2", "pdf": ["PMC13369217", 0], "label": "Fig. 1", "caption_id": "Femur kiri AP dan lateral (laki-laki 17 tahun): lesi litik permeatif di diafisis (panah) dengan reaksi periosteal onion-peel (kepala panah), segitiga Codman (panah lengkung) dan massa jaringan lunak (*)."},
+  {"file": "ewing_sarcoma-3", "pdf": ["PMC13369217", 2], "label": "Fig. 3A and B", "caption_id": "Femur distal kiri AP dan lateral (perempuan 15 tahun): lesi campuran sklerotik-lusen yang samar (panah) dengan segitiga Codman di medial (panah lengkung) dan reaksi periosteal sunburst di anterior (kepala panah)."},
+  {"file": "fibrous_dysplasia-4", "pdf": ["PMC11852380", 6], "label": "Figure 1D", "caption_id": "Femur proksimal AP: lesi lusen intrameduler panjang berbatas tegas dengan tepi sklerotik di kolum hingga diafisis (panah)."},
+  {"file": "giant_cell_tumour_of_bone-3", "pdf": ["PMC5598212", 6], "crop": [0, 0, 0.625, 1], "label": "Figure 5A and B", "caption_id": "Pergelangan tangan kanan AP dan lateral (laki-laki 43 tahun): lesi litik ekspansil di radius distal hingga subkondral dengan korteks menipis."},
+  {"file": "giant_cell_tumour_of_bone-4", "pdf": ["PMC5598212", 5], "crop": [0, 0, 0.487, 1], "label": "Figure 4A", "caption_id": "Lutut kiri AP (laki-laki 46 tahun): lesi litik ekspansil di kondilus medial femur hingga subkondral."},
+  {"file": "giant_cell_tumour_of_bone-5", "pdf": ["PMC4057823", 0], "crop": [0, 0, 0.498, 0.197], "label": "Figure 1A and B", "caption_id": "Lutut kiri AP dan lateral: lesi osteolitik soap-bubble dengan korteks menipis di epifisis tibia proksimal; lesi kecil lain di femur distal (panah)."},
+  {"file": "langerhans_cell_histiocytosis-3", "pdf": ["PMC5429252", 25], "crop": [0, 0, 0.537, 1], "label": "Fig. 3a", "caption_id": "Lumbal lateral (perempuan 6 tahun): kolaps korpus vertebra L2 (vertebra plana) dengan diskus yang tetap terjaga."},
+  {"file": "langerhans_cell_histiocytosis-4", "pdf": ["PMC5429252", 26], "crop": [0, 0, 0.365, 1], "label": "Fig. 4a", "caption_id": "Panggul kiri AP (laki-laki 6 tahun): lesi osteolitik di ramus iskium kiri."},
+  {"file": "osteoblastoma-2", "pdf": ["PMC8540995", 5], "crop": [0, 0, 1, 0.575], "label": "Figure 1A", "caption_id": "Siku AP dan lateral (laki-laki 22 tahun): lesi litik bulat berbatas tegas di humerus distal (panah)."},
+  {"file": "osteoblastoma-3", "pdf": ["PMC8540995", 8], "crop": [0.49, 0, 1, 0.645], "label": "Figure 4, upper right panel", "caption_id": "Panggul kanan AP: lesi osteolitik cukup berbatas tegas di trokanter mayor (panah)."},
+  {"file": "osteoid_osteoma-2", "fig": ["PMC3522328", 3], "label": "Figure 3", "caption_id": "Tibia (A, 14 tahun) dan femur proksimal (B, perempuan 18 tahun): nidus terkalsifikasi dikelilingi sklerosis reaktif dan penebalan korteks."},
+  {"file": "osteosarcoma_conventional-3", "pdf": ["PMC11852380", 0], "crop": [0, 0, 1, 0.98], "label": "Figure 1A", "caption_id": "Tibia (foto detail): osteosarkoma sklerotik dengan reaksi periosteal sunburst yang meluas ke jaringan lunak (panah)."},
+  {"file": "osteosarcoma_conventional-4", "pdf": ["PMC11852380", 133], "label": "Figure 17A", "caption_id": "Femur distal kanan AP: osteosarkoma osteoblastik di metafisis dengan matriks osteoid dan reaksi periosteal sunburst."},
+  {"file": "osteosarcoma_periosteal-1", "pdf": ["PMC4474449", 1], "label": "Fig. 1", "caption_id": "Tibia AP dan lateral: korteks diafisis menebal dengan reaksi periosteal tegak lurus yang meluas ke jaringan lunak di sisi anteromedial."},
+  {"file": "osteosarcoma_periosteal-2", "pdf": ["PMC6351107", 2], "crop": [0.002, 0.095, 0.458, 1], "label": "Figure 1A", "caption_id": "Tungkai bawah AP dan lateral sebelum kemoterapi: penebalan korteks tibia yang tererosi oleh massa permukaan berbasis lebar (panah)."},
+  {"file": "osteosarcoma_telangiectatic-2", "pdf": ["PMC9360065", 9], "crop": [0, 0, 0.23, 1], "label": "Fig. 10a", "caption_id": "Femur distal AP (laki-laki 17 tahun): lesi litik eksentrik geografik tanpa tepi sklerotik (bintang) dengan destruksi korteks, segitiga Codman (panah lengkung) dan massa jaringan lunak (panah putih)."},
+  {"file": "periosteal_chondroma-1", "pdf": ["PMC6159157", 0], "label": "Figure 1", "caption_id": "Humerus proksimal kiri AP (laki-laki 18 tahun): lekukan (saucerization) korteks di metafisis proksimal (panah)."},
+  {"file": "skeletal_tuberculosis-2", "pdf": ["PMC10421797", 27], "label": "Fig. 27", "caption_id": "Vertebra torakal AP dan lateral (laki-laki 3 tahun): massa jaringan lunak paravertebra T8-T11 dan kifosis akibat kolaps korpus T10 (panah)."},
+  {"file": "skeletal_tuberculosis-3", "pdf": ["PMC10421797", 35], "label": "Fig. 35", "caption_id": "Bahu kiri AP (perempuan 4 tahun): triad Phemister, yaitu osteoporosis juksta-artikular, erosi tulang perifer dan celah sendi menyempit, khas artritis tuberkulosa."}
+ ]
+}

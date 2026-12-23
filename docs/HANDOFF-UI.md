@@ -17,9 +17,9 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
   - versi 23: mode "Latihan" (gambar contoh dengan entitas disembunyikan, tanpa penilaian per fitur);
   - versi 24: sakelar istilah ID / EN untuk label fitur dan nilai.
   Rincian dan hasil uji ada di `CHANGELOG.md`.
-- Galeri contoh gambar di Sumbu B: 66 gambar disetujui untuk 32 entitas (`data/images.json` v0.3.1).
-  Belum ada gambar: kondrosarkoma sel jernih, kondroma periosteal, hemangioma vertebra, fibroma desmoplastik,
-  osteosarkoma periosteal.
+- Galeri contoh gambar di Sumbu B: 77 gambar disetujui untuk 35 entitas (`data/images.json` v0.4.0), setelah tinjauan
+  kualitas 23 Des 2026 (`tools/image_review_2026_12.json`). Prototipe publik versi 24 masih memuat 66 gambar lama.
+  Belum ada gambar: kondrosarkoma sel jernih dan hemangioma vertebra.
 - Ringkasan "Deskripsi temuan" bergaya ekspertise sudah diterapkan (2026-11-19).
 - Elemen visual orisinal yang sudah diterapkan (2026-11-19): lembar "Lokasi lesi" (diagram tulang potongan memanjang
   dan melintang) dan piktogram pada pilihan margin Lodwick, reaksi periosteal, matriks.
@@ -67,8 +67,8 @@ Semua ini hanya tampilan; skema data, bobot dan kode fitur tidak berubah.
 ## Keputusan pemilik yang masih terbuka
 
 - Piktogram: pemilik diminta menilai Codman, cangkang, dan beda IC dengan II; gambar ulang bila kurang tepat.
-- Lima entitas tanpa gambar: (a) pemilik mengirim tautan kasus tipikal, atau (b) mengizinkan gambar Radiopaedia
-  CC BY-NC-SA untuk lima entitas itu (aplikasi harus tetap gratis dan tanpa iklan). Aturan gambar saat ini hanya
+- Dua entitas tanpa gambar (kondrosarkoma sel jernih, hemangioma vertebra): (a) pemilik mengirim tautan kasus tipikal, atau (b) mengizinkan gambar Radiopaedia
+  CC BY-NC-SA untuk dua entitas itu (aplikasi harus tetap gratis dan tanpa iklan). Aturan gambar saat ini hanya
   menerima CC0, domain publik, CC BY, CC BY-SA.
 
 ## Aturan tetap

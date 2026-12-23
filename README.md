@@ -89,7 +89,7 @@ Practice mode (since 2026-12-05): "Latihan" in the bottom nav shows one approved
 with its entity, caption and file title hidden (author, repository and licence stay visible under the image). The
 reader fills in the features as usual and opens the answer: entity, caption, full attribution, and where the reader's
 own entries rank that entity (or which entry excludes it), with the entries that lowered its score and a shortcut to
-compare it with the top-ranked entity. Images are drawn without repeats until all 66 have been shown. The images have
+compare it with the top-ranked entity. Images are drawn without repeats until all 77 have been shown. The images have
 no coded reference reading, so the reading is not graded; the session tally (opened / rank 1 / top 3 / excluded) lives
 only in the page and is not an accuracy measure. Owner decisions (2026-12-05): file title and source link stay
 hidden until the answer; no per-feature grading; no extra image button inside the picker. Entries made before practice are restored on exit. Code: `prac*`
@@ -136,6 +136,7 @@ tools/fetch_commons.py, tools/fetch_pmc.py   candidate fetchers (run as GitHub A
                               branch arsip/gambar-kandidat since 2026-12-13; run the fetch workflows from that branch, never main
 tools/fetch_hires.py          fetches full-resolution originals of the picked images (GitHub Action)
 tools/assemble_images.py      picks + Indonesian captions -> web/img/ + data/images.json (crop, resize, attribution)
+tools/refresh_images.py       applies an image-review file (tools/image_review_*.json): higher-resolution versions, new candidates
 tools/image_picks.json, tools/image_captions_id.json   selected images per entity and our own captions
 web/index.html                built, self-contained prototype (published as a Claude artifact)
 design/mockup_input_template.html, design/mockup_input.html   design mockup of a redrawn input screen (2026-12-05): schematic radiograph + report sentence as the form; not part of the prototype
@@ -270,8 +271,13 @@ Button "Lihat contoh gambar" on each ranked entity opens up to three typical rad
 and full attribution. Selection rules (owner): pre-treatment radiographs only; most typical case only (no source
 that calls the case atypical, unusual, rare-site, aggressive, mimic or misdiagnosed); longest side ≥ 500 px after
 cropping; licence CC0 / public domain / CC BY / CC BY-SA only. Every image is approved by the owner before it is
-shown. Status 2026-11-17: 66 approved images for 32 of 37 entities; none yet for clear cell chondrosarcoma,
-periosteal chondroma, vertebral haemangioma, desmoplastic fibroma and periosteal osteosarcoma.
+shown. Status 2026-12-23: 77 approved images for 35 of 37 entities; none yet for clear cell chondrosarcoma and
+vertebral haemangioma.
+
+Quality review 2026-12-23: the 66 images approved until then were looked at again. 14 were replaced by the same figure at higher
+resolution (taken from the article PDF), 6 lost a white frame, 23 new images were added and 12 weak ones retired
+(status `rejected`, not shown); the owner approved this on 2026-12-23. The list is `tools/image_review_2026_12.json`;
+`tools/refresh_images.py <that file> --approve` rebuilds the files and the registry.
 
 The approved images (`web/img/`) and their registry (`data/images.json`) stay on `main` and are all the build needs.
 The image-search working folders (`candidates/`, `candidates_pmc/`, `hires/`, `pool_sizes/`) were moved off `main`
