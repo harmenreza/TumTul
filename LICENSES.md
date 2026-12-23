@@ -56,14 +56,17 @@ URL and "CC BY-NC-SA 3.0".
 
 | Font | Use | Licence | Copyright |
 |---|---|---|---|
-| Source Serif 4 | App title, headings, entity names | SIL Open Font License 1.1 | © Adobe |
+| Source Serif 4 | App title, headings, the report sentence on the input screen | SIL Open Font License 1.1 | © Adobe |
 | IBM Plex Sans | UI text | SIL Open Font License 1.1 | © IBM Corp. |
-| IBM Plex Mono | Scores, ranks, version labels | SIL Open Font License 1.1 | © IBM Corp. |
+| IBM Plex Mono | Version labels, film tags | SIL Open Font License 1.1 | © IBM Corp. |
+| Barlow Semi Condensed | Film sheet and live list (since 2026-12-23): entity names, scores, ranks | SIL Open Font License 1.1 | © The Barlow Project Authors |
+| Courier Prime | Typed findings strip on the film sheet (since 2026-12-23) | SIL Open Font License 1.1 | © The Courier Prime Project Authors |
 
 - OFL 1.1 permits use, bundling and redistribution with software, including commercial software,
   provided the font files keep their copyright notice and licence text and are not sold on their own.
 - Web prototype: fonts are loaded from Google Fonts (hosting constraint of the published artifact);
-  if they fail to load, system serif/sans/mono fallbacks are used and nothing breaks.
+  if they fail to load, system serif/sans/mono fallbacks are used and nothing breaks (Barlow Semi Condensed falls
+  back to IBM Plex Sans, Courier Prime to IBM Plex Mono).
 - Flutter app: the font files are to be **bundled in the APK** (offline use) together with each
   font's `OFL.txt`, and listed on the in-app licences screen (Flutter `LicenseRegistry`).
 

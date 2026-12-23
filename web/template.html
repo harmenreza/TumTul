@@ -4,12 +4,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>TumTul</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Barlow+Semi+Condensed:wght@400;500;600&family=Courier+Prime&display=swap">
 <script>/* Theme preference (Sistem / Terang / Gelap) is a per-device display setting only; no patient data. */
 try { const t = localStorage.getItem('tumtul-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <style>
-/* Layout: phone-first single column. Bottom nav (Penilaian · Sumber · Tentang); inside Penilaian a top segmented control
-   (Fitur · Sumbu A · Sumbu B). Features are a grid of large square tiles that open a bottom-sheet picker. */
+/* Layout: phone-first single column. Bottom nav (Penilaian · Latihan · Sumber · Tentang); inside Penilaian a top segmented
+   control (Fitur · Banding). Fitur = schematic film + one-feature editor + report sentence, with the live differential
+   under it; Banding = the film sheet (Sumbu A and Sumbu B). From 1024 px both stand side by side. */
 :root {
   /* Theme "Negatoskop": warm film-viewer light / PACS reading-room dark.
      Rust accent = what the app computes (rank, score, active tab). Teal = what the user entered and what is cited. */
@@ -54,7 +55,7 @@ p { margin: 0; } button { font: inherit; color: inherit; }
 .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
 .eyebrow { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
 .wrap { max-width: 980px; margin: 0 auto; }
-:where(button, [role="tab"], .tile, .opt):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+:where(button, [role="tab"]):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* header */
 header.top { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-block: 14px 8px; }
@@ -71,59 +72,100 @@ h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font
 .notice { margin-block: 6px 12px; padding: 8px 12px; border-left: 3px solid var(--warn); background: var(--surface); border-radius: 0 6px 6px 0; font-size: .84rem; color: var(--muted); }
 .notice strong { color: var(--fg); }
 
-/* segmented control (Fitur / Sumbu A / Sumbu B) */
+/* segmented control (Fitur / Banding) */
 .seg { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 6px 10px; }
-.seg [role="tablist"] { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 4px; }
-.seg [role="tab"] { border: 0; background: none; border-radius: 7px; padding: 9px 6px; color: var(--muted); font-weight: 500; font-size: .9rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; }
+.seg [role="tablist"] { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 4px; }
+.seg [role="tab"] { border: 0; background: none; border-radius: 7px; padding: 9px 6px; color: var(--muted); font-weight: 500; font-size: .9rem; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; }
 .seg [role="tab"][aria-selected="true"] { background: var(--accent); color: var(--accent-fg); }
 .seg .count { font-size: .72rem; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); color: var(--fg); }
 .seg [aria-selected="true"] .count { background: rgba(255,255,255,.25); color: inherit; }
 
-/* feature tiles */
 .tools { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
 .tools .hint { font-size: .84rem; color: var(--muted); flex: 1 1 200px; }
 .btn { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 7px 12px; cursor: pointer; font-size: .86rem; }
-.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-@media (min-width: 560px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 820px) { .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.tile { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; min-height: 128px; width: 100%; text-align: left;
-  background: var(--surface); border: 2px solid var(--line); border-radius: 14px; padding: 12px; cursor: pointer; min-width: 0; }
-.tile:active { transform: scale(.985); }
-.tile .ico { width: 30px; height: 30px; color: var(--sel); flex: none; }
-.tile .ico svg { width: 100%; height: 100%; display: block; }
-.tile .ttl { font-weight: 600; font-size: .9rem; line-height: 1.25; }
-.tile .val { margin-top: auto; font-size: .82rem; color: var(--muted); line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.tile .opt-tag { position: absolute; top: 10px; right: 10px; font-size: .66rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
-.tile.filled { border-color: var(--sel); background: var(--sel-bg); }
-.tile.disabled { opacity: .55; border-style: dashed; cursor: not-allowed; }
-.tile.disabled .val { font-style: italic; }
-.tile.filled .val { color: var(--fg); font-weight: 500; }
-.tile.filled .check { position: absolute; top: 10px; right: 10px; width: 20px; height: 20px; border-radius: 50%; background: var(--sel); color: var(--sel-fg); display: grid; place-items: center; }
-.tile .check { display: none; } .tile.filled .check { display: grid; } .tile.filled .opt-tag { display: none; }
-.tile .check svg { width: 12px; height: 12px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-/* ringkasan bergaya ekspertise: fitur yang diisi dirangkai menjadi satu kalimat deskripsi (teal = isian pengguna) */
-.eksp { margin-bottom: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
-.eksp[hidden] { display: none; }
-.eksp-head { width: 100%; min-height: 44px; text-align: left; background: none; border: 0; border-radius: 12px; padding: 10px 12px 10px 14px; cursor: pointer; display: flex; align-items: center; gap: 10px; }
-.eksp-head .tx { flex: 1; min-width: 0; display: grid; gap: 4px; }
-.eksp-head .chev { flex: none; width: 20px; height: 20px; color: var(--muted); transition: transform .15s; }
-.eksp-head[aria-expanded="true"] .chev { transform: rotate(180deg); }
-@media (prefers-reduced-motion: reduce) { .eksp-head .chev { transition: none; } }
-.eksp-clamp { font-family: var(--font-display); font-weight: 500; font-size: .98rem; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.eksp-body { padding: 0 14px 14px; display: grid; gap: 10px; }
-.eksp-body[hidden] { display: none; }
-.eksp-ctx { font-family: var(--font-mono); font-size: .78rem; line-height: 1.5; display: flex; flex-wrap: wrap; gap: 2px 14px; }
-.eksp-ctx .k { color: var(--muted); }
-.eksp-sent { font-family: var(--font-display); font-weight: 500; font-size: 1.04rem; line-height: 1.6; overflow-wrap: anywhere; }
-.eksp-sent .ph { text-decoration: underline dotted var(--sel); text-decoration-thickness: 1.5px; text-underline-offset: 4px; cursor: pointer; border-radius: 3px; }
-.eksp-sent .ph:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.eksp-miss { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding-top: 10px; border-top: 1px dashed var(--line); font-size: .8rem; color: var(--muted); }
-.eksp-miss button { min-height: 30px; padding: 0 10px; border: 1px dashed var(--muted); border-radius: 999px; background: none; color: var(--muted); font-size: .8rem; cursor: pointer; }
-.eksp-foot { display: flex; align-items: center; gap: 10px; }
-.eksp-foot .note { flex: 1; min-width: 0; font-size: .8rem; line-height: 1.4; color: var(--muted); }
-.eksp-copy { flex: none; min-height: 44px; display: inline-flex; align-items: center; gap: 6px; }
-.eksp-copy svg { width: 16px; height: 16px; }
+/* Film surfaces. A radiograph is dark in both themes, so the schematic film (input), the live list and the film sheet
+   (result) share one fixed palette: blue-black film base, cool white ink, and wax-pencil yellow for the marks the app
+   makes (active part of the drawing, Sumbu A tick, movement in the ranking). The lightbox frame follows the theme. */
+:root { --film: #0a141c; --film-2: #14222d; --film-ink: #f1f5f7; --film-soft: #dce4e9; --film-muted: #a9b7c1; --film-line: #2a3a46; --film-edge: #5b6b77;
+  --wax: #f4c531; --paper: #e9eff3; --paper-ink: #10202b; --lightbox: #dfe7ec;
+  --font-film: "Barlow Semi Condensed", "IBM Plex Sans", system-ui, sans-serif; --font-type: "Courier Prime", "IBM Plex Mono", ui-monospace, monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --lightbox: #25333e; } }
+:root[data-theme="dark"] { --lightbox: #25333e; }
+.onfilm { --fg: var(--film-ink); --muted: var(--film-muted); --line: var(--film-line); --surface: var(--film); --surface-2: var(--film-2); --link: var(--wax); --sel: var(--wax);
+  --accent: var(--wax); --warn: var(--wax); --pos: var(--film-ink); --neg: #f0a37c; color-scheme: dark; background: var(--film); color: var(--film-ink); }
+
+/* input: the schematic film is the form (from design/mockup_input.html, 2026-12-05) */
+.inp { display: grid; gap: 12px; }
+.inp-side { display: grid; gap: 12px; min-width: 0; }
+/* On a phone the film stays in view under the step tabs while the editor and the sentence scroll beneath it. */
+.filmcol { min-width: 0; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 64px); z-index: 3; }
+@media (max-height: 599.98px) { .filmcol { position: static; } }
+.film { position: relative; border: 6px solid var(--lightbox); border-radius: 12px; padding: 4px; display: grid; place-items: center; }
+.film svg { display: block; width: 100%; height: auto; max-height: 34vh; border-radius: 4px; cursor: crosshair; touch-action: manipulation; }
+.film .tag { position: absolute; top: 8px; font: 500 .66rem/1 var(--font-mono); color: var(--film-soft); background: rgba(0,0,0,.6); padding: 4px 6px; border-radius: 4px; pointer-events: none; }
+.film .tag.l { left: 8px; } .film .tag.r { right: 8px; }
+.film-hint { font-size: .84rem; color: var(--muted); margin: 0 2px; }
+.editor { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; display: grid; gap: 10px; min-width: 0; }
+.ftabs { display: flex; gap: 6px; overflow-x: auto; padding: 2px 2px 6px; scrollbar-width: thin; }
+.ftabs button { position: relative; flex: none; border: 1px solid var(--line); background: none; border-radius: 999px; padding: 8px 12px; cursor: pointer; font-size: .86rem; color: var(--muted); min-height: 44px; display: inline-flex; align-items: center; gap: 6px; }
+.ftabs button i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
+.ftabs button.filled i { background: var(--sel); }
+.ftabs button.off { border-style: dashed; }
+.ftabs button[aria-selected="true"] { border-color: var(--sel); color: var(--fg); background: var(--sel-bg); font-weight: 500; }
+.ed-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.ed-head h2 { font-size: 1.05rem; }
+.ed-head .opt-tag { font-size: .66rem; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips button { border: 1.5px solid var(--line); background: var(--surface-2); border-radius: 10px; padding: 7px 12px; cursor: pointer; font-size: .92rem; line-height: 1.25; text-align: left; min-height: 44px; display: inline-flex; align-items: center; gap: 10px; max-width: 100%; }
+.chips button[aria-checked="true"] { border-color: var(--sel); background: var(--sel-bg); font-weight: 500; }
+.chips button.clear { border-style: dashed; background: none; color: var(--muted); }
+.chips button:disabled { opacity: .5; cursor: not-allowed; }
+.chips .pic { flex: none; width: 36px; height: 36px; border-radius: 6px; overflow: hidden; display: block; }
+.chips .pic svg { width: 100%; height: 100%; display: block; }
+.chips .tx { display: grid; gap: 1px; min-width: 0; }
+.chips .cf { font-size: .74rem; font-weight: 400; color: var(--warn); }
+.ed-help { font-size: .86rem; color: var(--muted); min-height: 1.3em; }
+.ed-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ed-foot .btn { min-height: 40px; }
+details.ed-all { flex: 1 1 100%; border-top: 1px dashed var(--line); padding-top: 8px; }
+details.ed-all summary { cursor: pointer; color: var(--muted); font-size: .86rem; min-height: 28px; }
+details.ed-all dl { margin: 6px 0 0; display: grid; gap: 6px; font-size: .84rem; }
+details.ed-all dt { font-weight: 500; } details.ed-all dd { margin: 0; color: var(--muted); }
+.editor .notice { margin: 0; }
+.report { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.report .lbl { font-size: .82rem; color: var(--muted); display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.sent { font: 500 1.06rem/2.05 var(--font-display); margin: 4px 0 0; overflow-wrap: anywhere; }
+.sent .sl { padding: 2px 3px; cursor: pointer; border-radius: 5px 5px 0 0; border-bottom: 1.5px solid var(--sel); color: var(--sel); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.sent .sl.blank { border-bottom: 1.5px dashed var(--muted); color: var(--muted); font: 400 .86rem/1.4 var(--font-body); padding: 3px 8px; }
+.sent .sl.on { background: var(--sel-bg); }
+.sent .sl:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (min-width: 720px) and (max-width: 1023.98px) {
+  .inp { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; }
+  .filmcol { top: calc(env(safe-area-inset-top, 0px) + 64px); } .film svg { max-height: 62vh; }
+}
+
+/* live differential (B1): what the last entry did to the ranking, and the top seven right now.
+   The head sticks above the bottom nav while the list itself is still below the fold. */
+.live-head { position: sticky; bottom: calc(var(--nav-h) + env(safe-area-inset-bottom, 0px) + 8px); z-index: 4; margin-top: 12px; width: 100%; text-align: left; border: 0;
+  border-radius: 10px 10px 0 0; padding: 10px 14px; cursor: pointer; display: grid; gap: 4px; font-family: var(--font-film); box-shadow: 0 -6px 18px rgba(0,0,0,.28); }
+.live-head .t { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.live-head .h { font-size: 15px; font-weight: 600; letter-spacing: .03em; }
+.live-head .c { font-size: 13px; color: var(--film-muted); font-variant-numeric: tabular-nums; }
+.live-head .fx { font-size: 15px; line-height: 1.3; color: var(--film-soft); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.live-head .fx b { font-weight: 600; color: var(--film-ink); border-bottom: 2px solid var(--wax); }
+.live-rows { border-radius: 0 0 10px 10px; padding: 0 14px 12px; font-family: var(--font-film); }
+.live-rows[hidden] { display: none; }
+.live-row { width: 100%; display: grid; grid-template-columns: 20px minmax(0, 1fr) auto 28px; gap: 8px; align-items: center; min-height: 48px; border: 0; border-top: 1px solid var(--film-line); background: none; text-align: left; cursor: pointer; padding: 5px 0; }
+.live-row .n { font-size: 14px; color: var(--film-muted); font-variant-numeric: tabular-nums; }
+.live-row .nm { font-size: 16px; line-height: 1.15; min-width: 0; }
+.live-row .br { display: block; height: 5px; margin-top: 4px; background: #c9d3da; min-width: 2px; }
+.live-row .sc { text-align: right; font-size: 16px; font-variant-numeric: tabular-nums; }
+.mv { font-size: 13px; color: var(--film-muted); white-space: nowrap; }
+.mv.up { color: var(--wax); }
+.live-foot { font-size: 13px; line-height: 1.3; color: var(--film-muted); border-top: 1px solid var(--film-line); padding-top: 8px; margin: 0; }
+@media (prefers-reduced-motion: no-preference) { .live-row .br { transition: width .25s ease; } }
 
 /* bottom sheet */
 .sheet-scrim { position: fixed; inset: 0; background: var(--scrim); z-index: 20; }
@@ -134,29 +176,10 @@ h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font
 .sheet .sh-head h2 { font-size: 1.15rem; }
 .sheet .close { border: 0; background: var(--surface-2); border-radius: 50%; width: 34px; height: 34px; cursor: pointer; display: grid; place-items: center; }
 .sheet .opts { overflow: auto; display: flex; flex-direction: column; gap: 6px; padding-block: 10px; }
-.opt { width: 100%; text-align: left; background: var(--surface-2); border: 2px solid transparent; border-radius: 10px; padding: 12px 14px; cursor: pointer; display: grid; gap: 3px; }
-.opt .l { font-weight: 500; } .opt .h { font-size: .8rem; color: var(--muted); }
-.opt[aria-checked="true"] { border-color: var(--sel); background: var(--sel-bg); }
-.opt.clear { background: none; border: 1px dashed var(--line); color: var(--muted); }
-.opt.has-pic { display: flex; gap: 12px; align-items: center; }
-.opt .txt { display: grid; gap: 3px; min-width: 0; }
-.opt .pic { flex: none; width: 56px; height: 56px; border-radius: 8px; overflow: hidden; display: block; }
-.opt .pic svg { width: 100%; height: 100%; display: block; }
-/* location map (potongan memanjang + melintang) */
-.mapsec { display: grid; gap: 8px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
-.maprow { display: flex; gap: 12px; align-items: center; }
-.maprow svg { flex: none; }
-.maprow svg .zone { cursor: pointer; }
-.mapopts { flex: 1; min-width: 0; display: grid; gap: 6px; }
-.mapopts button { min-height: 40px; text-align: left; padding: 6px 10px; border: 1px solid var(--line); background: var(--surface); border-radius: 8px; cursor: pointer; font-size: .86rem; line-height: 1.25; }
-.mapopts button[aria-checked="true"] { border: 2px solid var(--sel); background: var(--sel-bg); font-weight: 600; }
-.mapopts button.clear { border-style: dashed; color: var(--muted); background: none; }
-.mapnote { font-size: .8rem; color: var(--muted); }
-.maphead { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-.sheet .multi-done { margin-top: 4px; align-self: flex-end; background: var(--accent); color: var(--accent-fg); border: 0; border-radius: 8px; padding: 9px 16px; font-weight: 500; cursor: pointer; }
 
 /* practice mode (Latihan) */
 .prac { margin-bottom: 12px; display: grid; gap: 10px; border-color: var(--sel); }
+.prac[hidden] { display: none; }
 .prac-fig { margin: 0; display: grid; gap: 6px; }
 .prac-fig button { padding: 0; border: 0; background: #000; border-radius: 10px; overflow: hidden; cursor: zoom-in; display: grid; place-items: center; }
 .prac-fig img { display: block; max-width: 100%; max-height: 42vh; width: auto; height: auto; object-fit: contain; }
@@ -171,7 +194,7 @@ h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font
 .viewer .opts { align-items: center; } .viewer img { max-width: 100%; max-height: 74vh; object-fit: contain; border-radius: 8px; background: #000; }
 @media (min-width: 1024px) {
   #practice { grid-column: 1 / -1; grid-row: 1; }
-  #view-work #pane-feat { grid-row: 2 / span 2; } #view-work #pane-a { grid-row: 2; } #view-work #pane-b { grid-row: 3; }
+  #view-work #pane-feat, #view-work #pane-b { grid-row: 2; }
   .prac { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 20px; align-items: start; }
   .prac > .prac-fig { grid-row: 1 / span 4; }
 }
@@ -205,47 +228,96 @@ h1 .sub { display: block; font-family: var(--font-body); font-size: .74rem; font
 .share-row input { flex: 1; min-width: 10ch; font: inherit; font-family: var(--font-mono); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--fg); }
 .share-note { font-size: .8rem; color: var(--muted); }
 
-/* results */
+/* panels (practice, sources, about) */
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; min-width: 0; }
-.stack { display: flex; flex-direction: column; gap: 12px; }
 .panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
-.axis-a { display: grid; gap: 12px; }
-.badge { display: inline-flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 10px; font-weight: 600; color: var(--badge-fg); font-size: 1.05rem; width: fit-content; max-width: 100%; }
-.badge.good { background: var(--good); } .badge.warn { background: var(--warn); } .badge.crit { background: var(--crit); } .badge.none { background: var(--muted); }
-.axis-a .why { font-size: .9rem; color: var(--muted); display: grid; gap: 4px; }
-.axis-a .why li { list-style: none; } .axis-a ul { margin: 0; padding: 0; }
-.row { border-top: 1px solid var(--line); } .row:first-child { border-top: 0; }
-.row-head { width: 100%; display: grid; grid-template-columns: 2.4rem 1fr auto; gap: 10px; align-items: center; background: none; border: 0; text-align: left; padding: 12px 2px; cursor: pointer; border-radius: 8px; }
-.row-head .n { color: var(--muted); font-size: .85rem; display: flex; flex-direction: column; line-height: 1.15; }
-.row-head .n .tie { font-family: var(--font-body); font-size: .62rem; letter-spacing: .05em; text-transform: uppercase; color: var(--warn); }
-.row.tied-first { border-top-color: var(--line); }
-.tie-note { font-size: .8rem; color: var(--muted); margin-top: 6px; }
-.opt .h.conf { color: var(--warn); }
-.notice.sparse { border-left-color: var(--warn); margin-block: 0 12px; }
-.notice.info { border-left-color: var(--accent); margin-block: 0 10px; }
-.row-head .name { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
-.row-head .en { font-family: var(--font-display); font-weight: 600; font-size: 1.02rem; } .row-head .id { color: var(--muted); font-size: .84rem; }
-.row-head .meta { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
 .pill { font-size: .66rem; letter-spacing: .04em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
 /* Behaviour pills stay neutral on purpose: the label carries the meaning, colour does not grade the ranking. */
 .pill.malig { border-color: var(--muted); color: var(--fg); }
-.score { font-size: 1.05rem; font-weight: 500; }
-.bar { height: 4px; background: var(--line); border-radius: 2px; margin: 0 2px 6px 2.4rem; overflow: hidden; } .bar i { display: block; height: 100%; background: var(--accent); }
-.row.excluded { background: repeating-linear-gradient(135deg, transparent 0 6px, var(--surface-2) 6px 8px); }
-.row-body { padding: 2px 2px 14px; display: grid; gap: 12px; }
-.row-body[hidden] { display: none; }
-.row-body .def { font-size: .92rem; }
-.reasons { display: grid; gap: 5px; font-size: .86rem; }
-.reason { display: grid; grid-template-columns: 2.4rem 1fr; gap: 8px; align-items: baseline; }
-.reason .w { font-weight: 500; text-align: right; } .reason .w.pos { color: var(--pos); } .reason .w.neg { color: var(--neg); } .reason .w.zero { color: var(--muted); }
-.reason .src { color: var(--muted); } .reason .src a { color: var(--link); }
-.pitfalls { font-size: .86rem; color: var(--muted); display: grid; gap: 3px; padding-left: 1.1em; margin: 0; }
-details.more { border-top: 1px solid var(--line); padding-top: 10px; }
-details.more summary { cursor: pointer; color: var(--muted); font-size: .9rem; }
-details.more ul { margin: 8px 0 0; padding-left: 1.2em; font-size: .88rem; display: grid; gap: 3px; }
-.nextq { font-size: .9rem; display: grid; gap: 6px; }
-.nextq button { text-align: left; background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; cursor: pointer; }
+.notice.info { border-left-color: var(--accent); margin-block: 0 10px; }
 .empty { color: var(--muted); font-size: .9rem; }
+
+/* result: the film sheet (A2). One dark sheet on the lightbox: identity block, typed findings strip, Sumbu A as a
+   marked 0-9 scale, Sumbu B as ranked rows with a step wedge (density steps = points), ties tied by a bracket. */
+.fs-frame { background: var(--lightbox); padding: 8px; border-radius: 12px; }
+.fs { border-radius: 6px; padding: 14px; display: grid; gap: 18px; font-family: var(--font-film); font-size: 16px; line-height: 1.3; min-width: 0; }
+.fs > * { min-width: 0; }
+.fs h2, .fs h3 { font-family: var(--font-film); }
+.fs .mono { font-family: var(--font-film); font-variant-numeric: tabular-nums; }
+.fs-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.fs-head h2 { font-size: 22px; font-weight: 600; }
+.fs-id { border: 1px solid var(--film-edge); padding: 3px 8px; font-size: 12px; line-height: 1.3; color: var(--film-soft); text-align: right; }
+.fs-sec { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 10px; flex-wrap: wrap; margin-bottom: 6px; }
+.fs-sec h3 { font-size: 15px; font-weight: 600; letter-spacing: .03em; }
+.fs-sec .m { font-size: 13px; color: var(--film-muted); font-variant-numeric: tabular-nums; }
+.fs-note { margin: 0; padding: 8px 10px; border: 1px solid var(--film-edge); font-size: 14px; line-height: 1.35; color: var(--film-soft); }
+.fs-note[hidden] { display: none; }
+.fs-note strong { color: var(--film-ink); }
+.fs-last { margin: 0 0 6px; font-size: 14px; line-height: 1.35; color: var(--film-soft); }
+.fs-last[hidden] { display: none; }
+.fs-last b { font-weight: 600; color: var(--film-ink); border-bottom: 2px solid var(--wax); }
+.fs .btn, .fs .cmp-btn, .fs .ex-btn { border: 1px solid var(--film-muted); color: var(--film-ink); background: none; border-radius: 4px; min-height: 44px; font-size: 15px; font-weight: 500; }
+.fs-acts { display: flex; gap: 8px; flex-wrap: wrap; }
+.fs-acts > * { flex: 1 1 140px; text-align: center; justify-content: center; }
+
+/* typed findings strip: the only light, typewritten element on the sheet */
+.eksp { background: var(--paper); color: var(--paper-ink); padding: 8px 10px; display: grid; gap: 6px; font-family: var(--font-type); font-size: 14px; line-height: 1.4; }
+.eksp[hidden] { display: none; }
+.eksp p { margin: 0; }
+.eksp-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-family: var(--font-film); font-size: 13px; letter-spacing: .03em; }
+.eksp-sent { overflow-wrap: anywhere; }
+.eksp-sent .ph { text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; cursor: pointer; border-radius: 2px; }
+.eksp-sent .ph:focus-visible { outline: 2px solid var(--paper-ink); outline-offset: 2px; }
+.eksp-ctx { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; }
+.eksp-note { font-family: var(--font-film); font-size: 13px; color: #3a4a55; }
+.fs .eksp-copy { flex: none; min-height: 36px; padding: 0 10px; display: inline-flex; align-items: center; gap: 6px; border-color: var(--paper-ink); color: var(--paper-ink); font-size: 14px; }
+.fs .eksp-copy:focus-visible { outline-color: var(--paper-ink); }
+.eksp-copy svg { width: 16px; height: 16px; }
+
+/* Sumbu A: 0-9 scale, zones by density, the score marked with a wax-pencil tick */
+.ax { position: relative; height: 44px; }
+.ax .cells, .ax .nums { position: absolute; left: 0; right: 0; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 2px; }
+.ax .cells { top: 14px; } .ax .cells i { height: 10px; }
+.ax .z0 { background: #33434f; } .ax .z1 { background: #6c7b86; } .ax .z2 { background: #c9d3da; }
+.ax .nums { top: 27px; font-size: 12px; color: var(--film-muted); text-align: center; font-variant-numeric: tabular-nums; }
+.ax .tick { position: absolute; top: 0; width: 24px; height: 34px; }
+.ax-key { font-size: 12px; color: var(--film-muted); margin: 0; }
+.ax-title { font-size: 17px; font-weight: 600; margin: 8px 0 2px; }
+.ax-title span { font-weight: 400; color: var(--film-soft); }
+.ax-why { margin: 0; padding: 0; list-style: none; font-size: 14px; line-height: 1.35; color: var(--film-soft); }
+.ax-src { font-size: 14px; line-height: 1.35; color: var(--film-muted); margin: 4px 0 0; }
+
+/* Sumbu B rows */
+.row { border-top: 1px solid var(--line); }
+.row-head { width: 100%; display: grid; grid-template-columns: 22px minmax(0, 1fr) auto 28px; gap: 8px; align-items: center; background: none; border: 0; text-align: left; padding: 7px 2px; min-height: 50px; cursor: pointer; border-radius: 4px; }
+.row-head .n { color: var(--muted); font-size: 14px; }
+.row-head .name { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.row-head .en { font-weight: 500; font-size: 16px; line-height: 1.15; overflow-wrap: anywhere; }
+.row-head .id { color: var(--muted); font-size: 13px; line-height: 1.25; }
+.score { font-size: 16px; text-align: right; }
+.wd { display: flex; gap: 2px; }
+.wd i { display: block; width: 11px; height: 16px; border: 1px solid var(--film-edge); box-sizing: border-box; }
+.wd i.f { border-color: transparent; }
+.tie { display: flex; }
+.tie::before { content: ""; flex: none; width: 7px; margin: 10px 2px 10px 0; border: 1.5px solid var(--film-muted); border-right: 0; }
+.tie > div { flex: 1; min-width: 0; }
+.tie-note { font-size: 13px; color: var(--muted); margin: 6px 0 0; padding-top: 8px; border-top: 1px solid var(--line); }
+.row.excluded .row-head { cursor: default; color: var(--film-muted); }
+.row.excluded .row-head .en { text-decoration: line-through; text-decoration-color: var(--film-edge); }
+.row-body { padding: 2px 2px 14px 32px; display: grid; gap: 12px; }
+.row-body[hidden] { display: none; }
+.row-body .def { font-size: 15px; color: var(--film-soft); }
+.reasons { display: grid; gap: 4px; font-size: 14px; line-height: 1.3; }
+.reason { display: grid; grid-template-columns: 24px 1fr; gap: 8px; align-items: baseline; }
+.reason .w { font-weight: 500; } .reason .w.pos { color: var(--pos); } .reason .w.neg { color: var(--neg); } .reason .w.zero { color: var(--muted); }
+.reason .src { color: var(--muted); } .reason .src a { color: var(--link); }
+.pitfalls { font-size: 14px; color: var(--muted); display: grid; gap: 3px; padding-left: 1.1em; margin: 0; }
+details.more { border-top: 1px solid var(--line); padding-top: 10px; margin-top: 10px; }
+details.more summary { cursor: pointer; color: var(--muted); font-size: 14px; min-height: 28px; }
+details.more ul { margin: 8px 0 0; padding-left: 1.2em; font-size: 14px; display: grid; gap: 3px; }
+.nextq { font-size: 15px; display: grid; gap: 6px; }
+.nextq button { text-align: left; background: none; border: 1px solid var(--film-edge); color: var(--film-ink); border-radius: 4px; padding: 9px 12px; min-height: 44px; cursor: pointer; }
+@media (max-width: 420px) { .row-body { padding-left: 2px; } .wd i { width: 9px; } }
 
 /* example-image gallery (Sumbu B) */
 .ex-btn { justify-self: start; display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--sel); color: var(--sel); background: none; border-radius: 8px; padding: 8px 12px; font-weight: 500; font-size: .88rem; cursor: pointer; }
@@ -277,20 +349,20 @@ nav.bottom .inner { max-width: 980px; margin: 0 auto; display: grid; grid-templa
 nav.bottom button { border: 0; background: none; color: var(--muted); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: .74rem; cursor: pointer; }
 nav.bottom button svg { width: 22px; height: 22px; }
 nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600; }
-/* Desktop (>= 1024 px): features on the left, Sumbu A and B side by side on the right; the step tabs are not needed. */
+/* Desktop (>= 1024 px): the input on the left, the film sheet on the right; the step tabs and the separate live list are
+   not needed because the sheet itself updates beside the input (it carries the last-entry line and the movement marks). */
 @media (min-width: 1024px) {
   .wrap { max-width: 1320px; }
   #view-work { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 20px; align-items: start; }
   #view-work .seg { display: none; }
   #view-work > [role="tabpanel"][hidden] { display: block; }
-  #pane-feat { grid-column: 1; grid-row: 1 / span 2; position: sticky; top: 12px; max-height: calc(100vh - var(--nav-h) - 24px); overflow: auto; padding: 2px 6px 12px 2px; }
-  #pane-feat .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  #pane-a, #pane-b { grid-column: 2; }
-  #pane-a { margin-bottom: 12px; }
-  #pane-b .eksp { display: none; }
+  #pane-feat { grid-column: 1; position: sticky; top: 12px; max-height: calc(100vh - var(--nav-h) - 24px); overflow: auto; padding: 2px 6px 12px 2px; }
+  #pane-b { grid-column: 2; }
+  #live-head, #live-rows, #btn-edit { display: none; }
+  .filmcol { position: static; } .film svg { max-height: 40vh; }
   .sheet { left: 50%; right: auto; width: min(640px, 100vw); transform: translateX(-50%); }
 }
-@media (prefers-reduced-motion: no-preference) { .bar i { transition: width .25s ease; } .sheet { animation: up .18s ease-out; } @keyframes up { from { translate: 0 24px; opacity: .6 } to { translate: 0 0; opacity: 1 } } }
+@media (prefers-reduced-motion: no-preference) { .sheet { animation: up .18s ease-out; } @keyframes up { from { translate: 0 24px; opacity: .6 } to { translate: 0 0; opacity: 1 } } }
 </style>
 
 <div class="wrap">
@@ -316,43 +388,63 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     <div class="seg">
       <div role="tablist" aria-label="Langkah penilaian">
         <button role="tab" id="st-feat" aria-selected="true" aria-controls="pane-feat">Fitur <span class="count" id="cnt-feat">0</span></button>
-        <button role="tab" id="st-a" aria-selected="false" aria-controls="pane-a">Sumbu A</button>
-        <button role="tab" id="st-b" aria-selected="false" aria-controls="pane-b">Sumbu B</button>
+        <button role="tab" id="st-b" aria-selected="false" aria-controls="pane-b">Banding</button>
       </div>
     </div>
 
     <div id="pane-feat" role="tabpanel">
       <div class="tools">
-        <span class="hint">Ketuk kotak untuk memilih. Bertanda centang = sudah diisi.</span>
+        <span class="hint">Gambar dan kalimat di bawah adalah formulirnya: keduanya berubah mengikuti isian Anda.</span>
         <span style="display:flex;gap:6px"><button type="button" class="btn" id="btn-example">Contoh</button><button type="button" class="btn" id="btn-share" aria-haspopup="dialog">Bagikan</button><button type="button" class="btn" id="btn-reset">Kosongkan</button></span>
       </div>
-      <p class="notice info" id="feat-notice" role="status" hidden></p>
-      <div class="grid" id="grid"></div>
-    </div>
-
-    <div id="pane-a" role="tabpanel" hidden>
-      <div class="eksp" data-eksp hidden></div>
-      <div class="panel">
-        <div class="panel-head"><h2>Sumbu A · Pola agresivitas radiografik</h2><span class="eyebrow">bukan histologi</span></div>
-        <div class="axis-a" id="axis-a"></div>
+      <div class="inp">
+        <div class="filmcol">
+          <div class="film onfilm"><span class="tag l" id="film-tag">SKEMA DARI ISIAN ANDA</span><span class="tag r">bukan gambar pasien</span><svg id="film" viewBox="0 0 400 440" role="img" aria-label="Skema radiograf yang digambar dari isian Anda; bukan gambar pasien"></svg></div>
+        </div>
+        <div class="inp-side">
+          <p class="film-hint" id="film-hint"></p>
+          <div class="editor">
+            <div class="ftabs" id="ftabs" role="tablist" aria-label="Fitur"></div>
+            <div class="ed-head"><h2 id="ed-title"></h2><span class="opt-tag" id="ed-opt" hidden>opsional</span></div>
+            <div class="chips" id="chips" aria-labelledby="ed-title"></div>
+            <p class="ed-help" id="ed-help"></p>
+            <p class="notice info" id="feat-notice" role="status" hidden></p>
+            <div class="ed-foot"><details class="ed-all" id="ed-all" hidden><summary>Keterangan tiap pilihan</summary><dl id="ed-all-list"></dl></details><span></span><button type="button" class="btn" id="ed-next"></button></div>
+          </div>
+          <div class="report">
+            <div class="lbl"><span>Deskripsi temuan · ketuk bagian kalimat untuk mengisi atau mengubah</span><span id="sent-count"></span></div>
+            <p class="sent" id="sent"></p>
+          </div>
+        </div>
       </div>
+      <h2 class="vh">Banding saat ini</h2>
+      <p class="vh" role="status" id="live-sr"></p>
+      <button type="button" class="live-head onfilm" id="live-head"></button>
+      <div class="live-rows onfilm" id="live-rows"></div>
     </div>
 
     <div id="pane-b" role="tabpanel" hidden>
-      <div class="eksp" data-eksp hidden></div>
-      <p class="notice sparse" id="sparse" role="status" hidden></p>
-      <div class="stack">
-        <div class="panel">
-          <div class="panel-head"><h2>Sumbu B · Entitas yang kompatibel</h2><button type="button" class="cmp-btn" id="btn-compare" aria-haspopup="dialog">Bandingkan entitas</button><span class="eyebrow" id="rank-meta"></span></div>
+      <div class="fs-frame"><div class="fs onfilm">
+        <div class="fs-head"><h2>Banding</h2><div class="fs-id"><span id="fs-id"></span><br>Alat referensi · bukan data pasien</div></div>
+        <div class="eksp" data-eksp hidden></div>
+        <p class="fs-note" id="sparse" role="status" hidden></p>
+        <section aria-labelledby="h-a">
+          <div class="fs-sec"><h3 id="h-a">Sumbu A · pola agresivitas radiografik</h3><span class="m" id="a-meta"></span></div>
+          <div id="axis-a"></div>
+        </section>
+        <section aria-labelledby="h-b">
+          <div class="fs-sec"><h3 id="h-b">Sumbu B · banding berperingkat</h3><span class="m" id="rank-meta"></span></div>
+          <p class="fs-last" id="fs-last" hidden></p>
           <div id="rank"></div>
           <details class="more" id="low"><summary>Dipertimbangkan, skor lebih rendah</summary><ul id="low-list"></ul></details>
           <details class="more" id="excl"><summary>Semua yang disingkirkan oleh hard constraint</summary><ul id="excl-list"></ul></details>
-        </div>
-        <div class="panel">
-          <div class="panel-head"><h2>Fitur yang paling mengubah peringkat</h2></div>
+        </section>
+        <section aria-labelledby="h-q">
+          <div class="fs-sec"><h3 id="h-q">Fitur yang paling mengubah peringkat</h3></div>
           <div class="nextq" id="nextq"></div>
-        </div>
-      </div>
+        </section>
+        <div class="fs-acts"><button type="button" class="btn" id="btn-edit">Ubah fitur</button><button type="button" class="cmp-btn" id="btn-compare" aria-haspopup="dialog">Bandingkan entitas</button></div>
+      </div></div>
     </div>
   </section>
 
@@ -367,15 +459,16 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     <div class="about" style="margin-top:10px">
       <p><b>TumTul</b> (Tumor Tulang) adalah alat referensi dan edukasi untuk diagnosis banding lesi tulang dari gambaran radiografik, termasuk lesi bukan tumor yang menyerupai tumor.</p>
       <p>Setiap entitas memiliki bobot per fitur: <b class="mono">+3</b> ciri khas, <b class="mono">+2</b> tipikal, <b class="mono">+1</b> kompatibel, <b class="mono">0</b> netral, <b class="mono">−2</b> tidak lazim, <b class="mono">−5</b> hampir eksklusi. Skor = prior prevalensi entitas (0 umum, −1 jarang, −2 sangat jarang) + jumlah bobot untuk fitur yang diisi + bobot aturan konjungtif yang terpenuhi. Fitur yang tidak diisi tidak mengubah skor.</p>
-      <p>Entitas dengan skor sama diberi peringkat yang sama (ditandai <b>seri</b>); urutan di dalam kelompok seri tidak bermakna klinis.</p>
-      <p>Lokasi diisi pada diagram tulang (potongan memanjang dan melintang), dan pilihan margin, reaksi periosteal, serta matriks disertai piktogram skematis buatan sendiri (terang = tulang padat, gelap = lusen) untuk menyamakan persepsi istilah; piktogram bukan gambar pasien.</p>
-      <p>Di atas hasil Sumbu A dan Sumbu B, fitur yang diisi dirangkai menjadi satu kalimat <b>deskripsi temuan</b> bergaya ekspertise (ketuk untuk membuka; ketuk frasa untuk mengubah isiannya; tombol Salin menyalin kalimat). Kalimat ini hanya menyusun ulang isian Anda: fitur yang kosong tidak disebut, dan tidak ada kesan atau diagnosis di dalamnya.</p>
+      <p>Entitas dengan skor sama diberi peringkat yang sama dan diikat satu <b>kurung</b> (seri); urutan di dalam kelompok seri tidak bermakna klinis.</p>
+      <p>Tab <b>Fitur</b> adalah satu formulir dalam tiga wujud yang selalu sama isinya: <b>gambar skematis</b> lesi yang digambar ulang dari isian Anda, <b>penyunting</b> satu fitur (pilih fitur pada deretan tombol, lalu nilainya), dan <b>kalimat deskripsi temuan</b> dengan satu bagian kosong per fitur. Ketuk tulang pada gambar untuk menaruh lesi (mengisi tulang panjang, lokasi, dan letak sekaligus); ketuk lesi, korteks di sampingnya, atau sisi luar korteks untuk membuka bagian itu; atau ketuk bagian kalimat. Gambar tulang utuh hanya tersedia untuk tulang panjang; tulang lain memakai potongan skematis (korteks dan medula). Gambar ini skema buatan sendiri dari isian Anda (terang = tulang padat, gelap = lusen), bukan gambar pasien, dan tidak ada gambar yang dianalisis. Pilihan margin, reaksi periosteal, serta matriks tetap disertai piktogram.</p>
+      <p><b>Banding saat ini</b> (di bawah formulir; di layar lebar menyatu dengan lembar Banding) dihitung ulang setiap satu fitur diisi: isian terakhir, entitas yang karena isian itu disingkirkan atau kembali dipertimbangkan, perubahan di peringkat 1, dan entitas teratas dengan tanda naik, turun, atau baru masuk dibanding sebelum isian terakhir. Ini tampilan dari skor yang sama; tidak ada perhitungan lain.</p>
+      <p>Tab <b>Banding</b> adalah satu <b>lembar film</b>: blok identitas (versi basis pengetahuan, bukan data pasien), strip ketikan <b>deskripsi temuan</b> (ketuk frasa untuk mengubah isiannya; tombol Salin menyalin kalimat), Sumbu A sebagai skala 0–9 dengan tanda pensil lilin pada skornya, dan Sumbu B sebagai daftar berperingkat. Di samping tiap entitas ada <b>tangga densitas</b>: satu anak tangga = 3 poin (lebih besar bila skor teratas melebihi 24; nilainya tertulis di kepala Sumbu B). Kalimat deskripsi hanya menyusun ulang isian Anda: fitur yang kosong tidak disebut, dan tidak ada kesan atau diagnosis di dalamnya.</p>
       <p>Beberapa isian saling bergantung: posisi longitudinal hanya untuk tulang panjang; Lodwick hanya untuk lesi litik/campuran yang tidak terletak di permukaan; pasangan nilai yang mustahil menurut definisinya tidak dapat dipilih bersamaan (pilihan terakhir yang berlaku).</p>
       <p>Tombol <b>ID / EN</b> di kepala halaman mengganti bahasa istilah fitur dan nilainya (misalnya "Margin / zona transisi" ↔ "Margin / zone of transition"). Teks bantuan, definisi, jebakan, catatan bobot, dan keterangan gambar tetap dalam Bahasa Indonesia. Pilihan ini disimpan hanya di perangkat ini sebagai preferensi tampilan.</p>
       <p><b>Latihan</b> (menu bawah) menampilkan satu contoh gambar dengan nama entitasnya disembunyikan. Anda mengisi fitur seperti biasa, lalu membuka jawaban: entitas, keterangan gambar, dan peringkat entitas itu menurut isian Anda sendiri, termasuk isian yang menurunkan skornya. Gambar tidak dianalisis dan tidak memiliki pembacaan rujukan, jadi yang dinilai adalah jalannya penalaran, bukan ketepatan isian. Hitungan sesi tidak disimpan dan bukan ukuran akurasi aplikasi. Isian sebelum latihan dikembalikan saat keluar.</p>
-      <p><b>Bandingkan entitas</b> (tombol di Sumbu B, atau di dalam setiap entitas) menampilkan bobot dua atau tiga entitas berdampingan: pertama pada isian Anda, lalu nilai fitur lain yang bobotnya paling berbeda. Entitas yang disingkirkan juga dapat dipilih untuk melihat fitur mana yang menyingkirkannya. Tampilan ini hanya membaca basis pengetahuan yang sama; tidak ada skor yang berubah.</p>
+      <p><b>Bandingkan entitas</b> (tombol di lembar Banding, atau di dalam setiap entitas) menampilkan bobot dua atau tiga entitas berdampingan: pertama pada isian Anda, lalu nilai fitur lain yang bobotnya paling berbeda. Entitas yang disingkirkan juga dapat dipilih untuk melihat fitur mana yang menyingkirkannya. Tampilan ini hanya membaca basis pengetahuan yang sama; tidak ada skor yang berubah.</p>
       <p>Entitas dengan bobot −5 dipindahkan ke daftar "disingkirkan" beserta alasannya; yang skor hipotetisnya tinggi tetap ditampilkan abu-abu di daftar utama agar tidak luput.</p>
-      <p>Sumbu A menilai pola pertumbuhan dari margin (Lodwick–Madewell), korteks, reaksi periosteal, dan massa jaringan lunak. Pola agresif tidak sama dengan ganas.</p>
+      <p>Sumbu A menilai pola pertumbuhan dari margin (Lodwick–Madewell), korteks, reaksi periosteal, dan massa jaringan lunak: 0–1 poin tampak non-agresif, 2–3 indeterminate, 4–9 tampak agresif. Pola agresif tidak sama dengan ganas.</p>
       <p>Contoh gambar di Sumbu B berasal dari Wikimedia Commons dan gambar artikel akses terbuka di PubMed Central, hanya yang berlisensi CC0, domain publik, CC BY, atau CC BY-SA; sumber, penulis, lisensi, dan perubahan (diperkecil, dipotong ke panel radiograf) dicantumkan di bawah setiap gambar. Gambar adalah radiograf pra-terapi yang dipilih dan disetujui pemilik aplikasi sebagai contoh tipikal, minimal 500 px; keterangan ditulis dengan kata-kata sendiri. Gambar tidak dianalisis oleh aplikasi.</p>
       <p>Pilihan tampilan (sistem, terang, gelap) disimpan hanya di perangkat ini sebagai preferensi tampilan; tidak ada data pasien yang disimpan.</p>
       <p>Bobot diturunkan dari sumber di tab Sumber dan sedang dalam tinjauan klinis. Prototipe untuk memvalidasi logika sebelum aplikasi Android.</p>
@@ -416,29 +509,10 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   const EXAMPLE = { age_group: '10-19_open', bone_class: 'long_bone', longitudinal: 'metaphysis', transverse: 'eccentric', density: 'mixed',
     margin_lodwick: 'IC', cortex: 'destruction', soft_tissue_mass: 'present', periosteal: 'spiculated', matrix: 'osteoid' };
 
-  // Simple original line icons per feature (24x24 viewBox).
-  const ICON = {
-    age_group: '<circle cx="12" cy="7" r="3.2"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/>',
-    multiplicity: '<circle cx="7" cy="8" r="2.5"/><circle cx="16" cy="7" r="2.5"/><circle cx="12" cy="16" r="2.5"/>',
-    bone_class: '<path d="M7.5 4.5a2.2 2.2 0 1 1 3.1 3.1l5.8 5.8a2.2 2.2 0 1 1 3.1 3.1 2.2 2.2 0 1 1-3.1 3.1l-5.8-5.8A2.2 2.2 0 1 1 7.5 4.5z"/>',
-    longitudinal: '<rect x="8" y="3" width="8" height="18" rx="3"/><path d="M8 8h8M8 16h8"/>',
-    transverse: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 3.5v4M12 16.5v4"/>',
-    density: '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/>',
-    margin_lodwick: '<circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/><circle cx="12" cy="12" r="3.5"/>',
-    cortex: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5.5"/><path d="M17.5 7.5l2 -2"/>',
-    soft_tissue_mass: '<rect x="4" y="3" width="6" height="18" rx="2"/><path d="M10 9c5-1 9 1 9 5s-4 6-9 4"/>',
-    periosteal: '<rect x="9" y="3" width="6" height="18" rx="2"/><path d="M6 6v12M3.5 8v8M18 6v12M20.5 8v8"/>',
-    matrix: '<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="9" cy="9" r="1.4" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r="1.4" fill="currentColor" stroke="none"/><circle cx="10" cy="15" r="1.4" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.4" fill="currentColor" stroke="none"/>',
-    size_cm: '<path d="M3 16l13-13 5 5-13 13z"/><path d="M8 11l1.5 1.5M11 8l1.5 1.5M14 5l1.5 1.5"/>',
-    clinical_flags: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5M9 11h6M9 15h4"/>'
-  };
-  const svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-  const CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
-
   // ---------- state
   const state = {};   // feature -> value | [values]
-  // Tiles that only make sense after a parent choice. A dependent value is cleared when its parent no longer allows it.
-  // Each rule returns null when the tile is usable, otherwise the reason shown on the disabled tile.
+  // Features that only make sense after a parent choice. A dependent value is cleared when its parent no longer allows it.
+  // Each rule returns null when the feature is usable, otherwise the reason shown in the editor.
   const DEPENDS = {
     longitudinal: s => s.bone_class === 'long_bone' ? null : 'Aktif bila tulang = tulang panjang',
     margin_lodwick: s => !['lytic', 'mixed'].includes(s.density) ? 'Aktif bila densitas litik / campuran'
@@ -467,29 +541,6 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   const HIDDEN_VALUES = new Set(['not_applicable']);
   const has = c => Array.isArray(state[c]) ? state[c].length > 0 : state[c] !== undefined;
   function labelOf(feat, v) { const x = F[feat] && F[feat].values.find(y => y.code === v); return x ? lab(x) : v; }
-
-  // ---------- tiles
-  const grid = document.getElementById('grid');
-  for (const [code, spec] of Object.entries(F)) {
-    const b = document.createElement('button'); b.type = 'button'; b.className = 'tile'; b.id = 'tile-' + code;
-    b.setAttribute('aria-haspopup', 'dialog');
-    b.innerHTML = `<span class="ico">${svg(ICON[code] || ICON.matrix)}</span><span class="ttl">${lab(spec)}</span><span class="val"></span>` +
-      (spec.optional ? '<span class="opt-tag">opsional</span>' : '') + `<span class="check">${CHECK}</span>`;
-    b.addEventListener('click', () => openSheet(code));
-    grid.appendChild(b);
-  }
-  function paintTiles() {
-    let n = 0;
-    for (const [code, spec] of Object.entries(F)) {
-      const t = document.getElementById('tile-' + code); const v = state[code];
-      const on = enabled(code);
-      const filled = on && has(code); if (filled) n++;
-      t.classList.toggle('filled', filled); t.classList.toggle('disabled', !on); t.setAttribute('aria-disabled', String(!on));
-      t.querySelector('.val').textContent = !on ? blockMsg(code) : filled ? (Array.isArray(v) ? v.map(x => labelOf(code, x)).join(', ') : labelOf(code, v)) : 'Belum diisi';
-      t.setAttribute('aria-label', `${lab(spec)}: ${t.querySelector('.val').textContent}`);
-    }
-    document.getElementById('cnt-feat').textContent = n;
-  }
 
   // ---------- pictograms (own schematic drawings, radiograph-like: light = dense bone, dark = lucent)
   const PB = '<rect width="64" height="64" fill="#59636a"/>';                       // bone background
@@ -522,73 +573,22 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   };
   const pic = (feat, v) => PICTO[feat] && PICTO[feat][v] ? `<span class="pic"><svg viewBox="0 0 64 64" aria-hidden="true">${PICTO[feat][v]}</svg></span>` : '';
 
-  // Apply a single-value choice with the same conflict rules as the picker (c === null clears).
-  function choose(code, c) {
-    if (c === null) { delete state[code]; featNotice = ''; update(); return; }
+  // Apply one value with the same conflict rules everywhere (the later choice wins; what was cleared is named in the notice).
+  function setVal(code, c) {
+    if (F[code].multi) {
+      const set = new Set(state[code] || []); set.has(c) ? set.delete(c) : set.add(c);
+      if (set.size) state[code] = [...set]; else delete state[code];
+      return;
+    }
     const cf = conflictsFor(code, c);
-    featNotice = cf.map(x => `${lab(F[x.feat])}: ${labelOf(x.feat, x.val)} dikosongkan — tidak sesuai dengan ${lab(F[code])}: ${labelOf(code, c)} (${x.why}).`).join(' ');
+    const msg = cf.map(x => `${lab(F[x.feat])}: ${labelOf(x.feat, x.val)} dikosongkan — tidak sesuai dengan ${lab(F[code])}: ${labelOf(code, c)} (${x.why}).`).join(' ');
+    if (msg) featNotice = (featNotice ? featNotice + ' ' : '') + msg;
     for (const x of cf) { if (Array.isArray(state[x.feat])) { state[x.feat] = state[x.feat].filter(y => y !== x.val); if (!state[x.feat].length) delete state[x.feat]; } else delete state[x.feat]; }
-    state[code] = c; update();
+    state[code] = c;
   }
+  function choose(code, c) { featNotice = ''; if (c === null) delete state[code]; else setVal(code, c); update(); }
 
-  // ---------- location map: longitudinal + transverse position chosen on a bone diagram
-  const BONE = 'M40 30C40 12 60 8 80 8C100 8 120 12 120 30C122 50 116 62 108 80C100 100 96 120 96 150L96 290C96 320 100 340 108 360C116 378 122 390 120 410C120 428 100 432 80 432C60 432 40 428 40 410C38 390 44 378 52 360C60 340 64 320 64 290L64 150C64 120 60 100 52 80C44 62 38 50 40 30Z';
-  const LBANDS = { epiphysis_apophysis: [[0, 52], [388, 52]], metaphysis: [[52, 58], [330, 58]], metadiaphysis: [[110, 40], [290, 40]], diaphysis: [[150, 140]] };
-  const TSHAPES = {
-    central: '<circle cx="80" cy="80" r="14"/>', eccentric: '<circle cx="102" cy="62" r="15"/>', cortical: '<ellipse cx="26" cy="80" rx="6" ry="11"/>',
-    juxtacortical_surface: '<path d="M116 131C122 156 148 150 141 127C138 119 131 116 125 121Z"/>',
-    juxtacortical_continuous: '<path d="M30 44L14 27C7 17 18 6 28 13L44 30Z"/>',
-  };
-  function mapHTML() {
-    const lon = enabled('longitudinal'), L = state.longitudinal, T = state.transverse;
-    const opts = (code, cur) => F[code].values.filter(v => !HIDDEN_VALUES.has(v.code)).map(v => `<button type="button" role="radio" data-feat="${code}" data-code="${v.code}" aria-checked="${cur === v.code}">${lab(v)}</button>`).join('') +
-      `<button type="button" class="clear" data-feat="${code}" data-code="__clear">Tidak diketahui / ragu</button>`;
-    const bands = Object.entries(LBANDS).map(([v, rs]) => rs.map(([y, h]) => `<rect class="zone" data-feat="longitudinal" data-code="${v}" x="0" y="${y}" width="160" height="${h}" fill="${L === v ? 'var(--sel)' : 'transparent'}" opacity="${L === v ? .45 : 1}"/>`).join('')).join('');
-    const shapes = Object.entries(TSHAPES).map(([v, d]) => `<g class="zone" data-feat="transverse" data-code="${v}" ${T === v ? 'fill="var(--sel)" stroke="var(--sel)" stroke-width="1.5"' : 'fill="transparent" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 3"'}>${d}</g>`).join('');
-    return `<div class="mapsec"><div class="maphead"><span class="eyebrow">Tulang</span><button type="button" class="btn" id="map-bone">${has('bone_class') ? labelOf('bone_class', state.bone_class) : 'Belum diisi'} · ubah</button></div></div>
-      <div class="mapsec"><span class="eyebrow">Potongan memanjang</span>
-        ${lon ? `<div class="maprow"><svg viewBox="0 0 160 440" width="96" height="264" aria-hidden="true"><defs><clipPath id="map-bone-clip"><path d="${BONE}"/></clipPath></defs>
-          <g clip-path="url(#map-bone-clip)"><rect width="160" height="440" fill="var(--surface-2)"/>${bands}
-            <path d="M30 110H130M30 150H130M30 290H130M30 330H130" stroke="var(--line)" stroke-width="1.5" pointer-events="none"/>
-            <path d="M30 52H130M30 388H130" stroke="var(--muted)" stroke-width="2" stroke-dasharray="5 4" pointer-events="none"/></g>
-          <path d="${BONE}" fill="none" stroke="var(--fg)" stroke-width="3" stroke-linejoin="round" pointer-events="none"/></svg>
-          <div class="mapopts" role="radiogroup" aria-label="Posisi longitudinal">${opts('longitudinal', L)}</div></div>
-          <p class="mapnote">Ketuk zona pada tulang atau tombol di sampingnya. Garis putus-putus = lempeng pertumbuhan; kedua ujung tulang dinilai sama.</p>`
-          : `<p class="mapnote">${blockMsg('longitudinal')}.</p>`}</div>
-      <div class="mapsec"><span class="eyebrow">Potongan melintang</span>
-        <div class="maprow"><svg viewBox="-6 -6 172 172" width="120" height="120" aria-hidden="true">
-          <circle cx="80" cy="80" r="62" fill="var(--surface-2)" stroke="var(--fg)" stroke-width="3"/><circle cx="80" cy="80" r="46" fill="var(--surface)" stroke="var(--muted)" stroke-width="1.5"/>${shapes}</svg>
-          <div class="mapopts" role="radiogroup" aria-label="Posisi transversal">${opts('transverse', T)}</div></div></div>
-      ${featNotice ? `<p class="notice info" role="status">${featNotice}</p>` : ''}`;
-  }
-  function openMap() {
-    lastFocus = document.activeElement;
-    sheetRoot.innerHTML = `<div class="sheet-scrim" id="scrim"></div>
-      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-title">
-        <div class="grab"></div>
-        <div class="sh-head"><h2 id="sh-title">Lokasi lesi</h2><button type="button" class="close" id="sh-close" aria-label="Tutup">✕</button></div>
-        <div class="opts" id="map-body"></div>
-        <button type="button" class="multi-done" id="sh-done">Selesai</button>
-      </div>`;
-    const body = document.getElementById('map-body');
-    const close = () => { sheetRoot.innerHTML = ''; document.removeEventListener('keydown', onKey); if (lastFocus) lastFocus.focus(); };
-    const onKey = e => { if (e.key === 'Escape') close(); };
-    const paint = (focusSel) => { body.innerHTML = mapHTML(); if (focusSel) { const el = body.querySelector(focusSel); if (el) el.focus(); } };
-    body.addEventListener('click', e => {
-      if (e.target.closest('#map-bone')) { const back = lastFocus; close(); lastFocus = back; openSheet('bone_class', () => { lastFocus = back; openMap(); }); return; }
-      const z = e.target.closest('[data-feat]'); if (!z) return;
-      const feat = z.dataset.feat, c = z.dataset.code;
-      choose(feat, c === '__clear' ? null : c);
-      paint(`button[data-feat="${feat}"][data-code="${c}"]`);
-    });
-    document.addEventListener('keydown', onKey);
-    document.getElementById('scrim').addEventListener('click', close);
-    document.getElementById('sh-close').addEventListener('click', close);
-    document.getElementById('sh-done').addEventListener('click', close);
-    paint(); document.getElementById('sh-close').focus();
-  }
-
-  // ---------- bottom sheet picker
+  // ---------- sheets (gallery, comparison, share, viewer)
   const sheetRoot = document.getElementById('sheet-root');
   sheetRoot.addEventListener('keydown', e => {
     if (e.key !== 'Tab') return;
@@ -599,42 +599,204 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
   });
   let lastFocus = null;
-  function openSheet(code, onClose) {
-    if (!enabled(code)) return;
-    if (code === 'longitudinal' || code === 'transverse') return openMap();
-    const spec = F[code]; lastFocus = document.activeElement;
-    const multi = !!spec.multi;
-    const cur = state[code];
-    sheetRoot.innerHTML = `<div class="sheet-scrim" id="scrim"></div>
-      <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sh-title">
-        <div class="grab"></div>
-        <div class="sh-head"><h2 id="sh-title">${lab(spec)}</h2><button type="button" class="close" id="sh-close" aria-label="Tutup">✕</button></div>
-        <div class="opts" role="${multi ? 'group' : 'radiogroup'}">
-          ${spec.values.filter(v => !HIDDEN_VALUES.has(v.code)).map(v => { const cf = conflictsFor(code, v.code); return `<button type="button" class="opt${pic(code, v.code) ? ' has-pic' : ''}" role="${multi ? 'checkbox' : 'radio'}" data-code="${v.code}" aria-checked="${multi ? (cur || []).includes(v.code) : cur === v.code}">${pic(code, v.code)}<span class="txt"><span class="l">${lab(v)}</span>${v.help_id ? `<span class="h">${v.help_id}</span>` : ''}${cf.map(x => `<span class="h conf">Akan mengosongkan ${lab(F[x.feat])}: ${labelOf(x.feat, x.val)} (${x.why})</span>`).join('')}</span></button>`; }).join('')}
-          <button type="button" class="opt clear" data-code="__clear"><span class="l">Tidak diketahui / ragu</span><span class="h">Kosongkan fitur ini; tidak mengubah skor.</span></button>
-        </div>
-        ${multi ? '<button type="button" class="multi-done" id="sh-done">Selesai</button>' : ''}
-      </div>`;
-    const close = () => { sheetRoot.innerHTML = ''; document.removeEventListener('keydown', onKey); if (onClose) onClose(); else if (lastFocus) lastFocus.focus(); };
-    const onKey = e => { if (e.key === 'Escape') close(); };
-    document.addEventListener('keydown', onKey);
-    document.getElementById('scrim').addEventListener('click', close);
-    document.getElementById('sh-close').addEventListener('click', close);
-    sheetRoot.querySelectorAll('.opt').forEach(o => o.addEventListener('click', () => {
-      const c = o.dataset.code;
-      if (c === '__clear') { delete state[code]; featNotice = ''; update(); close(); return; }
-      const cf = conflictsFor(code, c);
-      featNotice = cf.map(x => `${lab(F[x.feat])}: ${labelOf(x.feat, x.val)} dikosongkan — tidak sesuai dengan ${lab(spec)}: ${labelOf(code, c)} (${x.why}).`).join(' ');
-      for (const x of cf) { if (Array.isArray(state[x.feat])) { state[x.feat] = state[x.feat].filter(y => y !== x.val); if (!state[x.feat].length) delete state[x.feat]; } else delete state[x.feat]; }
-      if (multi) {
-        const set = new Set(state[code] || []); set.has(c) ? set.delete(c) : set.add(c);
-        state[code] = [...set]; if (!state[code].length) delete state[code];
-        o.setAttribute('aria-checked', String(set.has(c))); update();
-      } else { state[code] = c; update(); close(); }
-    }));
-    const done = document.getElementById('sh-done'); if (done) done.addEventListener('click', close);
-    sheetRoot.querySelector('.opt').focus();
+
+  // ---------- input: the schematic film is the form. One drawing of the lesion that redraws from the entries, an editor
+  // for one feature at a time, and the report sentence with a blank per feature. Display only: it reads and writes the
+  // same `state` as before, through choose()/setVal(). The drawing is a schema, never a patient image.
+  const $ = id => document.getElementById(id);
+  const SHORT = { age_group: 'Usia', bone_class: 'Tulang', longitudinal: 'Lokasi', transverse: 'Letak', density: 'Densitas', margin_lodwick: 'Margin', cortex: 'Korteks',
+    periosteal: 'Periosteum', matrix: 'Matriks', soft_tissue_mass: 'Jaringan lunak', size_cm: 'Ukuran', multiplicity: 'Jumlah', clinical_flags: 'Klinis' };
+  const ORDER = [...Object.keys(SHORT).filter(f => F[f]), ...Object.keys(F).filter(f => !(f in SHORT))];
+  const short = f => SHORT[f] || lab(F[f]);
+  let active = ORDER[0], side = 1, shownActive = null;
+  // The whole-bone drawing exists for long bones only. Any other bone gets a plain section (cortex and medulla), on which
+  // the lesion, margin, cortex, periosteum, matrix and soft tissue draw the same way.
+  const longMode = () => !has('bone_class') || state.bone_class === 'long_bone';
+
+  // bone geometry (viewBox 400 x 440; in the long bone the joint end is at the top)
+  const CX = 200, SOFT = '#0a141c', MED = '#4a5964', CORT = '#dde5ea', DARK = '#0e1a23', WAX = '#f4c531';
+  function hwAt(y) {
+    if (!longMode()) return 105;
+    if (y < 80) return 90 * Math.sqrt(Math.max(0, 1 - ((80 - y) / 42) ** 2));
+    if (y <= 110) return 90; if (y >= 260) return 50;
+    let a = 0, b = 1; for (let i = 0; i < 20; i++) { const t = (a + b) / 2, u = 1 - t, yy = 110 * u ** 3 + 480 * u * u * t + 570 * u * t * t + 260 * t ** 3; yy < y ? a = t : b = t; }
+    const t = (a + b) / 2, u = 1 - t; return 90 * u ** 3 + 270 * u * u * t + 150 * u * t * t + 50 * t ** 3;
   }
+  const ctAt = y => !longMode() ? 12 : y <= 110 ? 5 : y >= 260 ? 14 : 5 + 9 * (y - 110) / 150;
+  function outline(inset) {
+    if (!longMode()) { const w = 105 - (inset ? 12 : 0); return `${CX - w},-10 ${CX + w},-10 ${CX + w},450 ${CX - w},450`; }
+    const L = [], R = [], top = inset ? 44 : 38;
+    for (let y = top; y <= 446; y += 4) { const w = Math.max(0, hwAt(y) - (inset ? ctAt(y) : 0)); L.push(`${(CX - w).toFixed(1)},${y}`); R.unshift(`${(CX + w).toFixed(1)},${y}`); }
+    return L.concat(R).join(' ');
+  }
+  const ZONE_Y = { epiphysis_apophysis: 78, metaphysis: 160, metadiaphysis: 230, diaphysis: 330 };
+  const ZONE_BAND = { epiphysis_apophysis: [40, 110], metaphysis: [110, 205], metadiaphysis: [205, 262], diaphysis: [262, 438] };
+  const zoneOf = y => y < 110 ? 'epiphysis_apophysis' : y < 205 ? 'metaphysis' : y < 262 ? 'metadiaphysis' : 'diaphysis';
+  function geo() {
+    const ly = longMode() ? ZONE_Y[state.longitudinal] || ZONE_Y.metaphysis : 220, hw = hwAt(ly), ct = ctAt(ly), inner = hw - ct, T = state.transverse || 'central';
+    const r = { '<2': 13, '2-5': 24, '>5': 38 }[state.size_cm] || 24, exp = state.cortex === 'expansion_shell' && (T === 'central' || T === 'eccentric');
+    let lx = CX, rx = Math.min(r, inner - 2), ry;
+    if (T === 'eccentric') { const off = inner * .45; lx = CX + side * off; rx = Math.max(9, Math.min(r, inner - off - 1)); if (exp) rx = inner - off + ct + 9; }
+    else if (T === 'central' && exp) rx = hw + 9;
+    else if (T === 'cortical') { lx = CX + side * (hw - ct / 2); rx = Math.max(ct * .9, 7); }
+    else if (T === 'juxtacortical_surface') { rx = Math.min(r, 22); lx = CX + side * (hw + rx * .75); }
+    else if (T === 'juxtacortical_continuous') { lx = CX + side * (hw + 30); rx = 11; }
+    ry = T === 'cortical' ? rx * 2.3 : T === 'juxtacortical_continuous' ? 11 : Math.max(rx * 1.3, T === 'central' ? r * 1.15 : 0);
+    if (state.longitudinal === 'epiphysis_apophysis') ry = Math.min(ry, 30);
+    const cy = T === 'juxtacortical_continuous' ? ly + 38 : ly;
+    return { lx, ly, cy, rx, ry, hw, ct, T, exp, ext: Math.max(ry, 22) * 1.35 + 8, X: d => CX + side * (hw + d) };
+  }
+  const rng = seed => () => (seed = (seed * 1664525 + 1013904223) >>> 0) / 4294967296;
+  const LESION_FEATS = ['longitudinal', 'transverse', 'density', 'margin_lodwick', 'matrix', 'size_cm', 'cortex', 'periosteal', 'soft_tissue_mass'];
+
+  function drawFilm() {
+    const g = geo(), { lx, ly, cy, rx, ry, hw, ct, T, X, ext } = g, rnd = rng(7), long = longMode();
+    const lesion = LESION_FEATS.some(has);
+    const scl = state.density === 'sclerotic', fc = scl ? '#e4eaee' : DARK, M = enabled('margin_lodwick') ? state.margin_lodwick : null;
+    let o = `<defs><filter id="film-b2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2"/></filter><filter id="film-b5" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5.5"/></filter>
+      <clipPath id="film-med"><polygon points="${outline(true)}"/></clipPath><clipPath id="film-les"><ellipse cx="${lx}" cy="${cy}" rx="${rx}" ry="${ry}"/></clipPath></defs>
+      <rect width="400" height="440" fill="${SOFT}"/>`;
+    // soft-tissue mass sits behind the bone
+    if (state.soft_tissue_mass === 'present') o += `<ellipse cx="${X(22)}" cy="${cy}" rx="32" ry="${ext * .95}" fill="#2b3b47" filter="url(#film-b2)"/>`;
+    o += `<polygon points="${outline(false)}" fill="${CORT}"/><polygon points="${outline(true)}" fill="${MED}"/>`;
+    // physis follows the age group (long bone only)
+    const A = state.age_group, ph = !long ? '' : A === '0-9' || A === '10-19_open' ? `stroke="${DARK}" stroke-width="3.5"` : A === '10-19_closed' ? `stroke="${CORT}" stroke-width="2" opacity=".45"` : A === '10-19_unknown' ? `stroke="${DARK}" stroke-width="2.5" stroke-dasharray="6 5"` : '';
+    if (ph) o += `<path d="M${CX - 86} 110Q${CX} 102 ${CX + 86} 110" fill="none" ${ph}/>`;
+    if (T === 'juxtacortical_continuous' && lesion) {   // exostosis: cortex and medulla continuous with the host bone
+      const p = d => CX + side * (hw + d);
+      o += `<path d="M${p(-ct)} ${ly - 14}L${p(0)} ${ly - 14}C${p(30)} ${ly - 10} ${p(46)} ${ly + 16} ${p(42)} ${ly + 40}C${p(40)} ${ly + 54} ${p(22)} ${ly + 52} ${p(19)} ${ly + 38}C${p(17)} ${ly + 27} ${p(8)} ${ly + 19} ${p(0)} ${ly + 17}L${p(-ct)} ${ly + 17}Z" fill="${MED}" stroke="${CORT}" stroke-width="3.5" stroke-linejoin="round"/>
+        <rect x="${Math.min(p(-ct - 2), p(2))}" y="${ly - 11}" width="${ct + 4}" height="25" fill="${MED}"/>`;
+    }
+    // periosteal reaction, outside the cortex on the lesion's side
+    const P = state.periosteal, arc = (d, w) => `<path d="M${X(0)} ${cy - ext}Q${X(d)} ${cy} ${X(0)} ${cy + ext}" fill="none" stroke="${CORT}" stroke-width="${w}"/>`;
+    if (P === 'solid_thin') o += `<path d="M${X(0)} ${cy - ext}Q${X(11)} ${cy} ${X(0)} ${cy + ext}Z" fill="${CORT}"/>`;
+    if (P === 'shell') o += arc(40, 1.6);
+    if (P === 'lamellated') o += arc(12, 1.4) + arc(22, 1.4) + arc(32, 1.4);
+    if (P === 'spiculated') for (let d = -ext; d <= ext; d += 6) o += `<path d="M${X(0)} ${cy + d}L${X(5 + 17 * (1 - (d / ext) ** 2))} ${cy + d}" stroke="${CORT}" stroke-width="1.5" stroke-linecap="round"/>`;
+    if (P === 'codman') o += `<path d="M${X(0)} ${cy - ext - 20}L${X(13)} ${cy - ext + 6}L${X(0)} ${cy - ext + 6}Z" fill="${CORT}"/><path d="M${X(0)} ${cy + ext + 20}L${X(13)} ${cy + ext - 6}L${X(0)} ${cy + ext - 6}Z" fill="${CORT}"/>`;
+    if (P === 'present_unspecified') o += `<path d="M${X(0)} ${cy - ext}Q${X(16)} ${cy} ${X(0)} ${cy + ext}Z" fill="${CORT}" opacity=".3"/><text x="${X(16)}" y="${cy + 7}" font-size="20" fill="${CORT}" text-anchor="middle" font-family="sans-serif">?</text>`;
+    // the lesion
+    if (lesion) {
+      const clip = (T === 'central' || T === 'eccentric') && !g.exp ? ' clip-path="url(#film-med)"' : '', E1 = (k, extra) => `<ellipse cx="${lx}" cy="${cy}" rx="${rx * k}" ry="${ry * k}" ${extra}/>`;
+      let b = '';
+      if (scl) b = E1(1, `fill="${fc}" opacity=".9" filter="url(#film-b2)"`);
+      else if (M === 'IA') b = E1(1, `fill="${fc}" stroke="#f1f5f7" stroke-width="4"`);
+      else if (M === 'IB') b = E1(1, `fill="${fc}"`);
+      else if (M === 'IC') b = E1(1.05, `fill="${fc}" filter="url(#film-b5)"`);
+      else if (M === 'II') { b = E1(.6, `fill="${fc}" filter="url(#film-b5)"`); for (let i = 0; i < 16; i++) { const a = rnd() * 6.28, d = .35 + rnd() * .85; b += `<ellipse cx="${lx + Math.cos(a) * rx * d}" cy="${cy + Math.sin(a) * ry * d}" rx="${3 + rnd() * 4}" ry="${3 + rnd() * 5}" fill="${fc}"/>`; } }
+      else if (M === 'III') { b = E1(.7, `fill="${fc}" opacity=".4" filter="url(#film-b5)"`); for (let i = 0; i < 70; i++) { const a = rnd() * 6.28, d = Math.sqrt(rnd()) * 1.35, x = lx + Math.cos(a) * rx * d, y = cy + Math.sin(a) * ry * d; b += `<path d="M${x} ${y}v${3 + rnd() * 5}" stroke="${fc}" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>`; } }
+      else b = E1(1, `fill="${fc}" opacity="${has('density') ? .85 : .5}" stroke="#a9b7c1" stroke-width="1.2" stroke-dasharray="4 4"`);
+      if (state.density === 'mixed') for (let i = 0; i < 4; i++) b += `<circle cx="${lx + (rnd() - .5) * rx}" cy="${cy + (rnd() - .5) * ry * 1.2}" r="${rx * .3}" fill="#f1f5f7" opacity=".5" filter="url(#film-b2)"/>`;
+      o += `<g${clip}>${b}</g>`;
+      if (g.exp) o += E1(1, `fill="none" stroke="${CORT}" stroke-width="1.6"`);
+      // matrix inside the lesion
+      const Mx = state.matrix; let m = '';
+      if (Mx === 'osteoid') for (let i = 0; i < 6; i++) m += `<circle cx="${lx + (rnd() - .5) * rx * 1.1}" cy="${cy + (rnd() - .5) * ry * 1.1}" r="${rx * .42}" fill="#f1f5f7" opacity=".62" filter="url(#film-b2)"/>`;
+      if (Mx === 'chondroid') for (let i = 0; i < 7; i++) { const x = lx + (rnd() - .5) * rx * 1.3, y = cy + (rnd() - .5) * ry * 1.3, q = 3 + rnd() * 3; m += i % 2 ? `<circle cx="${x}" cy="${y}" r="${q}" fill="none" stroke="#f1f5f7" stroke-width="1.5"/>` : `<path d="M${x - q} ${y}a${q} ${q} 0 0 1 ${2 * q} 0" fill="none" stroke="#f1f5f7" stroke-width="1.5" stroke-linecap="round"/>`; }
+      if (Mx === 'ground_glass') m += E1(1, 'fill="#8f9ba3" opacity=".85"');
+      if (Mx === 'coarse_trabeculae') for (let x = lx - rx + 4; x < lx + rx; x += 7) m += `<path d="M${x} ${cy - ry}V${cy + ry}" stroke="#f1f5f7" stroke-width="2"/>`;
+      if (m) o += `<g clip-path="url(#film-les)">${m}</g>`;
+      // cortex next to the lesion
+      const C = state.cortex, xi = X(-ct), cw = ct + 2, cx0 = Math.min(X(-ct - 1), X(1));
+      if (C === 'endosteal_scalloping') for (const d of [-.6, 0, .6]) o += `<circle cx="${xi}" cy="${cy + d * ry}" r="${Math.max(ct * .6, 4)}" fill="${fc}"/>`;
+      if (C === 'focal_breach') o += `<rect x="${cx0}" y="${cy - 5}" width="${cw}" height="10" fill="${DARK}"/>`;
+      if (C === 'destruction') o += `<path d="M${cx0} ${cy - ry * .85}l${cw * .5} 5l${cw * .5} -7V${cy + ry * .8}l${-cw * .5} -6l${-cw * .5} 8Z" fill="${DARK}"/>`;
+      if (C === 'saucerization') o += `<ellipse cx="${X(3)}" cy="${cy}" rx="${Math.max(ct * .8, 5)}" ry="${Math.max(ry * .8, 16)}" fill="${SOFT}"/>`;
+      if (state.multiplicity === 'multiple') for (const y of (long ? Object.values(ZONE_Y).filter(y => y !== ly).slice(0, 2).map(y => y + 10) : [ly - 135, ly + 135]))
+        o += `<ellipse cx="${CX - side * 14}" cy="${y}" rx="11" ry="14" fill="${fc}" opacity=".9"${M === 'IA' ? ' stroke="#f1f5f7" stroke-width="2.5"' : ' filter="url(#film-b2)"'}/>`;
+    } else o += `<ellipse cx="${CX}" cy="${ly}" rx="24" ry="31" fill="none" stroke="#a9b7c1" stroke-width="1.4" stroke-dasharray="5 5"/><path d="M${CX - 7} ${ly}h14M${CX} ${ly - 7}v14" stroke="#a9b7c1" stroke-width="1.6" stroke-linecap="round"/>`;
+    // wax-pencil mark on the part the open editor is about
+    const hl = `fill="none" stroke="${WAX}" stroke-width="1.8" stroke-dasharray="5 4"`;
+    if (['density', 'margin_lodwick', 'matrix', 'size_cm'].includes(active) && lesion) o += `<ellipse cx="${lx}" cy="${cy}" rx="${rx + 6}" ry="${ry + 6}" ${hl}/>`;
+    if (active === 'cortex' && lesion) o += `<path d="M${X(2)} ${cy - ext}V${cy + ext}M${X(-ct - 2)} ${cy - ext}V${cy + ext}" ${hl}/>`;
+    if (active === 'periosteal' && lesion) o += `<path d="M${X(3)} ${cy - ext}Q${X(34)} ${cy} ${X(3)} ${cy + ext}" ${hl}/>`;
+    if (active === 'soft_tissue_mass' && lesion) o += `<ellipse cx="${X(26)}" cy="${cy}" rx="36" ry="${ext}" ${hl}/>`;
+    if (active === 'longitudinal' && long) { const [a, b] = ZONE_BAND[state.longitudinal] || ZONE_BAND.metaphysis; o += `<rect x="${CX - 96}" y="${a}" width="192" height="${b - a}" rx="4" ${hl}/>`; }
+    if (active === 'bone_class') o += `<polygon points="${outline(false)}" ${hl}/>`;
+    if (active === 'transverse' && lesion) o += `<path d="M${lx - 12} ${cy}h24M${lx} ${cy - 12}v24" stroke="${WAX}" stroke-width="2" stroke-linecap="round"/>`;
+    if (active === 'age_group' && long) o += `<path d="M${CX - 92} 110h184" ${hl}/>`;
+    $('film').innerHTML = o;
+  }
+
+  // phrase for a filled feature, as it reads inside the sentence (same dictionaries as ekspertise())
+  const NEGP = { periosteal: ['none', 'tanpa reaksi periosteal'], matrix: ['none', 'tanpa matriks termineralisasi'], soft_tissue_mass: ['absent', 'tanpa massa jaringan lunak'] };
+  function phrase(f) {
+    if (!has(f) || !enabled(f)) return null; const v = state[f];
+    if (f === 'age_group') return EK_AGE[v] || labelOf(f, v);
+    if (Array.isArray(v)) return v.map(c => EK_CLIN[c] || labelOf(f, c)).join('; ');
+    if (NEGP[f] && v === NEGP[f][0]) return NEGP[f][1];
+    return (EK[f] && EK[f][v]) || labelOf(f, v);
+  }
+  const nextFeat = () => { const i = ORDER.indexOf(active); for (let k = 1; k <= ORDER.length; k++) { const f = ORDER[(i + k) % ORDER.length]; if (enabled(f) && !has(f)) return f === active ? null : f; } return null; };
+  // Repainting replaces the buttons, so put the focus back on the same tab, chip or blank.
+  function keepFocus(fn) {
+    const a = document.activeElement, box = a && a.closest ? a.closest('#ftabs, #chips, #sent') : null;
+    const key = !box ? null : a.dataset.f ? ['f', a.dataset.f] : a.dataset.v ? ['v', a.dataset.v] : null;
+    fn();
+    if (key) { const el = [...box.querySelectorAll('[data-f], [data-v]')].find(b => b.dataset[key[0]] === key[1]); if (el) el.focus({ preventScroll: true }); }
+  }
+  function paintInput() {
+    if (!F[active]) active = ORDER[0];
+    drawFilm();
+    const long = longMode(), spec = F[active], multi = !!spec.multi, off = blockMsg(active);
+    $('film-tag').textContent = long ? 'SKEMA DARI ISIAN ANDA' : 'SKEMA POTONGAN TULANG';
+    $('film-hint').textContent = !long ? `Untuk ${labelOf('bone_class', state.bone_class)} gambar ini hanya potongan skematis (korteks dan medula), bukan bentuk tulangnya. Ketuk untuk mengatur letak lesi; ketuk lesi, korteks, atau sisi luar korteks untuk mengisi bagian itu.`
+      : has('bone_class') ? 'Ketuk tulang untuk memindahkan lesi. Ketuk lesi, korteks di sampingnya, atau sisi luar korteks untuk mengisi bagian itu.'
+      : 'Ketuk tulang untuk menaruh lesi: ini mengisi tulang panjang, lokasi, dan letak sekaligus. Untuk tulang lain, isi Tulang dahulu.';
+    keepFocus(() => {
+      $('ftabs').innerHTML = ORDER.map(f => `<button type="button" role="tab" data-f="${f}" aria-selected="${f === active}" tabindex="${f === active ? 0 : -1}" class="${has(f) && enabled(f) ? 'filled' : ''}${enabled(f) ? '' : ' off'}"><i></i>${esc(short(f))}<span class="vh">${has(f) && enabled(f) ? ', sudah diisi' : ''}</span></button>`).join('');
+      $('ed-title').textContent = lab(spec); $('ed-opt').hidden = !spec.optional;
+      const vals = spec.values.filter(v => !HIDDEN_VALUES.has(v.code));
+      $('chips').setAttribute('role', multi ? 'group' : 'radiogroup');
+      $('chips').innerHTML = vals.map(v => {
+        const on = multi ? (state[active] || []).includes(v.code) : state[active] === v.code, cf = on || off || multi ? [] : conflictsFor(active, v.code);
+        return `<button type="button" role="${multi ? 'checkbox' : 'radio'}" data-v="${esc(v.code)}" aria-checked="${on}"${off ? ' disabled' : ''}>${pic(active, v.code)}<span class="tx"><span>${esc(lab(v))}</span>${cf.map(x => `<span class="cf">akan mengosongkan ${esc(lab(F[x.feat]))}: ${esc(labelOf(x.feat, x.val))}</span>`).join('')}</span></button>`;
+      }).join('') + `<button type="button" class="clear" data-v="__clear"${off ? ' disabled' : ''}>Tidak diketahui / ragu</button>`;
+      const cur = !multi && spec.values.find(v => v.code === state[active]);
+      $('ed-help').textContent = off ? off + '.' + (active === 'longitudinal' ? ' Ketuk tulang pada gambar, atau isi Tulang dahulu.' : '')
+        : (cur && cur.help_id) || (has(active) ? '' : 'Belum diisi. Fitur yang kosong tidak mengubah skor.');
+      const helps = vals.filter(v => v.help_id);
+      $('ed-all').hidden = !helps.length;
+      $('ed-all-list').innerHTML = helps.map(v => `<div><dt>${esc(lab(v))}</dt><dd>${esc(v.help_id)}</dd></div>`).join('');
+      const nxt = nextFeat(); $('ed-next').textContent = nxt ? `Berikutnya: ${short(nxt)} ▸` : 'Lihat banding ▸';
+      const slot = f => { const p = phrase(f); return `<span role="button" tabindex="0" data-f="${f}" class="sl${p ? '' : ' blank'}${f === active ? ' on' : ''}"${p ? '' : ` aria-label="${esc(short(f))}: belum diisi"`}>${esc(p || short(f).toLowerCase())}</span>`; };
+      const signs = [enabled('margin_lodwick') ? 'margin_lodwick' : null, 'cortex', 'periosteal', 'matrix', 'soft_tissue_mass'].filter(Boolean).map(slot).join(', ');
+      $('sent').innerHTML = `Tampak lesi ${slot('density')} ${slot('multiplicity')} pada ${enabled('longitudinal') ? slot('longitudinal') + ' ' : ''}${slot('bone_class')}, ${slot('transverse')}, ${slot('size_cm')}; ${signs}. Usia ${slot('age_group')}. Klinis: ${slot('clinical_flags')}.`;
+    });
+    $('sent-count').textContent = `${ORDER.filter(f => has(f) && enabled(f)).length} dari ${ORDER.length} diisi`;
+    if (shownActive !== active) { shownActive = active; const t = $('ftabs').querySelector('[aria-selected="true"]'), box = $('ftabs'); if (t) box.scrollLeft = Math.max(0, t.offsetLeft - box.offsetLeft - (box.clientWidth - t.offsetWidth) / 2); }
+  }
+  const focusChips = () => { const c = $('chips').querySelector('[aria-checked="true"]') || $('chips').querySelector('button:not(:disabled)') || $('ftabs').querySelector('[aria-selected="true"]'); if (c) c.focus({ preventScroll: true }); };
+  const go = f => { active = f; paintInput(); };
+  // Open one feature in the editor from anywhere (sentence blank, typed strip, "fitur yang paling mengubah peringkat").
+  function goFeat(code) { showStep('st-feat'); go(code); document.querySelector('.editor').scrollIntoView({ block: 'center' }); focusChips(); }
+  $('ftabs').addEventListener('click', e => { const b = e.target.closest('[data-f]'); if (b) go(b.dataset.f); });
+  $('ftabs').addEventListener('keydown', e => {
+    const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (!d) return;
+    e.preventDefault(); go(ORDER[(ORDER.indexOf(active) + d + ORDER.length) % ORDER.length]);
+    const t = $('ftabs').querySelector('[aria-selected="true"]'); if (t) t.focus();
+  });
+  const fromSentence = e => { const b = e.target.closest('[data-f]'); if (!b) return; if (e.type === 'keydown') { if (e.key !== 'Enter' && e.key !== ' ') return; e.preventDefault(); }
+    go(b.dataset.f); document.querySelector('.editor').scrollIntoView({ block: 'nearest' }); focusChips(); };
+  $('sent').addEventListener('click', fromSentence); $('sent').addEventListener('keydown', fromSentence);
+  $('chips').addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (!b || b.disabled) return; choose(active, b.dataset.v === '__clear' ? null : b.dataset.v); });
+  $('ed-next').addEventListener('click', () => { const n = nextFeat(); if (!n) return showStep('st-b'); go(n); focusChips(); });
+  $('film').addEventListener('click', e => {
+    const el = e.currentTarget, pt = el.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY;
+    const { x, y } = pt.matrixTransform(el.getScreenCTM().inverse()), g = geo(), long = longMode();
+    if (has('longitudinal') || has('transverse') || has('density')) {
+      // a tap on the lesion, the cortex beside it or the outside of the cortex opens that part in the editor
+      if (((x - g.lx) / Math.max(g.rx * 1.15, 18)) ** 2 + ((y - g.cy) / Math.max(g.ry * 1.15, 18)) ** 2 <= 1) return go(['density', 'margin_lodwick', 'matrix', 'size_cm'].find(f => !has(f) && enabled(f)) || 'density');
+      const d = side * (x - CX) - g.hw;
+      if (g.T !== 'cortical' && Math.abs(y - g.cy) < g.ext && d > -g.ct - 4) { if (d <= 4) return go('cortex'); if (d <= 22) return go('periosteal'); if (d <= 75) return go('soft_tissue_mass'); }
+    }
+    // anywhere else on the bone places the lesion there
+    const hw = hwAt(y), ct = ctAt(y), d = Math.abs(x - CX); if ((long && y < 38) || d > hw + 36) return;
+    side = x >= CX ? 1 : -1; featNotice = '';
+    if (long) { if (!has('bone_class')) state.bone_class = 'long_bone'; state.longitudinal = zoneOf(y); }
+    setVal('transverse', d < .33 * (hw - ct) ? 'central' : d < hw - ct ? 'eccentric' : d <= hw + 3 ? 'cortical' : 'juxtacortical_surface');
+    active = 'transverse'; update();
+  });
 
   // ---------- example-image gallery
   const esc = t => String(t || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -697,9 +859,9 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       if (v in map) { pts += map[v]; n++; parts.push(`${lab(F[feat])}: ${labelOf(feat, v)} (+${map[v]})`); }
       else unscored.push(`${lab(F[feat])}: ${labelOf(feat, v)} (tidak diberi poin di Sumbu A)`);
     }
-    if (!n) return { cls: 'none', title: 'Belum dapat dinilai', parts: [...unscored, 'Isi margin, korteks, reaksi periosteal, atau massa jaringan lunak.'] };
+    if (!n) return { n, cls: 'none', title: 'Belum dapat dinilai', parts: [...unscored, 'Isi margin, korteks, reaksi periosteal, atau massa jaringan lunak.'] };
     parts.push(...unscored);
-    return { cls: pts <= 1 ? 'good' : pts <= 3 ? 'warn' : 'crit', title: pts <= 1 ? 'Pola tampak non-agresif' : pts <= 3 ? 'Pola indeterminate' : 'Pola tampak agresif', pts, parts };
+    return { n, cls: pts <= 1 ? 'good' : pts <= 3 ? 'warn' : 'crit', title: pts <= 1 ? 'Pola tampak non-agresif' : pts <= 3 ? 'Pola indeterminate' : 'Pola tampak agresif', pts, parts };
   }
   // ---------- ringkasan bergaya ekspertise (tampilan saja)
   // Merangkai label fitur yang diisi menjadi satu kalimat deskripsi. Tidak membaca bobot, skor, atau entitas, dan tidak
@@ -726,9 +888,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   const EK_AGE = { '0-9': '0–9 tahun, fisis terbuka', '10-19_open': '10–19 tahun, fisis terbuka', '10-19_closed': '10–19 tahun, fisis tertutup', '10-19_unknown': '10–19 tahun, fisis tidak dapat dinilai',
     '20-39': '20–39 tahun', '40-59': '40–59 tahun', '60+': '60 tahun ke atas' };
   const EK_CLIN = { night_pain_nsaid_relief: 'nyeri malam membaik dengan NSAID', known_primary_malignancy: 'riwayat keganasan primer diketahui', fever_or_infection_signs: 'demam/tanda infeksi' };
-  const EK_SHORT = { age_group: 'Usia', multiplicity: 'Jumlah lesi', bone_class: 'Tulang', longitudinal: 'Posisi longitudinal', transverse: 'Posisi transversal', density: 'Densitas', margin_lodwick: 'Margin',
-    cortex: 'Korteks', soft_tissue_mass: 'Massa jaringan lunak', periosteal: 'Reaksi periosteal', matrix: 'Matriks' };
-  // Returns segments [{t, f}] (f = feature code when the phrase comes from an entry), context lines and unfilled features.
+  // Returns segments [{t, f}] (f = feature code when the phrase comes from an entry) and context lines.
   function ekspertise(s) {
     const seg = []; const add = (t, f) => seg.push({ t, f });
     const any = ['multiplicity', 'bone_class', 'longitudinal', 'transverse', 'density', 'margin_lodwick', 'cortex', 'soft_tissue_mass', 'periosteal', 'matrix', 'size_cm']
@@ -755,44 +915,30 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     if (EK_AGE[s.age_group]) ctx.push(['Usia', EK_AGE[s.age_group]]);
     const cl = (s.clinical_flags || []).map(c => EK_CLIN[c]).filter(Boolean);
     if (cl.length) ctx.push(['Klinis', cl.join('; ')]);
-    const missing = Object.keys(EK_SHORT).filter(f => enabled(f) && s[f] === undefined);
-    return { seg, text: seg.map(x => x.t).join(''), ctx, missing };
+    return { seg, text: seg.map(x => x.t).join(''), ctx };
   }
-  const escH = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  let ekspOpen = false, ekspCopied = false;
+  let ekspCopied = false;
   const COPY_ICO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>';
   function copyText(text) {
     const fallback = () => { const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;opacity:0';
       document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove(); return ok; };
     try { return navigator.clipboard.writeText(text).then(() => true, fallback); } catch (e) { return Promise.resolve(fallback()); }
   }
+  // The typed strip on the film sheet: the finished sentence (grammatical, unfilled features left out), with Salin.
   function paintEksp() {
-    const filled = Object.keys(state).length, r = ekspertise(state);
-    const none = 'Belum ada fitur lesi yang diisi, jadi kalimat belum dirangkai.';
-    document.querySelectorAll('[data-eksp]').forEach((el, i) => {
-      el.hidden = !filled; if (!filled) { el.innerHTML = ''; return; }
-      const bid = 'eksp-body-' + i;
-      el.innerHTML = `<button type="button" class="eksp-head" aria-expanded="${ekspOpen}" aria-controls="${bid}">
-          <span class="tx"><span class="eyebrow">Deskripsi temuan · ${filled} fitur</span>${ekspOpen ? '' : `<span class="eksp-clamp">${escH(r.text || none)}</span>`}</span>
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-        </button>
-        <div class="eksp-body" id="${bid}" ${ekspOpen ? '' : 'hidden'}>
-          ${r.ctx.length ? `<div class="eksp-ctx">${r.ctx.map(([k, v]) => `<span><span class="k">${k}</span> ${escH(v)}</span>`).join('')}</div>` : ''}
-          ${r.text ? `<p class="eksp-sent">${r.seg.map(x => x.f ? `<span class="ph" role="button" tabindex="0" data-code="${x.f}">${escH(x.t)}</span>` : escH(x.t)).join('')}</p>` : `<p class="empty">${none}</p>`}
-          ${r.missing.length ? `<div class="eksp-miss"><span>Belum diisi:</span>${r.missing.map(f => `<button type="button" data-code="${f}">${EK_SHORT[f]}</button>`).join('')}</div>` : ''}
-          <div class="eksp-foot"><span class="note">Dirangkai dari fitur yang Anda isi. Bukan kesan, bukan diagnosis.</span>
-            ${r.text ? `<button type="button" class="btn eksp-copy">${COPY_ICO}<span role="status">${ekspCopied ? 'Tersalin' : 'Salin'}</span></button>` : ''}</div>
-        </div>`;
-      el.querySelector('.eksp-head').addEventListener('click', () => { ekspOpen = !ekspOpen; paintEksp(); const h = el.querySelector('.eksp-head'); if (h) h.focus(); });
-      const go = code => { showStep('st-feat'); openSheet(code); };
-      el.querySelectorAll('[data-code]').forEach(b => {
-        b.addEventListener('click', () => go(b.dataset.code));
-        if (b.classList.contains('ph')) b.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); go(b.dataset.code); } });
-      });
-      const cp = el.querySelector('.eksp-copy');
-      if (cp) cp.addEventListener('click', () => copyText(r.text).then(ok => { if (!ok) return; ekspCopied = true; paintEksp();
-        const again = el.querySelector('.eksp-copy'); if (again) again.focus(); setTimeout(() => { ekspCopied = false; paintEksp(); }, 1600); }));
+    const el = document.querySelector('[data-eksp]'), filled = Object.keys(state).length, r = ekspertise(state);
+    el.hidden = !filled; if (!filled) { el.innerHTML = ''; return; }
+    el.innerHTML = `<div class="eksp-top"><span>Deskripsi temuan · ${filled} fitur</span>${r.text ? `<button type="button" class="btn eksp-copy">${COPY_ICO}<span role="status">${ekspCopied ? 'Tersalin' : 'Salin'}</span></button>` : ''}</div>
+      ${r.text ? `<p class="eksp-sent">${r.seg.map(x => x.f ? `<span class="ph" role="button" tabindex="0" data-code="${x.f}">${esc(x.t)}</span>` : esc(x.t)).join('')}</p>` : '<p>Belum ada fitur lesi yang diisi, jadi kalimat belum dirangkai.</p>'}
+      ${r.ctx.length ? `<div class="eksp-ctx">${r.ctx.map(([k, v]) => `<span>${k}: ${esc(v)}</span>`).join('')}</div>` : ''}
+      <p class="eksp-note">Dirangkai dari fitur yang Anda isi; ketuk frasa untuk mengubahnya. Bukan kesan, bukan diagnosis.</p>`;
+    el.querySelectorAll('[data-code]').forEach(b => {
+      b.addEventListener('click', () => goFeat(b.dataset.code));
+      b.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); goFeat(b.dataset.code); } });
     });
+    const cp = el.querySelector('.eksp-copy');
+    if (cp) cp.addEventListener('click', () => copyText(r.text).then(ok => { if (!ok) return; ekspCopied = true; paintEksp();
+      const again = el.querySelector('.eksp-copy'); if (again) again.focus(); setTimeout(() => { ekspCopied = false; paintEksp(); }, 1600); }));
   }
   function behaviourPill(b) {
     if (b === 'benign' || b === 'non_neoplastic') return `<span class="pill benign">${b === 'benign' ? 'jinak' : 'non-neoplastik'}</span>`;
@@ -817,7 +963,80 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     return out.sort((a, b) => b.spread - a.spread).slice(0, 3);
   }
 
-  // ---------- render results
+  // ---------- live differential (B1): what the last entry did to the ranking. Display only: it compares the ranking
+  // after each change of the entries with the one before it; nothing here feeds the scoring.
+  const SHOW = 7, CAP = 10, SPARSE = 6;
+  // Rows shown: the first SHOW, plus everyone tied with the last of them, up to CAP.
+  function topOf(live) {
+    if (!live.length) return { top: [], cutScore: 0, hiddenTies: 0 };
+    const cutScore = live[Math.min(SHOW, live.length) - 1].total, tied = live.filter(r => r.total >= cutScore);
+    const top = tied.slice(0, Math.max(SHOW, Math.min(CAP, tied.length)));
+    return { top, cutScore, hiddenTies: tied.length - top.length };
+  }
+  const nameOf = id => E.find(e => e.id === id).name_en;
+  const names = ids => ids.map(nameOf).join(ids.length === 2 ? ' dan ' : ', ');
+  let snap = null, delta = null, openId = null;
+  function track(live, excl, top) {
+    const sig = encodeCase(state); if (snap && snap.sig === sig) return;
+    const now = { sig, st: JSON.parse(JSON.stringify(state)), n: Object.keys(state).length, rk: new Map(live.map(r => [r.e.id, 1 + live.filter(x => x.total > r.total).length])),
+      ex: new Set(excl.map(r => r.e.id)), top: top.map(r => r.e.id), lead: live.length ? live.filter(r => r.total === live[0].total).map(r => r.e.id) : [],
+      gap: live.length > 1 ? live[0].total - live[1].total : null };
+    const prev = snap; snap = now;
+    if (!prev) { delta = null; return; }
+    const changed = FEATS.filter(f => JSON.stringify(prev.st[f]) !== JSON.stringify(now.st[f]));
+    const what = !now.n ? 'Isian dikosongkan' : changed.length > 3 ? `${changed.length} fitur berubah`
+      : changed.map(f => f in now.st ? `${short(f)}: ${[].concat(now.st[f]).map(v => labelOf(f, v)).join(', ')}` : `${short(f)} dikosongkan`).join(' · ');
+    const fx = [];
+    if (now.n && now.lead.length) {
+      const out = [...now.ex].filter(id => !prev.ex.has(id)), back = [...prev.ex].filter(id => !now.ex.has(id));
+      if (out.length) fx.push(out.length <= 2 ? `${names(out)} disingkirkan.` : `${out.length} entitas disingkirkan, termasuk ${nameOf(out[0])}.`);
+      if (back.length) fx.push(back.length <= 2 ? `${names(back)} kembali dipertimbangkan.` : `${back.length} entitas kembali dipertimbangkan.`);
+      if (!out.length && !back.length) fx.push('Tidak ada yang disingkirkan.');
+      const first = nameOf(now.lead[0]), same = prev.lead.length === 1 && prev.lead[0] === now.lead[0];
+      if (now.lead.length > 1) fx.push(`Peringkat 1 seri: ${now.lead.length} entitas.`);
+      else if (prev.n && !same) fx.push(`${first} naik ke peringkat 1.`);
+      else if (prev.n && prev.gap !== now.gap) fx.push(`${first} tetap peringkat 1; selisihnya ${now.gap > prev.gap ? 'melebar' : 'menyempit'} menjadi ${now.gap} poin.`);
+      else fx.push(`Peringkat 1: ${first}.`);
+      if (prev.n) { const inn = now.top.filter(id => !prev.top.includes(id) && !now.lead.includes(id)); if (inn.length) fx.push(inn.length <= 2 ? `${names(inn)} masuk daftar teratas.` : `${inn.length} entitas masuk daftar teratas.`); }
+    } else if (now.n) fx.push('Semua entitas disingkirkan oleh isian ini; periksa kembali fitur yang baru diisi.');
+    delta = { what, fx: fx.join(' '), prev };
+  }
+  // Movement of one entity against the ranking before the last entry ('' when there is nothing to compare with).
+  function moveOf(id) {
+    if (!delta || !delta.prev.n || !snap.rk.has(id)) return '';
+    const p = delta.prev;
+    if (p.ex.has(id)) return '<span class="mv up">kembali</span>';
+    if (snap.top.includes(id) && !p.top.includes(id)) return '<span class="mv up">baru masuk</span>';
+    const d = p.rk.get(id) - snap.rk.get(id);
+    return d > 0 ? `<span class="mv up">naik ${d}</span>` : d < 0 ? `<span class="mv">turun ${-d}</span>` : '';
+  }
+  function paintLive(live, excl, top) {
+    const filled = Object.keys(state).length, head = $('live-head'), rows = $('live-rows');
+    const said = !filled ? 'Belum ada fitur yang diisi. Mulai dengan usia, lokasi, dan densitas; urutan dihitung ulang setiap satu fitur diisi.'
+      : delta ? `<b>${esc(delta.what)}.</b> ${esc(delta.fx)}` : live.length ? `Peringkat 1: ${esc(live[0].e.name_en)}.` : '';
+    head.innerHTML = `<span class="t"><span class="h">Banding saat ini</span><span class="c">${filled ? `${live.length} kompatibel · ${excl.length} disingkirkan` : `${E.length} entitas`}</span></span><span class="fx">${said}</span>`;
+    const sr = filled && delta ? `${delta.what}. ${delta.fx}` : ''; if ($('live-sr').textContent !== sr) $('live-sr').textContent = sr;
+    rows.hidden = !filled; if (!filled) { rows.innerHTML = ''; return; }
+    const max = Math.max(1, ...top.map(r => r.total));
+    rows.innerHTML = top.map(r => `<button type="button" class="live-row" data-id="${r.e.id}"><span class="n">${snap.rk.get(r.e.id)}</span>
+        <span class="nm">${esc(r.e.name_en)}<span class="br" style="width:${Math.max(0, r.total) / max * 100}%"></span></span>${moveOf(r.e.id) || '<span></span>'}<span class="sc">${r.total}</span></button>`).join('') +
+      `<p class="live-foot">${top.length} teratas dari ${live.length} yang kompatibel. Ketuk entitas untuk alasan dan sumbernya.</p>`;
+  }
+  // Open one entity's reasons on the film sheet.
+  function openEntity(id) {
+    openId = id; showStep('st-b'); update();
+    const row = [...document.querySelectorAll('#rank .row')].find(x => x.dataset.id === id);
+    if (row) { row.scrollIntoView({ block: 'center' }); row.querySelector('.row-head').focus({ preventScroll: true }); }
+  }
+  $('live-head').addEventListener('click', () => showStep('st-b'));
+  $('live-rows').addEventListener('click', e => { const b = e.target.closest('[data-id]'); if (b) openEntity(b.dataset.id); });
+  $('btn-edit').addEventListener('click', () => showStep('st-feat'));
+  $('fs-id').textContent = `TumTul · KB ${KB.kb_version} · ${E.length} entitas`;
+
+  // ---------- render results: the film sheet (A2)
+  const behaviourWord = b => b === 'benign' ? 'jinak' : b === 'non_neoplastic' ? 'non-neoplastik' : b.startsWith('intermediate') ? 'intermediate' : b === 'secondary_malignant' ? 'sekunder' : 'ganas';
+  const signed = n => (n > 0 ? '+' : '') + n;
+  const WEDGE_A = [230, 236, 240], WEDGE_B = [91, 107, 119];   // step wedge: lightest to darkest step
   function update() {
     queueMicrotask(syncHash);
     queueMicrotask(paintPractice);
@@ -825,51 +1044,64 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       featNotice = (featNotice ? featNotice + ' ' : '') + `${lab(F[code])}: ${labelOf(code, state[code])} dikosongkan — ${blockMsg(code).toLowerCase()}.`;
       delete state[code];
     }
-    paintTiles();
-    paintEksp();
-    const fn = document.getElementById('feat-notice'); fn.textContent = featNotice; fn.hidden = !featNotice;
-    const inp = state;
-    const a = axisA(inp);
-    document.getElementById('axis-a').innerHTML = `<span class="badge ${a.cls}">${a.title}${a.pts !== undefined ? ` <span class="mono">${a.pts}/9</span>` : ''}</span>
-      <div class="why"><span class="eyebrow">Dasar</span><ul>${a.parts.map(p => `<li>${p}</li>`).join('')}</ul>
-      <span>Sumber: ${srcLinks(['S-01', 'S-08', 'S-10'])}. Pola agresif ≠ ganas: osteomielitis, LCH, dan beberapa lesi jinak dapat tampak agresif.</span></div>`;
+    const inp = state, filled = Object.keys(inp).length;
+    const { live, excl } = rank(inp), { top, cutScore, hiddenTies } = topOf(live);
+    track(live, excl, top);
+    paintInput(); paintEksp(); paintLive(live, excl, top);
+    $('cnt-feat').textContent = filled;
+    const fn = $('feat-notice'); fn.textContent = featNotice; fn.hidden = !featNotice;
 
-    const { live, excl } = rank(inp);
-    const filled = Object.keys(inp).length;
-    document.getElementById('rank-meta').textContent = filled ? `${filled} fitur · ${live.length} kompatibel · ${excl.length} disingkirkan` : 'belum ada fitur diisi';
-    const SPARSE = 6, SHOW = 5, CAP = 10;
-    const sp = document.getElementById('sparse');
+    // Sumbu A: a 0-9 scale; the score is a wax-pencil tick
+    const a = axisA(inp), hasA = a.pts !== undefined;
+    $('a-meta').textContent = `${a.n} dari ${Object.keys(AGG).length} fitur dinilai`;
+    $('axis-a').innerHTML = `<div class="ax" role="img" aria-label="${hasA ? `Skala Sumbu A: ${a.pts} dari 9` : 'Skala Sumbu A: belum dapat dinilai'}">
+        <div class="cells">${Array.from({ length: 10 }, (_, i) => `<i class="z${i <= 1 ? 0 : i <= 3 ? 1 : 2}"></i>`).join('')}</div>
+        ${hasA ? `<svg class="tick" style="left:calc(${(a.pts + .5) * 10}% - 12px)" viewBox="0 0 24 34" aria-hidden="true"><path d="M4 3 L12 30 L21 2" fill="none" stroke="#f4c531" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>` : ''}
+        <div class="nums" aria-hidden="true">${Array.from({ length: 10 }, (_, i) => `<span>${i}</span>`).join('')}</div></div>
+      <p class="ax-key">0–1 non-agresif · 2–3 indeterminate · 4–9 agresif</p>
+      <p class="ax-title">${a.title}${hasA ? ` <span class="mono">· ${a.pts} dari 9 poin</span>` : ''}</p>
+      <ul class="ax-why">${a.parts.map(p => `<li>${p}</li>`).join('')}</ul>
+      <p class="ax-src">Pola agresif ≠ ganas: osteomielitis, LCH, dan beberapa lesi jinak dapat tampak agresif. Sumber: ${srcLinks(['S-01', 'S-08', 'S-10'])}.</p>`;
+
+    // Sumbu B
+    const sp = $('sparse');
     sp.hidden = !(filled > 0 && filled < SPARSE);
     if (!sp.hidden) sp.innerHTML = `<strong>Input masih jarang (${filled} dari ${Object.keys(F).length} fitur).</strong> Dengan kurang dari ${SPARSE} fitur, peringkat terutama ditentukan oleh usia dan lokasi, dan banyak entitas berskor sama. Pada uji internal, kasus dengan input sejarang ini paling sering meleset. Tambahkan margin, korteks, reaksi periosteal, atau matriks bila dapat dinilai.`;
-    // Competition ranking: equal scores share a rank (1, 1, 3 …). Include everyone tied with the 5th place, up to CAP rows.
-    const rankOf = r => 1 + live.filter(x => x.total > r.total).length;
-    const cutScore = live.length ? live[Math.min(SHOW, live.length) - 1].total : 0;
-    const tiedAtCut = live.filter(r => r.total >= cutScore);
-    const top = tiedAtCut.slice(0, Math.max(SHOW, Math.min(CAP, tiedAtCut.length)));
-    const hiddenTies = tiedAtCut.length - top.length;
-    const tieCount = t => live.filter(x => x.total === t).length;
-    const max = Math.max(1, ...top.map(r => r.total));
-    const rankEl = document.getElementById('rank'); rankEl.innerHTML = '';
+    const last = $('fs-last'); last.hidden = !(filled && delta); last.innerHTML = last.hidden ? '' : `Isian terakhir: <b>${esc(delta.what)}.</b> ${esc(delta.fx)}`;
+    const rankEl = $('rank'); rankEl.innerHTML = '';
     if (!filled) {
+      $('rank-meta').textContent = 'belum ada fitur diisi';
       rankEl.innerHTML = `<p class="empty">Belum ada fitur yang diisi. Isi fitur di tab <b>Fitur</b>, atau tekan <b>Contoh</b> untuk kasus ilustratif.</p>`;
-      document.getElementById('low-list').innerHTML = document.getElementById('excl-list').innerHTML = '<li class="empty">—</li>';
-      document.getElementById('nextq').innerHTML = '<p class="empty">Mulai dengan usia, lokasi, dan densitas.</p>';
+      $('low-list').innerHTML = $('excl-list').innerHTML = '<li class="empty">—</li>';
+      $('nextq').innerHTML = '<p class="empty">Mulai dengan usia, lokasi, dan densitas.</p>';
       return;
     }
+    // Step wedge: one step = stepPts points (3 unless the top score would not fit in eight steps).
+    const topScore = Math.max(0, ...top.map(r => r.total));
+    const stepPts = topScore <= 24 ? 3 : Math.ceil(topScore / 8), nSteps = Math.min(8, Math.max(6, Math.ceil(topScore / stepPts)));
+    const shade = i => `rgb(${WEDGE_A.map((c, k) => Math.round(c + (WEDGE_B[k] - c) * i / (nSteps - 1))).join(',')})`;
+    const wedge = t => { const k = Math.max(0, Math.min(nSteps, Math.round(t / stepPts))); return `<span class="wd" aria-hidden="true">${Array.from({ length: nSteps }, (_, i) => i < k ? `<i class="f" style="background:${shade(i)}"></i>` : '<i></i>').join('')}</span>`; };
+    $('rank-meta').textContent = `${live.length} kompatibel · ${excl.length} disingkirkan · 1 anak tangga = ${stepPts} poin`;
+    const tieCount = t => live.filter(x => x.total === t).length;
+    if (!top.some(r => r.e.id === openId)) openId = top.length ? top[0].e.id : null;
+    let box = rankEl, boxScore = null;
     top.forEach((r, i) => {
-      const row = document.createElement('div'); row.className = 'row';
-      const sorted = [...r.reasons].sort((x, y) => y.w - x.w);
+      // equal scores share a rank and are tied together by a bracket
+      const tiedHere = (top[i - 1] && top[i - 1].total === r.total) || (top[i + 1] && top[i + 1].total === r.total);
+      if (!tiedHere) { box = rankEl; boxScore = null; }
+      else if (boxScore !== r.total) { const t = document.createElement('div'); t.className = 'tie'; box = document.createElement('div'); t.appendChild(box); rankEl.appendChild(t); boxScore = r.total; }
+      const row = document.createElement('div'); row.className = 'row'; row.dataset.id = r.e.id;
+      const sorted = [...r.reasons].sort((x, y) => y.w - x.w), open = r.e.id === openId, mv = moveOf(r.e.id);
       row.innerHTML = `
-        <button type="button" class="row-head" aria-expanded="${i === 0}">
-          <span class="n mono">${rankOf(r)}${tieCount(r.total) > 1 ? '<span class="tie">seri</span>' : ''}</span>
-          <span class="name"><span class="en">${r.e.name_en}</span><span class="id">${r.e.name_id}</span></span>
-          <span class="meta"><span class="score mono">${r.total > 0 ? '+' : ''}${r.total}</span>${behaviourPill(r.e.behaviour)}</span>
+        <button type="button" class="row-head" aria-expanded="${open}">
+          <span class="n mono">${snap.rk.get(r.e.id)}</span>
+          <span class="name"><span class="en">${r.e.name_en}</span><span class="id">${r.e.name_id} · ${behaviourWord(r.e.behaviour)}${mv ? ' · ' + mv : ''}</span></span>
+          ${wedge(r.total)}<span class="score mono">${r.total}</span>
         </button>
-        <div class="bar"><i style="width:${Math.max(0, r.total) / max * 100}%"></i></div>
-        <div class="row-body" ${i === 0 ? '' : 'hidden'}>
+        <div class="row-body" ${open ? '' : 'hidden'}>
           <p class="def">${r.e.definition_id}</p>
           <div><div class="eyebrow" style="margin-bottom:4px">Alasan per fitur</div>
-            <div class="reasons">${sorted.map(x => `<div class="reason"><span class="w mono ${x.w > 0 ? 'pos' : x.w < 0 ? 'neg' : 'zero'}">${x.w > 0 ? '+' : ''}${x.w}</span>
+            <div class="reasons">${sorted.map(x => `<div class="reason"><span class="w mono ${x.w > 0 ? 'pos' : x.w < 0 ? 'neg' : 'zero'}">${signed(x.w)}</span>
               <span>${x.feat === 'aturan' ? 'Aturan' : x.feat === 'prior' ? 'Prevalensi' : lab(F[x.feat])}${(x.feat === 'aturan' || x.feat === 'prior') ? '' : ': ' + labelOf(x.feat, x.v)}${x.note ? ` <span class="src">— ${x.note}</span>` : ''} <span class="src">[${srcLinks(x.src)}]</span></span></div>`).join('')}</div></div>
           ${r.e.pitfalls_id.length ? `<div><div class="eyebrow" style="margin-bottom:4px">Jebakan</div><ul class="pitfalls">${r.e.pitfalls_id.map(p => `<li>${p}</li>`).join('')}</ul></div>` : ''}
           ${examplesFor(r.e.id).length ? `<button type="button" class="ex-btn" data-ex="${r.e.id}" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M8 9h3M8 14h3"/></svg>Lihat contoh gambar (${examplesFor(r.e.id).length})</button>` : '<p class="ex-none">Contoh gambar untuk entitas ini belum tersedia.</p>'}
@@ -878,32 +1110,32 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
         </div>`;
       row.querySelector('.row-cmp').addEventListener('click', () => openCompare(r.e.id));
       const exb = row.querySelector('.ex-btn'); if (exb) exb.addEventListener('click', () => openGallery(r.e));
-      row.querySelector('.row-head').addEventListener('click', ev => { const body = row.querySelector('.row-body'); body.hidden = !body.hidden; ev.currentTarget.setAttribute('aria-expanded', String(!body.hidden)); });
-      rankEl.appendChild(row);
+      row.querySelector('.row-head').addEventListener('click', ev => { const body = row.querySelector('.row-body'); body.hidden = !body.hidden; ev.currentTarget.setAttribute('aria-expanded', String(!body.hidden)); if (!body.hidden) openId = r.e.id; });
+      box.appendChild(row);
     });
-    if (filled && live.length) {
+    if (live.length) {
       const groups = new Set(top.filter(r => tieCount(r.total) > 1).map(r => r.total)).size;
-      const tn = document.createElement('p'); tn.className = 'tie-note';
-      if (groups) tn.textContent = `Ada ${groups} kelompok skor seri. Entitas dalam satu kelompok seri setara menurut fitur yang diisi; urutan di dalamnya tidak bermakna.` + (hiddenTies > 0 ? ` ${hiddenTies} entitas lain juga berskor ${cutScore > 0 ? '+' : ''}${cutScore} (lihat "Dipertimbangkan").` : '');
-      if (tn.textContent) rankEl.appendChild(tn);
-    }
+      if (groups) { const tn = document.createElement('p'); tn.className = 'tie-note';
+        tn.textContent = `Kurung = skor seri (${groups} kelompok). Entitas dalam satu kelompok seri setara menurut fitur yang diisi; urutan di dalamnya tidak bermakna.` + (hiddenTies > 0 ? ` ${hiddenTies} entitas lain juga berskor ${cutScore} (lihat "Dipertimbangkan").` : '');
+        rankEl.appendChild(tn); }
+    } else rankEl.innerHTML = '<p class="empty">Semua entitas disingkirkan oleh isian saat ini. Periksa kembali fitur yang diisi; daftar di bawah menunjukkan fitur mana yang menyingkirkan tiap entitas.</p>';
     const cutoff = top.length ? top[top.length - 1].total : -Infinity;
     const nearMiss = excl.map(r => Object.assign({}, r, { raw: r.total - r.hard.reduce((s, h) => s + h.w, 0) })).filter(r => r.raw >= cutoff).sort((a, b) => b.raw - a.raw).slice(0, 3);
     nearMiss.forEach(r => {
       const row = document.createElement('div'); row.className = 'row excluded';
-      row.innerHTML = `<div class="row-head" style="cursor:default;opacity:.75"><span class="n mono">—</span>
+      row.innerHTML = `<div class="row-head"><span class="n mono">—</span>
         <span class="name"><span class="en">${r.e.name_en}</span><span class="id">Disingkirkan: ${r.hard.map(h => `${lab(F[h.feat])} = ${labelOf(h.feat, h.v)}${h.note ? ` (${h.note})` : ''}`).join('; ')}</span></span>
-        <span class="meta"><span class="score mono" title="skor tanpa hard constraint">${r.raw > 0 ? '+' : ''}${r.raw}*</span>${behaviourPill(r.e.behaviour)}</span></div>`;
+        <span></span><span class="score mono" title="skor tanpa hard constraint">${r.raw}*</span></div>`;
       rankEl.appendChild(row);
     });
-    if (nearMiss.length) { const n = document.createElement('p'); n.className = 'empty'; n.style.marginTop = '6px'; n.style.fontSize = '.8rem'; n.textContent = '* Skor yang akan dicapai tanpa fitur yang menyingkirkannya. Periksa kembali fitur tersebut bila entitas ini secara klinis dicurigai.'; rankEl.appendChild(n); }
-    document.getElementById('low-list').innerHTML = live.slice(top.length).map(r => `<li><span class="mono" style="color:var(--muted)">${rankOf(r)}.</span> ${r.e.name_en} <span class="mono" style="color:var(--muted)">${r.total > 0 ? '+' : ''}${r.total}</span></li>`).join('') || '<li class="empty">—</li>';
-    document.getElementById('excl-list').innerHTML = excl.map(r => `<li>${r.e.name_en} <span style="color:var(--muted)">— ${r.hard.map(h => `${lab(F[h.feat])}: ${labelOf(h.feat, h.v)}`).join('; ')}</span></li>`).join('') || '<li class="empty">—</li>';
+    if (nearMiss.length) { const n = document.createElement('p'); n.className = 'tie-note'; n.textContent = '* Skor yang akan dicapai tanpa fitur yang menyingkirkannya. Periksa kembali fitur tersebut bila entitas ini secara klinis dicurigai.'; rankEl.appendChild(n); }
+    $('low-list').innerHTML = live.slice(top.length).map(r => `<li><span class="mono" style="color:var(--muted)">${snap.rk.get(r.e.id)}.</span> ${r.e.name_en} <span class="mono" style="color:var(--muted)">${signed(r.total)}</span></li>`).join('') || '<li class="empty">—</li>';
+    $('excl-list').innerHTML = excl.map(r => `<li>${r.e.name_en} <span style="color:var(--muted)">— ${r.hard.map(h => `${lab(F[h.feat])}: ${labelOf(h.feat, h.v)}`).join('; ')}</span></li>`).join('') || '<li class="empty">—</li>';
     const nq = nextQuestions(inp, live);
-    const nqEl = document.getElementById('nextq');
-    nqEl.innerHTML = nq.length ? nq.map(q => `<button type="button" data-code="${q.code}">▸ ${q.label}</button>`).join('') + `<p class="empty" style="font-size:.82rem">Fitur yang, jika diisi, paling mengubah selisih skor di antara lima teratas. Ketuk untuk mengisi.</p>`
-      : `<p class="empty">${filled ? 'Semua fitur utama sudah diisi.' : 'Mulai dengan usia, lokasi, dan densitas.'}</p>`;
-    nqEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { showStep('st-feat'); openSheet(b.dataset.code); }));
+    const nqEl = $('nextq');
+    nqEl.innerHTML = nq.length ? nq.map(q => `<button type="button" data-code="${q.code}">▸ ${q.label}</button>`).join('') + `<p class="empty" style="font-size:14px">Fitur yang, jika diisi, paling mengubah selisih skor di antara lima teratas. Ketuk untuk mengisi.</p>`
+      : `<p class="empty">Semua fitur utama sudah diisi.</p>`;
+    nqEl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => goFeat(b.dataset.code)));
   }
 
   // ---------- entity comparison: a read-only view of the same weights for two or three chosen entities.
@@ -1138,7 +1370,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     pracEl.innerHTML = `<div class="panel-head" style="margin:0"><h2 tabindex="-1">Latihan membaca · gambar ${prac.done}</h2><button type="button" class="btn" id="prac-exit">Keluar latihan</button></div>
       <figure class="prac-fig"><button type="button" id="prac-zoom" aria-label="Perbesar gambar"><img src="${esc(rec.file)}" alt="Radiograf latihan; entitas disembunyikan sampai jawaban dibuka" decoding="async"></button>
         <figcaption class="att">${credit}${prac.revealed ? '' : ' · judul berkas disembunyikan sampai jawaban dibuka'}</figcaption></figure>
-      ${prac.revealed ? '' : `<p class="prac-tip">Baca gambar ini, lalu isi fitur yang tampak di tab <b>Fitur</b>. Usia dan riwayat klinis tidak diberikan: kosongkan, atau perkirakan dari fisis. Sumbu A dan B boleh dilihat sebelum membuka jawaban.</p>`}
+      ${prac.revealed ? '' : `<p class="prac-tip">Baca gambar ini, lalu isi fitur yang tampak di tab <b>Fitur</b>. Usia dan riwayat klinis tidak diberikan: kosongkan, atau perkirakan dari fisis. Tab <b>Banding</b> (Sumbu A dan B) boleh dilihat sebelum membuka jawaban.</p>`}
       <div class="prac-acts">${prac.revealed ? `<button type="button" class="btn primary" id="prac-next">Gambar berikutnya</button>`
         : `<button type="button" class="btn primary" id="prac-reveal"${filled ? '' : ' disabled'}>Lihat jawaban</button><button type="button" class="btn" id="prac-skip">Lewati</button>${filled ? '' : '<span class="prac-tip">Isi minimal satu fitur.</span>'}`}</div>
       ${ans}
@@ -1172,7 +1404,6 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   const termBtns = document.querySelectorAll('[data-terms-opt]');
   function applyTerms() {
     termBtns.forEach(b => b.setAttribute('aria-checked', String(b.dataset.termsOpt === TERMS)));
-    for (const [code, spec] of Object.entries(F)) document.querySelector('#tile-' + code + ' .ttl').textContent = lab(spec);
   }
   termBtns.forEach(b => b.addEventListener('click', () => {
     TERMS = b.dataset.termsOpt;
@@ -1182,7 +1413,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
   applyTerms();
 
   // ---------- navigation
-  const STEPS = { 'st-feat': 'pane-feat', 'st-a': 'pane-a', 'st-b': 'pane-b' };
+  const STEPS = { 'st-feat': 'pane-feat', 'st-b': 'pane-b' };
   function showStep(id) { for (const [t, p] of Object.entries(STEPS)) { document.getElementById(t).setAttribute('aria-selected', String(t === id)); document.getElementById(p).hidden = p !== STEPS[id]; } window.scrollTo({ top: 0 }); }
   for (const t of Object.keys(STEPS)) document.getElementById(t).addEventListener('click', () => showStep(t));
   const VIEWS = { 'nav-work': 'view-work', 'nav-practice': 'view-work', 'nav-sources': 'view-sources', 'nav-about': 'view-about' };
