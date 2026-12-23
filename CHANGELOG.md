@@ -5,6 +5,21 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Changed (2026-12-23) — quality review of the 66 example images (no KB, weight, scoring or schema change)
+- All 66 approved images looked at again for resolution, artefacts, burnt-in marks and whether the lesion is visible.
+- **Same figure, higher resolution (14 images):** the JPEGs in the PMC Open Access bucket are scaled down; the article
+  PDF in the same bucket embeds the figure at up to 3 times the size. Source, author and licence are unchanged.
+- **White frame removed (6 images).**
+- **Captions corrected:** `osteosarcoma_conventional-1` said metaphysis and "child", but the lesion lies in the proximal
+  tibial diaphysis, the physes are closed and the source gives no age. `fibrous_dysplasia-3` no longer mentions an
+  arrow (the higher-resolution version has none).
+- **23 new candidates** (status `candidate`, not shown until the owner approves), all CC BY: better examples for ABC,
+  chondroblastoma, Ewing sarcoma, fibrous dysplasia, GCTB, LCH, osteoblastoma, osteoid osteoma, conventional and
+  telangiectatic osteosarcoma and tuberculosis, and first images for desmoplastic fibroma, periosteal osteosarcoma and
+  periosteal chondroma. 12 weak images stay visible until their replacements are approved.
+- Added `tools/refresh_images.py` and `tools/image_review_2026_12.json`. `data/images.json` is now v0.4.0; its record
+  fields are unchanged.
+
 ### Removed (2026-12-13) — image-search folders moved off `main` to branch `arsip/gambar-kandidat` (no data, weight or schema change)
 - `candidates/`, `candidates_pmc/`, `hires/` and `pool_sizes/` (1,305 files, about 170 MB) are deleted from `main`.
   They are kept unchanged on branch `arsip/gambar-kandidat`, created from `main` at `c5c63cb` (after PR #4 and #6). Git

@@ -1,5 +1,5 @@
 {
- "version": "0.3.1",
+ "version": "0.4.0",
  "note": "Example-image registry for the Sumbu B gallery. Separate from the knowledge base (kb-schema.json unchanged). Up to 3 radiographs per entity, freely licensed (CC0, public domain, CC BY, CC BY-SA). Only records with status 'approved' (owner-reviewed) are shown. Fields: file (path under web/), caption_id (our own words), site, source_title, source_url, author, repository, licence, licence_url, changes, status (candidate | approved | rejected). Selection rule (owner, 2026-11-17): only the most typical radiograph of each entity; images from sources that call the case atypical, unusual, rare-site, aggressive, giant, multifocal, a mimic or misdiagnosed are excluded.",
  "images": {
   "adamantinoma_ofd_spectrum": [
@@ -12,7 +12,7 @@
     "repository": "Diagnostics via PubMed Central (PMC12731842)",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diperkecil, bingkai putih dipotong",
     "status": "approved"
    },
    {
@@ -24,7 +24,7 @@
     "repository": "Case Reports in Orthopedics via PubMed Central (PMC6011161)",
     "licence": "CC BY 4.0",
     "licence_url": "http://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
    }
   ],
@@ -62,8 +62,32 @@
     "repository": "Pediatric Radiology via PubMed Central (PMC9360065)",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/aneurysmal_bone_cyst-4.jpg",
+    "caption_id": "Tibia proksimal lateral (laki-laki 16 tahun): lesi litik eksentrik, berbatas tegas, ekspansil di metafisis dengan cangkang kalsifikasi tipis di tepi (panah).",
+    "source_title": "Update on aneurysmal bone cyst: pathophysiology, histology, imaging and treatment (Pediatric Radiology, 2022), Fig. 12a",
+    "source_url": "https://doi.org/10.1007/s00247-022-05396-6",
+    "author": "Restrepo R, Zahrah D, Pelaez L et al.",
+    "repository": "Pediatric Radiology via PubMed Central (PMC9360065)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
+   },
+   {
+    "file": "img/aneurysmal_bone_cyst-5.jpg",
+    "caption_id": "Tibia proksimal AP (perempuan 10 tahun): lesi litik eksentrik, berbatas tegas, ekspansil di metadiafisis dekat fisis (bintang).",
+    "source_title": "Update on aneurysmal bone cyst: pathophysiology, histology, imaging and treatment (Pediatric Radiology, 2022), Fig. 3a",
+    "source_url": "https://doi.org/10.1007/s00247-022-05396-6",
+    "author": "Restrepo R, Zahrah D, Pelaez L et al.",
+    "repository": "Pediatric Radiology via PubMed Central (PMC9360065)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
    }
   ],
   "bone_infarct": [
@@ -88,7 +112,7 @@
     "repository": "Bone Reports via PubMed Central (PMC7905338)",
     "licence": "CC BY 4.0",
     "licence_url": "http://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diperkecil, bingkai putih dipotong",
     "status": "approved"
    },
    {
@@ -152,7 +176,7 @@
     "repository": "Cureus via PubMed Central (PMC10784761)",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
    }
   ],
@@ -182,6 +206,18 @@
     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
     "changes": "diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/chondroblastoma-2.jpg",
+    "caption_id": "Lutut kanan AP (laki-laki 16 tahun): lesi litik bulat eksentrik di epifisis femur distal, tanpa kalsifikasi atau halo sklerotik; fisis sudah menutup.",
+    "source_title": "EPIDEMOLOGICAL, RADIOGRAPHIC AND PROGNOSTIC EVALUATION OF CHONDROBLASTOMA (Acta Ortopedica Brasileira, 2025), Figure 3A",
+    "source_url": "https://doi.org/10.1590/1413-785220243201e283605",
+    "author": "Crisostomo B, Daou J, Garcia J et al.",
+    "repository": "Acta Ortopedica Brasileira via PubMed Central (PMC11978305)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
    }
   ],
   "chondromyxoid_fibroma": [
@@ -194,7 +230,7 @@
     "repository": "Journal of Cytology / Indian Academy of Cytologists via PubMed Central (PMC2983082)",
     "licence": "CC BY 2.0",
     "licence_url": "http://creativecommons.org/licenses/by/2.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
    }
   ],
@@ -208,7 +244,7 @@
     "repository": "Cancers via PubMed Central (PMC10046282)",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diperkecil, bingkai putih dipotong",
     "status": "approved"
    }
   ],
@@ -222,7 +258,7 @@
     "repository": "Cureus via PubMed Central (PMC10233321)",
     "licence": "CC BY 3.0",
     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
    },
    {
@@ -234,8 +270,22 @@
     "repository": "Diagnostics via PubMed Central (PMC10217758)",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
+   }
+  ],
+  "desmoplastic_fibroma": [
+   {
+    "file": "img/desmoplastic_fibroma-1.jpg",
+    "caption_id": "Femur distal AP dan lateral: lesi osteolitik eksentrik di kondilus medial tanpa reaksi periosteal.",
+    "source_title": "Extended curettage and heat ablation for desmoplastic fibroma of the distal femur with a 12-year follow-up period: A case report (Oncology Letters, 2014), Figure 1A and B",
+    "source_url": "https://doi.org/10.3892/ol.2014.2249",
+    "author": "Yokouchi M, Ueno Y, Nagano S et al.",
+    "repository": "Oncology Letters via PubMed Central (PMC4114711)",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
    }
   ],
   "enchondroma": [
@@ -314,6 +364,30 @@
     "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
     "changes": "diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/ewing_sarcoma-2.jpg",
+    "caption_id": "Femur kiri AP dan lateral (laki-laki 17 tahun): lesi litik permeatif di diafisis (panah) dengan reaksi periosteal onion-peel (kepala panah), segitiga Codman (panah lengkung) dan massa jaringan lunak (*).",
+    "source_title": "Imaging of ewing sarcoma: an updated analysis including presenting features, prognostic imaging biomarkers, and treatment response assessment (Skeletal Radiology, 2026), Fig. 1",
+    "source_url": "https://doi.org/10.1007/s00256-026-05238-8",
+    "author": "Matcuk G, Tivorsak T, Watterson C et al.",
+    "repository": "Skeletal Radiology via PubMed Central (PMC13369217)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "diperkecil",
+    "status": "candidate"
+   },
+   {
+    "file": "img/ewing_sarcoma-3.jpg",
+    "caption_id": "Femur distal kiri AP dan lateral (perempuan 15 tahun): lesi campuran sklerotik-lusen yang samar (panah) dengan segitiga Codman di medial (panah lengkung) dan reaksi periosteal sunburst di anterior (kepala panah).",
+    "source_title": "Imaging of ewing sarcoma: an updated analysis including presenting features, prognostic imaging biomarkers, and treatment response assessment (Skeletal Radiology, 2026), Fig. 3A and B",
+    "source_url": "https://doi.org/10.1007/s00256-026-05238-8",
+    "author": "Matcuk G, Tivorsak T, Watterson C et al.",
+    "repository": "Skeletal Radiology via PubMed Central (PMC13369217)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "diperkecil",
+    "status": "candidate"
    }
   ],
   "fibrous_dysplasia": [
@@ -326,7 +400,7 @@
     "repository": "Cureus via PubMed Central (PMC11009832)",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
    },
    {
@@ -343,15 +417,27 @@
    },
    {
     "file": "img/fibrous_dysplasia-3.jpg",
-    "caption_id": "Toraks lateral: lesi intrameduler ekspansil berlobulasi di iga dengan bagian tengah ground-glass dan korteks menipis (panah).",
+    "caption_id": "Toraks lateral: lesi intrameduler ekspansil berlobulasi di iga dengan bagian tengah ground-glass dan korteks menipis.",
     "source_title": "Monostotic Fibrous Dysplasia of the Rib: A Case Report (Case Reports in Orthopedics, 2012), Figure 1",
     "source_url": "https://doi.org/10.1155/2012/690914",
     "author": "Mahadevappa A, Patel S, Ravishankar S et al.",
     "repository": "Case Reports in Orthopedics via PubMed Central (PMC3529877)",
     "licence": "CC BY 3.0",
     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
-    "changes": "dipotong ke panel radiograf, diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/fibrous_dysplasia-4.jpg",
+    "caption_id": "Femur proksimal AP: lesi lusen intrameduler panjang berbatas tegas dengan tepi sklerotik di kolum hingga diafisis (panah).",
+    "source_title": "Multimodal Imaging of Osteosarcoma: From First Diagnosis to Radiomics (Cancers, 2025), Figure 1D",
+    "source_url": "https://doi.org/10.3390/cancers17040599",
+    "author": "Cè M, Cellina M, Ueanukul T et al.",
+    "repository": "Cancers via PubMed Central (PMC11852380)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "diperkecil",
+    "status": "candidate"
    }
   ],
   "giant_cell_tumour_of_bone": [
@@ -378,6 +464,42 @@
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
     "changes": "dipotong ke panel radiograf, diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/giant_cell_tumour_of_bone-3.jpg",
+    "caption_id": "Pergelangan tangan kanan AP dan lateral (laki-laki 43 tahun): lesi litik ekspansil di radius distal hingga subkondral dengan korteks menipis.",
+    "source_title": "Giant cell tumor of bone revisited (SICOT-J, 2017), Figure 5A and B",
+    "source_url": "https://doi.org/10.1051/sicotj/2017041",
+    "author": "Mavrogenis A, Igoumenou V, Megaloikonomos P et al.",
+    "repository": "SICOT-J via PubMed Central (PMC5598212)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
+   },
+   {
+    "file": "img/giant_cell_tumour_of_bone-4.jpg",
+    "caption_id": "Lutut kiri AP (laki-laki 46 tahun): lesi litik ekspansil di kondilus medial femur hingga subkondral.",
+    "source_title": "Giant cell tumor of bone revisited (SICOT-J, 2017), Figure 4A",
+    "source_url": "https://doi.org/10.1051/sicotj/2017041",
+    "author": "Mavrogenis A, Igoumenou V, Megaloikonomos P et al.",
+    "repository": "SICOT-J via PubMed Central (PMC5598212)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
+   },
+   {
+    "file": "img/giant_cell_tumour_of_bone-5.jpg",
+    "caption_id": "Lutut kiri AP dan lateral: lesi osteolitik soap-bubble dengan korteks menipis di epifisis tibia proksimal; lesi kecil lain di femur distal (panah).",
+    "source_title": "Radiological and pathological characteristics of giant cell tumor of bone treated with denosumab (Diagnostic Pathology, 2014), Figure 1A and B",
+    "source_url": "https://doi.org/10.1186/1746-1596-9-111",
+    "author": "Hakozaki M, Tajino T, Yamada H et al.",
+    "repository": "Diagnostic Pathology via PubMed Central (PMC4057823)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
    }
   ],
   "intraosseous_ganglion_geode": [
@@ -402,7 +524,7 @@
     "repository": "Case Reports in Orthopedics via PubMed Central (PMC4309300)",
     "licence": "CC BY 3.0",
     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
-    "changes": "diperkecil",
+    "changes": "diperkecil, bingkai putih dipotong",
     "status": "approved"
    },
    {
@@ -414,7 +536,7 @@
     "repository": "Cureus via PubMed Central (PMC11008917)",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
    }
   ],
@@ -478,8 +600,32 @@
     "repository": "Annals of Medicine and Surgery via PubMed Central (PMC6702438)",
     "licence": "CC BY 4.0",
     "licence_url": "http://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/langerhans_cell_histiocytosis-3.jpg",
+    "caption_id": "Lumbal lateral (perempuan 6 tahun): kolaps korpus vertebra L2 (vertebra plana) dengan diskus yang tetap terjaga.",
+    "source_title": "Current concepts for the diagnosis and management of eosinophilic granuloma of bone (Journal of Orthopaedics and Traumatology, 2016), Fig. 3a",
+    "source_url": "https://doi.org/10.1007/s10195-016-0434-7",
+    "author": "Angelini A, Mavrogenis A, Rimondi E et al.",
+    "repository": "Journal of Orthopaedics and Traumatology via PubMed Central (PMC5429252)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
+   },
+   {
+    "file": "img/langerhans_cell_histiocytosis-4.jpg",
+    "caption_id": "Panggul kiri AP (laki-laki 6 tahun): lesi osteolitik di ramus iskium kiri.",
+    "source_title": "Current concepts for the diagnosis and management of eosinophilic granuloma of bone (Journal of Orthopaedics and Traumatology, 2016), Fig. 4a",
+    "source_url": "https://doi.org/10.1007/s10195-016-0434-7",
+    "author": "Angelini A, Mavrogenis A, Rimondi E et al.",
+    "repository": "Journal of Orthopaedics and Traumatology via PubMed Central (PMC5429252)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
    }
   ],
   "non_ossifying_fibroma": [
@@ -532,6 +678,30 @@
     "licence_url": "http://creativecommons.org/licenses/by/4.0/",
     "changes": "diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/osteoblastoma-2.jpg",
+    "caption_id": "Siku AP dan lateral (laki-laki 22 tahun): lesi litik bulat berbatas tegas di humerus distal (panah).",
+    "source_title": "Osteoblastoma: When the Treatment Is Not Minimally Invasive, an Overview (Journal of Clinical Medicine, 2021), Figure 1A",
+    "source_url": "https://doi.org/10.3390/jcm10204645",
+    "author": "Zoccali C, Novello M, Arrigoni F et al.",
+    "repository": "Journal of Clinical Medicine via PubMed Central (PMC8540995)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
+   },
+   {
+    "file": "img/osteoblastoma-3.jpg",
+    "caption_id": "Panggul kanan AP: lesi osteolitik cukup berbatas tegas di trokanter mayor (panah).",
+    "source_title": "Osteoblastoma: When the Treatment Is Not Minimally Invasive, an Overview (Journal of Clinical Medicine, 2021), Figure 4, upper right panel",
+    "source_url": "https://doi.org/10.3390/jcm10204645",
+    "author": "Zoccali C, Novello M, Arrigoni F et al.",
+    "repository": "Journal of Clinical Medicine via PubMed Central (PMC8540995)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
    }
   ],
   "osteochondroma": [
@@ -582,8 +752,20 @@
     "repository": "The Indian Journal of Radiology & Imaging via PubMed Central (PMC2747406)",
     "licence": "CC BY 2.0",
     "licence_url": "http://creativecommons.org/licenses/by/2.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/osteoid_osteoma-2.jpg",
+    "caption_id": "Tibia (A, 14 tahun) dan femur proksimal (B, perempuan 18 tahun): nidus terkalsifikasi dikelilingi sklerosis reaktif dan penebalan korteks.",
+    "source_title": "Radiological Features of Osteoid Osteoma: Pictorial Review (Iranian Journal of Radiology, 2011), Figure 3",
+    "source_url": "https://doi.org/10.5812/kmp.iranjradiol.17351065.3392",
+    "author": "Hashemi J, Gharahdaghi M, Ansaripour E et al.",
+    "repository": "Iranian Journal of Radiology via PubMed Central (PMC3522328)",
+    "licence": "CC BY 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by/2.5/",
+    "changes": "diperkecil",
+    "status": "candidate"
    }
   ],
   "osteomyelitis": [
@@ -608,14 +790,14 @@
     "repository": "Journal of the Belgian Society of Radiology via PubMed Central (PMC6032807)",
     "licence": "CC BY 4.0",
     "licence_url": "http://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
    }
   ],
   "osteosarcoma_conventional": [
    {
     "file": "img/osteosarcoma_conventional-1.jpg",
-    "caption_id": "Tungkai lateral (anak): lesi campuran di metafisis tibia proksimal dengan matriks osteoid dan massa jaringan lunak.",
+    "caption_id": "Tungkai bawah lateral: lesi campuran litik-sklerotik di diafisis proksimal tibia dengan matriks osteoid dan massa jaringan lunak terosifikasi di posterior.",
     "source_title": "Osteosarcoma of the tibia.png",
     "source_url": "https://commons.wikimedia.org/wiki/File:Osteosarcoma_of_the_tibia.png",
     "author": "Yousef Samir",
@@ -636,6 +818,30 @@
     "licence_url": "https://creativecommons.org/licenses/by/4.0",
     "changes": "diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/osteosarcoma_conventional-3.jpg",
+    "caption_id": "Tibia (foto detail): osteosarkoma sklerotik dengan reaksi periosteal sunburst yang meluas ke jaringan lunak (panah).",
+    "source_title": "Multimodal Imaging of Osteosarcoma: From First Diagnosis to Radiomics (Cancers, 2025), Figure 1A",
+    "source_url": "https://doi.org/10.3390/cancers17040599",
+    "author": "Cè M, Cellina M, Ueanukul T et al.",
+    "repository": "Cancers via PubMed Central (PMC11852380)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
+   },
+   {
+    "file": "img/osteosarcoma_conventional-4.jpg",
+    "caption_id": "Femur distal kanan AP: osteosarkoma osteoblastik di metafisis dengan matriks osteoid dan reaksi periosteal sunburst.",
+    "source_title": "Multimodal Imaging of Osteosarcoma: From First Diagnosis to Radiomics (Cancers, 2025), Figure 17A",
+    "source_url": "https://doi.org/10.3390/cancers17040599",
+    "author": "Cè M, Cellina M, Ueanukul T et al.",
+    "repository": "Cancers via PubMed Central (PMC11852380)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "diperkecil",
+    "status": "candidate"
    }
   ],
   "osteosarcoma_parosteal": [
@@ -648,7 +854,7 @@
     "repository": "World Journal of Surgical Oncology via PubMed Central (PMC3850780)",
     "licence": "CC BY 2.0",
     "licence_url": "http://creativecommons.org/licenses/by/2.0",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
    },
    {
@@ -660,8 +866,34 @@
     "repository": "Sarcoma via PubMed Central (PMC2570438)",
     "licence": "CC BY 3.0",
     "licence_url": "https://creativecommons.org/licenses/by/3.0/",
-    "changes": "diperkecil",
+    "changes": "diperkecil, bingkai putih dipotong",
     "status": "approved"
+   }
+  ],
+  "osteosarcoma_periosteal": [
+   {
+    "file": "img/osteosarcoma_periosteal-1.jpg",
+    "caption_id": "Tibia AP dan lateral: korteks diafisis menebal dengan reaksi periosteal tegak lurus yang meluas ke jaringan lunak di sisi anteromedial.",
+    "source_title": "Reconstruction of bone defect with autograft fibula and retained part of tibia after marginal resection of periosteal osteosarcoma: a case report (World Journal of Surgical Oncology, 2015), Fig. 1",
+    "source_url": "https://doi.org/10.1186/s12957-015-0618-2",
+    "author": "Hu T, Chen W, Li J et al.",
+    "repository": "World Journal of Surgical Oncology via PubMed Central (PMC4474449)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "diperkecil",
+    "status": "candidate"
+   },
+   {
+    "file": "img/osteosarcoma_periosteal-2.jpg",
+    "caption_id": "Tungkai bawah AP dan lateral sebelum kemoterapi: penebalan korteks tibia yang tererosi oleh massa permukaan berbasis lebar (panah).",
+    "source_title": "Usefulness of Quantitative Bone Single Photon Emission Computed Tomography/Computed Tomography for Evaluating Response to Neoadjuvant Chemotherapy in a Patient with Periosteal Osteosarcoma (Cureus, 2018), Figure 1A",
+    "source_url": "https://doi.org/10.7759/cureus.3655",
+    "author": "Kitajima K, Futani H, Fujiwara M et al.",
+    "repository": "Cureus via PubMed Central (PMC6351107)",
+    "licence": "CC BY 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
    }
   ],
   "osteosarcoma_telangiectatic": [
@@ -676,6 +908,18 @@
     "licence_url": "http://creativecommons.org/licenses/by/3.0/",
     "changes": "diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/osteosarcoma_telangiectatic-2.jpg",
+    "caption_id": "Femur distal AP (laki-laki 17 tahun): lesi litik eksentrik geografik tanpa tepi sklerotik (bintang) dengan destruksi korteks, segitiga Codman (panah lengkung) dan massa jaringan lunak (panah putih).",
+    "source_title": "Update on aneurysmal bone cyst: pathophysiology, histology, imaging and treatment (Pediatric Radiology, 2022), Fig. 10a",
+    "source_url": "https://doi.org/10.1007/s00247-022-05396-6",
+    "author": "Restrepo R, Zahrah D, Pelaez L et al.",
+    "repository": "Pediatric Radiology via PubMed Central (PMC9360065)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "dipotong ke panel radiograf, diperkecil",
+    "status": "candidate"
    }
   ],
   "paget_disease": [
@@ -702,6 +946,20 @@
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "changes": "diperkecil",
     "status": "approved"
+   }
+  ],
+  "periosteal_chondroma": [
+   {
+    "file": "img/periosteal_chondroma-1.jpg",
+    "caption_id": "Humerus proksimal kiri AP (laki-laki 18 tahun): lekukan (saucerization) korteks di metafisis proksimal (panah).",
+    "source_title": "A case of benign periosteal chondroma seeding into humeral medullary bone via percutaneous needle biopsy tract (BJR Case Reports, 2015), Figure 1",
+    "source_url": "https://doi.org/10.1259/bjrcr.20150104",
+    "author": "Learmont J, Powell G, Slavin J et al.",
+    "repository": "BJR Case Reports via PubMed Central (PMC6159157)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "diperkecil",
+    "status": "candidate"
    }
   ],
   "plasmacytoma_myeloma": [
@@ -764,7 +1022,7 @@
     "repository": "Frontiers in Oncology via PubMed Central (PMC8415166)",
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-    "changes": "diperkecil",
+    "changes": "diambil dari PDF artikel (resolusi lebih tinggi), bingkai dipotong, diperkecil",
     "status": "approved"
    },
    {
@@ -830,6 +1088,30 @@
     "licence_url": "https://creativecommons.org/licenses/by/4.0",
     "changes": "diperkecil",
     "status": "approved"
+   },
+   {
+    "file": "img/skeletal_tuberculosis-2.jpg",
+    "caption_id": "Vertebra torakal AP dan lateral (laki-laki 3 tahun): massa jaringan lunak paravertebra T8-T11 dan kifosis akibat kolaps korpus T10 (panah).",
+    "source_title": "Tuberculosis revisted: classic imaging findings in childhood (Pediatric Radiology, 2023), Fig. 27",
+    "source_url": "https://doi.org/10.1007/s00247-023-05648-z",
+    "author": "Mahomed N, Kilborn T, Smit E et al.",
+    "repository": "Pediatric Radiology via PubMed Central (PMC10421797)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "diperkecil",
+    "status": "candidate"
+   },
+   {
+    "file": "img/skeletal_tuberculosis-3.jpg",
+    "caption_id": "Bahu kiri AP (perempuan 4 tahun): triad Phemister, yaitu osteoporosis juksta-artikular, erosi tulang perifer dan celah sendi menyempit, khas artritis tuberkulosa.",
+    "source_title": "Tuberculosis revisted: classic imaging findings in childhood (Pediatric Radiology, 2023), Fig. 35",
+    "source_url": "https://doi.org/10.1007/s00247-023-05648-z",
+    "author": "Mahomed N, Kilborn T, Smit E et al.",
+    "repository": "Pediatric Radiology via PubMed Central (PMC10421797)",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "diperkecil",
+    "status": "candidate"
    }
   ],
   "stress_fracture": [
@@ -854,7 +1136,7 @@
     "repository": "Wikimedia Commons",
     "licence": "CC BY 3.0",
     "licence_url": "https://creativecommons.org/licenses/by/3.0",
-    "changes": "diperkecil",
+    "changes": "diperkecil, bingkai putih dipotong",
     "status": "approved"
    }
   ]

@@ -17,7 +17,8 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
   - versi 23: mode "Latihan" (gambar contoh dengan entitas disembunyikan, tanpa penilaian per fitur);
   - versi 24: sakelar istilah ID / EN untuk label fitur dan nilai.
   Rincian dan hasil uji ada di `CHANGELOG.md`.
-- Galeri contoh gambar di Sumbu B: 66 gambar disetujui untuk 32 entitas (`data/images.json` v0.3.1).
+- Galeri contoh gambar di Sumbu B: 66 gambar disetujui untuk 32 entitas (`data/images.json` v0.4.0); 23 kandidat baru
+  dari tinjauan kualitas 23 Des 2026 menunggu persetujuan pemilik (`tools/image_review_2026_12.json`).
   Belum ada gambar: kondrosarkoma sel jernih, kondroma periosteal, hemangioma vertebra, fibroma desmoplastik,
   osteosarkoma periosteal.
 - Ringkasan "Deskripsi temuan" bergaya ekspertise sudah diterapkan (2026-11-19).

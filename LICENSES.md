@@ -79,6 +79,8 @@ source title with link, author(s), repository, licence with link, and changes ma
 | CC BY-SA 2.0 / 3.0 (incl. 3.0 DE) / 4.0 | 29 | As CC BY; a modified image (cropped/resized) is shared under the same licence — the app's image files are therefore offered under the image's own CC BY-SA licence, separate from the app's code/content licence |
 | CC0 / public domain | 2 | None (attribution kept as good practice) |
 
+- 2026-12-23: 23 candidates added to the registry (status `candidate`, not shown), all CC BY; the table counts approved
+  images only. Higher-resolution versions come from the same articles under the same licences.
 - Only CC0, public domain, CC BY and CC BY-SA are accepted for images (no NC, no ND, no "free use" or
   "no known restrictions" statements, no figures reprinted from third parties inside an article).
 - Candidate images screened but not used (`candidates/`, `candidates_pmc/`, full-resolution originals in `hires/`)

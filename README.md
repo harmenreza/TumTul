@@ -136,6 +136,7 @@ tools/fetch_commons.py, tools/fetch_pmc.py   candidate fetchers (run as GitHub A
                               branch arsip/gambar-kandidat since 2026-12-13; run the fetch workflows from that branch, never main
 tools/fetch_hires.py          fetches full-resolution originals of the picked images (GitHub Action)
 tools/assemble_images.py      picks + Indonesian captions -> web/img/ + data/images.json (crop, resize, attribution)
+tools/refresh_images.py       applies an image-review file (tools/image_review_*.json): higher-resolution versions, new candidates
 tools/image_picks.json, tools/image_captions_id.json   selected images per entity and our own captions
 web/index.html                built, self-contained prototype (published as a Claude artifact)
 design/mockup_input_template.html, design/mockup_input.html   design mockup of a redrawn input screen (2026-12-05): schematic radiograph + report sentence as the form; not part of the prototype
@@ -272,6 +273,13 @@ that calls the case atypical, unusual, rare-site, aggressive, mimic or misdiagno
 cropping; licence CC0 / public domain / CC BY / CC BY-SA only. Every image is approved by the owner before it is
 shown. Status 2026-11-17: 66 approved images for 32 of 37 entities; none yet for clear cell chondrosarcoma,
 periosteal chondroma, vertebral haemangioma, desmoplastic fibroma and periosteal osteosarcoma.
+
+Quality review 2026-12-23: all 66 images were looked at again. 14 were replaced by the same figure at higher
+resolution (taken from the article PDF), 6 lost a white frame, and 23 new candidates (status `candidate`, not shown)
+wait for the owner's approval; 12 weak images are listed for retirement once their replacements are approved. The list
+is `tools/image_review_2026_12.json`; `tools/refresh_images.py <that file>` rebuilds the files and the registry, and
+with `--approve` switches the approved set to 77 images for 35 entities. Still without a suitable open radiograph:
+clear cell chondrosarcoma and vertebral haemangioma.
 
 The approved images (`web/img/`) and their registry (`data/images.json`) stay on `main` and are all the build needs.
 The image-search working folders (`candidates/`, `candidates_pmc/`, `hires/`, `pool_sizes/`) were moved off `main`
