@@ -13,10 +13,11 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 - **Captions corrected:** `osteosarcoma_conventional-1` said metaphysis and "child", but the lesion lies in the proximal
   tibial diaphysis, the physes are closed and the source gives no age. `fibrous_dysplasia-3` no longer mentions an
   arrow (the higher-resolution version has none).
-- **23 new candidates** (status `candidate`, not shown until the owner approves), all CC BY: better examples for ABC,
+- **23 new images** (approved by the owner 2026-12-23), all CC BY: better examples for ABC,
   chondroblastoma, Ewing sarcoma, fibrous dysplasia, GCTB, LCH, osteoblastoma, osteoid osteoma, conventional and
   telangiectatic osteosarcoma and tuberculosis, and first images for desmoplastic fibroma, periosteal osteosarcoma and
-  periosteal chondroma. 12 weak images stay visible until their replacements are approved.
+  periosteal chondroma. 12 weak images are retired (status `rejected`, not shown).
+  Now 77 approved images for 35 entities, at most 3 each. LICENSES §6: CC BY 47, CC BY-SA 28, CC0/PD 2.
 - Added `tools/refresh_images.py` and `tools/image_review_2026_12.json`. `data/images.json` is now v0.4.0; its record
   fields are unchanged.
 
