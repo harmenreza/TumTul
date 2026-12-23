@@ -18,6 +18,8 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
   telangiectatic osteosarcoma and tuberculosis, and first images for desmoplastic fibroma, periosteal osteosarcoma and
   periosteal chondroma. 12 weak images are retired (status `rejected`, not shown).
   Now 77 approved images for 35 entities, at most 3 each. LICENSES §6: CC BY 47, CC BY-SA 28, CC0/PD 2.
+- Published 2026-12-23 as prototype artifact version 25 (public) after the owner's go-ahead: same interface and KB as
+  version 24, 77 images; the 12 retired image files were removed from the published page.
 - Added `tools/refresh_images.py` and `tools/image_review_2026_12.json`. `data/images.json` is now v0.4.0; its record
   fields are unchanged.
 

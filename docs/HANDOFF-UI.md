@@ -18,7 +18,8 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
   - versi 24: sakelar istilah ID / EN untuk label fitur dan nilai.
   Rincian dan hasil uji ada di `CHANGELOG.md`.
 - Galeri contoh gambar di Sumbu B: 77 gambar disetujui untuk 35 entitas (`data/images.json` v0.4.0), setelah tinjauan
-  kualitas 23 Des 2026 (`tools/image_review_2026_12.json`). Prototipe publik versi 24 masih memuat 66 gambar lama.
+  kualitas 23 Des 2026 (`tools/image_review_2026_12.json`). Prototipe publik versi 25 (23 Des 2026) memuat
+  77 gambar ini; antarmukanya sama dengan versi 24.
   Belum ada gambar: kondrosarkoma sel jernih dan hemangioma vertebra.
 - Ringkasan "Deskripsi temuan" bergaya ekspertise sudah diterapkan (2026-11-19).
 - Elemen visual orisinal yang sudah diterapkan (2026-11-19): lembar "Lokasi lesi" (diagram tulang potongan memanjang
