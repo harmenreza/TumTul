@@ -106,7 +106,7 @@ def main(spec_path, approve):
         new = {"file": f"img/{name}.jpg", "caption_id": s["caption_id"],
                "source_title": f'{a["title"]} ({a["journal"]}, {a["year"]}), {s["label"]}', "source_url": f'https://doi.org/{a["doi"]}',
                "author": a["author"], "repository": f'{a["journal"]} via PubMed Central ({pmcid})', "licence": a["licence"],
-               "licence_url": a["licence_url"], "changes": "dipotong ke panel radiograf, diperkecil" if s.get("crop") else "diperkecil",
+               "licence_url": a["licence_url"], "changes": s.get("changes") or ("dipotong ke panel radiograf, diperkecil" if s.get("crop") else "diperkecil"),
                "status": "approved" if approve else rec.get(name, {}).get("status", "candidate")}
         if name in rec: rec[name].update(new)
         else: images.setdefault(ent, []).append(new); rec[name] = new
