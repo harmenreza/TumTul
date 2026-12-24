@@ -5,6 +5,31 @@ versions follow SemVer. Data-schema changes are only recorded after owner approv
 
 ## [Unreleased] — 2026-11-16
 
+### Changed (2026-12-24) — KB 0.6.5: English entity names everywhere, Indonesian texts reworded (wording only)
+- Owner request: Indonesian entity names read oddly, and captions and descriptions of imaging findings should use the
+  wording common in Indonesian scientific papers, without ambiguous phrases.
+- **Entity names:** the prototype, the practice-case form and the scoring matrix show `name_en` only; the Indonesian
+  name under each ranked entity, in the practice answer, in the form's entity list and in the matrix detail line is
+  gone. `name_id` stays in the data (required by schema v1.2.0) but is no longer displayed.
+- **Texts:** 282 strings reworded in the two generators and `data/features.json` (all 37 definitions, 73 of 76
+  pitfalls, 172 weight notes and help texts), and all 91 captions in `data/images.json`. Diagnoses inside Indonesian
+  sentences use their English WHO names; "banding"/"mimic"/"meniru"/"vs" became "diagnosis banding"/"menyerupai";
+  telegraphic notes became full phrases; captions start with modality and projection. See README "Entity names and
+  wording". The caption of `osteosarcoma_conventional-1` keeps the content the owner approved on 2026-12-23
+  (proximal tibial diaphysis, no age word).
+- Findings sentence (`EK` in `web/template.html`): four phrases smoothed (surface lesion with continuity, expansion
+  with thinning of the cortex, spiculated periosteal reaction, periosteal reaction of undetermined pattern).
+- The same captions were replaced in `tools/image_captions_id.json` and `tools/image_review_2026_12*.json`, so a later
+  run of the image tools does not bring the old wording back.
+- **Unchanged, and checked:** every weight, prior, rule, `source_ids`, feature and value code, label and schema
+  field. A field-by-field comparison of all 37 entity files and `data/features.json` before and after shows
+  differences only in `definition_id`, `pitfalls_id`, `note_id` and `help_id`; in `data/images.json` only
+  `caption_id`. `validate_kb.py` OK, `score_smoke.py` 20/20, `apply_source_overrides.py --check` clean. Headless
+  check at 400 px (dark) and 1280 px (light): no script errors, no Indonesian entity name on the page.
+- `KB_VERSION` 0.6.4 → 0.6.5 because KB text changed; scores and rankings are identical to 0.6.0–0.6.4.
+- Not changed: feature and value labels (`label_id`), the UI wording, and the documents under `docs/`, which keep the
+  wording of their date. Not published: the public prototype stays at artifact version 27 until the owner allows it.
+
 ### Added (2026-12-23, evening) — first image for clear cell chondrosarcoma (no KB, weight or schema change)
 - Wider search at the owner's request: about 150 PMC open-access articles screened by licence and figure caption.
   `clear_cell_chondrosarcoma-1`: shoulder radiograph and axial CT of a lytic, calcified lesion of the proximal humeral

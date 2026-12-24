@@ -4,7 +4,7 @@
  "name_id": "Osteomielitis (termasuk abses Brodie)",
  "who_group": "non_neoplastic_or_secondary",
  "behaviour": "non_neoplastic",
- "definition_id": "Infeksi tulang, umumnya hematogen pada anak di metafisis; spektrum radiografik dari lesi litik agresif dengan periosteal lamelar hingga abses Brodie berbatas sklerotik yang dapat melintasi fisis.",
+ "definition_id": "Infeksi tulang; pada anak umumnya hematogen dan mengenai metafisis; spektrum radiografisnya bervariasi dari lesi litik agresif dengan reaksi periosteal lamelar hingga abses Brodie bertepi sklerotik yang dapat melintasi fisis.",
  "source_ids": [
   "S-01",
   "S-10",
@@ -23,7 +23,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Abses Brodie sering pada dewasa muda"
+    "note_id": "Abses Brodie sering dijumpai pada dewasa muda"
    },
    "40-59": {
     "weight": 1,
@@ -48,14 +48,14 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Osteomielitis hematogen metafisis khas pada skeletal imatur"
+    "note_id": "Osteomyelitis hematogen di metafisis khas sebelum maturitas skeletal"
    },
    "10-19_closed": {
     "weight": 1,
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Osteomielitis hematogen metafisis khas pada skeletal imatur"
+    "note_id": "Osteomyelitis hematogen di metafisis khas sebelum maturitas skeletal"
    }
   },
   "bone_class": {
@@ -70,7 +70,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Spondilodiskitis melibatkan diskus dan dua korpus"
+    "note_id": "Spondilodiskitis melibatkan diskus intervertebralis dan dua korpus vertebra yang berdekatan"
    },
    "flat_bone": {
     "weight": 0,
@@ -150,7 +150,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Osteomielitis kronik / sklerosing"
+    "note_id": "Osteomyelitis kronik atau sklerosing"
    }
   },
   "margin_lodwick": {
@@ -159,7 +159,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Abses Brodie: lusen dengan tepi sklerotik tebal"
+    "note_id": "Abses Brodie: lesi lusen dengan tepi sklerotik tebal"
    },
    "IB": {
     "weight": 0,
@@ -220,7 +220,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Pembengkakan jaringan lunak difus lebih khas daripada massa diskret"
+    "note_id": "Pembengkakan jaringan lunak difus lebih khas daripada massa yang berbatas jelas"
    }
   },
   "periosteal": {
@@ -259,7 +259,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -316,15 +316,15 @@
     ]
    },
    "weight": 1,
-   "note_id": "Kombinasi tanda agresif memberi yield tinggi untuk keganasan ATAU infeksi — infeksi tetap dalam banding",
+   "note_id": "Kombinasi tanda agresif mempunyai nilai diagnostik tinggi untuk keganasan atau infeksi; infeksi tetap termasuk dalam diagnosis banding",
    "source_ids": [
     "S-10"
    ]
   }
  ],
  "pitfalls_id": [
-  "Mimic terpenting Ewing sarcoma dan LCH pada anak, dan limfoma/metastasis pada dewasa.",
-  "Tuberkulosis tulang: destruksi dengan sedikit sklerosis reaktif dan periosteal minimal; penting di Indonesia."
+  "Merupakan diagnosis banding terpenting Ewing sarcoma dan LCH pada anak, serta lymphoma dan metastasis pada dewasa, karena gambarannya serupa.",
+  "Skeletal tuberculosis: destruksi dengan sedikit sklerosis reaktif dan reaksi periosteal minimal; penting di Indonesia."
  ],
  "aliases": [],
  "base_prior": 0,

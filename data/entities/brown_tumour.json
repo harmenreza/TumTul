@@ -4,7 +4,7 @@
  "name_id": "Brown tumor hiperparatiroidisme",
  "who_group": "non_neoplastic_or_secondary",
  "behaviour": "non_neoplastic",
- "definition_id": "Lesi reparatif kaya sel raksasa akibat hiperparatiroidisme (primer atau sekunder pada gagal ginjal); lesi litik ekspansil berbatas tegas, sering multipel, dengan tanda resorpsi subperiosteal di tempat lain.",
+ "definition_id": "Lesi reparatif kaya sel raksasa akibat hiperparatiroidisme (primer, atau sekunder pada gagal ginjal); tampak sebagai lesi litik ekspansil berbatas tegas, sering multipel, disertai tanda resorpsi subperiosteal di lokasi lain.",
  "source_ids": [
   "S-01"
  ],
@@ -79,7 +79,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Cari resorpsi subperiosteal falang radial"
+    "note_id": "Cari resorpsi subperiosteal di sisi radial falang"
    },
    "spine_body": {
     "weight": 0,
@@ -164,7 +164,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Sklerosis hanya setelah terapi hiperparatiroidisme"
+    "note_id": "Sklerosis hanya tampak setelah terapi hiperparatiroidisme"
    }
   },
   "margin_lodwick": {
@@ -223,14 +223,14 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Terputus fokal lazim pada fraktur patologis"
+    "note_id": "Korteks terputus fokal lazim dijumpai pada fraktur patologis"
    },
    "destruction": {
     "weight": -2,
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Destruksi luas dapat tampak pada fraktur patologis melalui lesi"
+    "note_id": "Destruksi luas dapat tampak bila terjadi fraktur patologis pada lesi"
    }
   },
   "soft_tissue_mass": {
@@ -239,7 +239,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Komponen jaringan lunak dapat muncul pada fraktur patologis melalui lesi"
+    "note_id": "Komponen jaringan lunak dapat tampak bila terjadi fraktur patologis pada lesi"
    }
   },
   "periosteal": {
@@ -278,7 +278,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -313,13 +313,13 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Multipel pada pasien dengan osteodistrofi renal / hiperparatiroidisme"
+    "note_id": "Multipel pada pasien dengan osteodistrofi renal atau hiperparatiroidisme"
    }
   }
  },
  "pitfalls_id": [
-  "Secara histologis dan radiologis tidak dapat dibedakan dari GCTB tanpa konteks biokimia (kalsium, PTH).",
-  "Cari resorpsi subperiosteal, 'rugger jersey spine', dan 'salt-and-pepper skull'."
+  "Tanpa data biokimia (kadar kalsium dan PTH), tidak dapat dibedakan dari GCTB, baik secara histologis maupun radiologis.",
+  "Cari resorpsi subperiosteal, rugger-jersey spine, dan salt-and-pepper skull."
  ],
  "rules": [],
  "aliases": [],

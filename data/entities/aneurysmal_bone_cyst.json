@@ -7,7 +7,7 @@
  ],
  "who_group": "osteoclastic_giant_cell_rich",
  "behaviour": "benign",
- "definition_id": "Lesi kistik multilokuler berisi darah yang ekspansil dan eksentrik, umumnya pada dua dekade pertama; dapat primer atau sekunder terhadap lesi lain.",
+ "definition_id": "Lesi kistik multilokuler berisi darah yang ekspansil dan eksentrik, umumnya dijumpai pada dua dekade pertama; dapat bersifat primer atau sekunder terhadap lesi lain.",
  "source_ids": [
   "S-01",
   "S-06",
@@ -78,7 +78,7 @@
     "source_ids": [
      "S-20"
     ],
-    "note_id": "Predileksi elemen posterior vertebra"
+    "note_id": "Predileksi pada elemen posterior vertebra"
    },
    "flat_bone": {
     "weight": 1,
@@ -206,7 +206,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Dapat tampak agresif karena ekspansi cepat"
+    "note_id": "Dapat tampak agresif karena ekspansi yang cepat"
    },
    "II": {
     "weight": -2,
@@ -237,7 +237,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Ekspansi 'balon' dengan cangkang tipis"
+    "note_id": "Ekspansi menyerupai balon (ballooning) dengan cangkang tipis"
    },
    "focal_breach": {
     "weight": 0,
@@ -311,7 +311,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -346,8 +346,8 @@
   }
  },
  "pitfalls_id": [
-  "Osteosarkoma telangiektatik adalah mimic terpenting: cari matriks dan komponen padat.",
-  "ABC sekunder dapat menumpangi GCTB, osteoblastoma, kondroblastoma."
+  "Telangiectatic osteosarcoma merupakan diagnosis banding terpenting karena gambarannya serupa: cari matriks dan komponen padat.",
+  "ABC sekunder dapat menyertai GCTB, osteoblastoma, dan chondroblastoma."
  ],
  "rules": [],
  "base_prior": 0,

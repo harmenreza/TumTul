@@ -7,7 +7,7 @@
  ],
  "who_group": "chondrogenic",
  "behaviour": "benign",
- "definition_id": "Pertumbuhan tulang bertutup tulang rawan di permukaan metafisis yang korteks dan ruang medulernya menyambung dengan tulang induk; tumor tulang jinak tersering pada anak.",
+ "definition_id": "Tonjolan tulang bertudung kartilago (cartilage cap) di permukaan metafisis, dengan korteks dan rongga medula yang berkesinambungan dengan tulang induk; tumor tulang jinak tersering pada anak.",
  "source_ids": [
   "S-01",
   "S-04",
@@ -28,7 +28,7 @@
      "S-01",
      "S-04"
     ],
-    "note_id": "Sering ditemukan insidental pada dewasa muda"
+    "note_id": "Sering ditemukan secara insidental pada dewasa muda"
    },
    "40-59": {
     "weight": 0,
@@ -57,7 +57,7 @@
      "S-01",
      "S-04"
     ],
-    "note_id": "Pertumbuhan berhenti pada maturitas skeletal"
+    "note_id": "Pertumbuhan berhenti saat maturitas skeletal tercapai"
    },
    "10-19_closed": {
     "weight": 2,
@@ -65,7 +65,7 @@
      "S-01",
      "S-04"
     ],
-    "note_id": "Pertumbuhan berhenti pada maturitas skeletal"
+    "note_id": "Pertumbuhan berhenti saat maturitas skeletal tercapai"
    }
   },
   "bone_class": {
@@ -135,7 +135,7 @@
      "S-01",
      "S-04"
     ],
-    "note_id": "Lesi permukaan dengan kontinuitas korteks–meduler ke tulang induk"
+    "note_id": "Lesi permukaan dengan kontinuitas korteks dan medula terhadap tulang induk"
    },
    "central": {
     "weight": -5,
@@ -164,7 +164,7 @@
      "S-01",
      "S-26"
     ],
-    "note_id": "Kontinuitas korteks–meduler dengan tulang induk adalah ciri khas"
+    "note_id": "Kontinuitas korteks dan medula dengan tulang induk merupakan ciri khas"
    }
   },
   "density": {
@@ -174,7 +174,7 @@
      "S-01",
      "S-04"
     ],
-    "note_id": "Tonjolan tulang matur, densitas setara tulang induk"
+    "note_id": "Tonjolan tulang matur dengan densitas setara tulang induk"
    },
    "mixed": {
     "weight": 1,
@@ -211,7 +211,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Osteokondroma tidak mengerosi korteks induk"
+    "note_id": "Osteochondroma tidak mengerosi korteks tulang induk"
    }
   },
   "soft_tissue_mass": {
@@ -227,7 +227,7 @@
     "source_ids": [
      "S-26"
     ],
-    "note_id": "Massa jaringan lunak / tutup rawan tebal pada dewasa: curigai transformasi ke kondrosarkoma sekunder"
+    "note_id": "Massa jaringan lunak atau cartilage cap yang tebal pada dewasa: curigai transformasi menjadi chondrosarcoma sekunder"
    }
   },
   "periosteal": {
@@ -264,7 +264,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -308,8 +308,8 @@
   }
  },
  "pitfalls_id": [
-  "Pertumbuhan atau nyeri baru setelah maturitas skeletal harus memicu penilaian tebal tutup rawan dengan MRI (S-26).",
-  "BPOP (Nora) dan parosteal osteosarkoma tidak memiliki kontinuitas meduler."
+  "Pertumbuhan lesi atau nyeri yang baru timbul setelah maturitas skeletal mengharuskan penilaian ketebalan cartilage cap dengan MRI (S-26).",
+  "BPOP (lesi Nora) dan parosteal osteosarcoma tidak memiliki kontinuitas medula dengan tulang induk."
  ],
  "rules": [],
  "base_prior": 0,

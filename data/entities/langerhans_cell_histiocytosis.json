@@ -8,7 +8,7 @@
  ],
  "who_group": "haematopoietic",
  "behaviour": "intermediate_locally_aggressive",
- "definition_id": "Proliferasi klonal histiosit Langerhans pada anak; lesi litik yang tampilannya bervariasi dari berbatas tegas hingga agresif, dengan predileksi kalvaria, tulang panjang diafisis, dan korpus vertebra (vertebra plana).",
+ "definition_id": "Proliferasi klonal sel histiosit Langerhans pada anak; tampak sebagai lesi litik dengan gambaran bervariasi, dari berbatas tegas hingga agresif, dengan predileksi pada kalvaria, diafisis tulang panjang, dan korpus vertebra (vertebra plana).",
  "source_ids": [
   "S-01",
   "S-23",
@@ -73,7 +73,7 @@
      "S-01",
      "S-23"
     ],
-    "note_id": "Lesi litik soliter kalvaria dengan tepi bevel"
+    "note_id": "Lesi litik soliter di kalvaria dengan tepi miring (bevelled edge)"
    },
    "long_bone": {
     "weight": 2,
@@ -102,7 +102,7 @@
     "source_ids": [
      "S-21"
     ],
-    "note_id": "Entitas tersering di klavikula pada seri 113 kasus"
+    "note_id": "Entitas tersering di klavikula dalam satu seri 113 kasus"
    }
   },
   "longitudinal": {
@@ -196,7 +196,7 @@
      "S-01",
      "S-23"
     ],
-    "note_id": "Tepi sklerotik muncul saat penyembuhan"
+    "note_id": "Tepi sklerotik tampak pada fase penyembuhan"
    },
    "IC": {
     "weight": 2,
@@ -211,7 +211,7 @@
      "S-01",
      "S-23"
     ],
-    "note_id": "Dapat tampak agresif dan meniru Ewing atau osteomielitis"
+    "note_id": "Dapat tampak agresif dan menyerupai Ewing sarcoma atau osteomyelitis"
    },
    "III": {
     "weight": 0,
@@ -227,7 +227,7 @@
     "source_ids": [
      "S-23"
     ],
-    "note_id": "Scalloping endosteal memberi 'budding appearance' di tulang panjang"
+    "note_id": "Endosteal scalloping memberi gambaran budding appearance di tulang panjang"
    },
    "focal_breach": {
     "weight": 1,
@@ -308,7 +308,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -352,8 +352,8 @@
   }
  },
  "pitfalls_id": [
-  "'Great mimicker': banding meliputi Ewing, osteomielitis, dan limfoma pada anak.",
-  "Pola skeletal pada anak menyerupai mieloma pada dewasa (S-23)."
+  "Dikenal sebagai 'great mimicker': diagnosis banding pada anak meliputi Ewing sarcoma, osteomyelitis, dan lymphoma.",
+  "Pola keterlibatan skeletal pada anak menyerupai plasma cell myeloma pada dewasa (S-23)."
  ],
  "rules": [],
  "base_prior": 0,

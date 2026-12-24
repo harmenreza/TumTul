@@ -7,7 +7,7 @@
  ],
  "who_group": "other_mesenchymal",
  "behaviour": "benign",
- "definition_id": "Lesi fibro-oseus jinak akibat mutasi GNAS di mana tulang normal diganti jaringan fibrosa dengan trabekula imatur; matriks ground-glass klasik, dapat mono- atau poliostotik.",
+ "definition_id": "Lesi fibro-oseus jinak akibat mutasi GNAS; tulang normal digantikan oleh jaringan fibrosa dengan trabekula imatur; matriks ground-glass merupakan gambaran klasik; dapat monostotik atau poliostotik.",
  "source_ids": [
   "S-01",
   "S-22"
@@ -309,7 +309,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -319,7 +319,7 @@
      "S-01",
      "S-22"
     ],
-    "note_id": "Matriks ground-glass adalah ciri khas, meski tidak selalu ada"
+    "note_id": "Matriks ground-glass merupakan ciri khas, meskipun tidak selalu tampak"
    },
    "none": {
     "weight": 1,
@@ -334,7 +334,7 @@
      "S-01",
      "S-22"
     ],
-    "note_id": "Fokus fibrokartilago dapat memberi kalsifikasi kondroid"
+    "note_id": "Fokus fibrokartilago dapat menimbulkan kalsifikasi berpola kondroid"
    },
    "osteoid": {
     "weight": -2,
@@ -351,13 +351,13 @@
      "S-01",
      "S-22"
     ],
-    "note_id": "Poliostotik: pertimbangkan McCune-Albright / Mazabraud"
+    "note_id": "Poliostotik: pertimbangkan sindrom McCune–Albright atau sindrom Mazabraud"
    }
   }
  },
  "pitfalls_id": [
-  "Lesi tanpa ground-glass dapat meniru kista atau NOF.",
-  "Transformasi ganas sangat jarang; nyeri baru atau destruksi korteks perlu evaluasi."
+  "Lesi tanpa matriks ground-glass dapat menyerupai kista atau NOF.",
+  "Transformasi ganas sangat jarang; nyeri yang baru timbul atau destruksi korteks memerlukan evaluasi lebih lanjut."
  ],
  "rules": [],
  "base_prior": 0,

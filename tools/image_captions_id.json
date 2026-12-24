@@ -1,132 +1,132 @@
 {
  "adamantinoma_ofd_spectrum": [
-  "Tibia, AP dan lateral (perempuan 38 tahun): lesi litik multilokuler berbasis korteks di diafisis tibia (panah).",
-  "Tibia AP: lesi litik memanjang dengan gelembung multilokuler dan ekspansi korteks sepanjang diafisis tibia."
+  "Radiograf tibia proyeksi AP dan lateral (perempuan, 38 tahun): lesi litik multilokuler yang berpusat di korteks diafisis tibia (panah).",
+  "Radiograf tibia proyeksi AP: lesi litik multilokuler yang memanjang di sepanjang diafisis tibia, disertai ekspansi korteks."
  ],
  "aneurysmal_bone_cyst": [
-  "Fibula proksimal, AP dan lateral: lesi litik ekspansil di metafisis dengan septa tipis dan cangkang korteks menipis.",
-  "Pergelangan kaki AP dan lateral: lesi litik ekspansil berseptasi di metafisis tibia distal, disertai fraktur.",
-  "Femur distal AP (perempuan 14 tahun): lesi litik eksentrik, berbatas tegas, ekspansil di metafisis dengan perluasan ke epifisis (bintang)."
+  "Radiograf fibula proksimal proyeksi AP dan lateral: lesi litik ekspansil di metafisis dengan septa tipis dan cangkang korteks yang menipis.",
+  "Radiograf pergelangan kaki proyeksi AP dan lateral: lesi litik ekspansil bersepta di metafisis tibia distal, disertai fraktur.",
+  "Radiograf femur distal proyeksi AP (perempuan, 14 tahun): lesi litik eksentrik, ekspansil, dan berbatas tegas di metafisis yang meluas ke epifisis (bintang)."
  ],
  "bone_infarct": [
-  "Humerus proksimal AP: kalsifikasi serpiginosa intrameduler di metadiafisis (lingkaran), tanpa ekspansi atau scalloping.",
-  "Femur distal AP: lusensi dan sklerosis berbentuk selubung di dalam rongga meduler diafisis-metafisis (panah).",
-  "Kedua lutut AP (penyandang anemia sel sabit): infark meduler bilateral di metafisis femur distal dan tibia proksimal."
+  "Radiograf humerus proksimal proyeksi AP: kalsifikasi serpiginosa intrameduler di metadiafisis (lingkaran), tanpa ekspansi tulang maupun endosteal scalloping.",
+  "Radiograf femur distal proyeksi AP: area lusen yang dikelilingi sklerosis menyerupai selubung di dalam rongga medula diafisis hingga metafisis (panah).",
+  "Radiograf kedua lutut proyeksi AP (pasien anemia sel sabit): medullary bone infarct bilateral di metafisis femur distal dan tibia proksimal."
  ],
  "bone_metastasis": [
-  "Pelvis AP: lesi osteolitik besar di os ilium kanan dekat sendi sakroiliaka (panah).",
-  "Pelvis AP (karsinoma prostat): metastasis osteoblastik multipel di sakrum, ilium, dan os iskium.",
-  "Panggul kiri AP (karsinoma lambung): metastasis multipel campuran litik-sklerotik di pelvis dan femur proksimal."
+  "Radiograf pelvis proyeksi AP: lesi osteolitik berukuran besar di ilium kanan dekat sendi sakroiliaka (panah).",
+  "Radiograf pelvis proyeksi AP (pasien karsinoma prostat): metastasis osteoblastik multipel di sakrum, ilium, dan iskium.",
+  "Radiograf sendi panggul kiri proyeksi AP (pasien karsinoma lambung): metastasis multipel campuran litik–sklerotik di pelvis dan femur proksimal."
  ],
  "bpop_nora_lesion": [
-  "Tangan AP dan oblik: lesi terkalsifikasi di permukaan diafisis tulang tangan (panah)."
+  "Radiograf tangan proyeksi AP dan oblik: lesi terkalsifikasi di permukaan diafisis tulang tubular tangan (panah)."
  ],
  "brown_tumour": [
-  "Kedua tangan PA: lesi litik kecil berbatas tegas di falang dan metakarpal (panah) pada hiperparatiroidisme."
+  "Radiograf kedua tangan proyeksi PA (pasien hiperparatiroidisme): lesi litik kecil berbatas tegas di falang dan metakarpal (panah)."
  ],
  "chondroblastoma": [
-  "Lutut AP dan lateral: lusensi fokal di epifisis tibia proksimal (panah) pada pasien dengan fisis terbuka."
+  "Radiograf lutut proyeksi AP dan lateral: fokus lusen di epifisis tibia proksimal (panah) pada pasien dengan fisis terbuka."
  ],
  "chondromyxoid_fibroma": [
-  "Lutut lateral: lesi litik eksentrik ekspansil dengan tepi sklerotik di epimetafisis femur distal."
+  "Radiograf lutut proyeksi lateral: lesi litik eksentrik dan ekspansil dengan tepi sklerotik di epimetafisis femur distal."
  ],
  "chondrosarcoma_central": [
-  "Bahu AP (perempuan 59 tahun, tumor kartilaginosa atipik): lesi intrameduler humerus proksimal dengan matriks kondroid ring-and-arc."
+  "Radiograf bahu proyeksi AP (perempuan, 59 tahun; atypical cartilaginous tumour): lesi intrameduler di humerus proksimal dengan matriks kondroid berpola ring-and-arc."
  ],
  "chordoma": [
-  "Lumbosakral AP dan lateral: lesi litik ekspansil di sakrum (panah putih).",
-  "Pelvis AP: destruksi litik sakrum di garis tengah dengan massa jaringan lunak presakral (panah)."
+  "Radiograf vertebra lumbosakral proyeksi AP dan lateral: lesi litik ekspansil di sakrum (panah putih).",
+  "Radiograf pelvis proyeksi AP: destruksi litik sakrum di garis tengah disertai massa jaringan lunak presakral (panah)."
  ],
  "enchondroma": [
-  "Tibia proksimal AP dan lateral (83 tahun): kalsifikasi ring-and-arc intrameduler tanpa ekspansi atau destruksi korteks.",
-  "Humerus proksimal (temuan kebetulan pada foto toraks): matriks kondroid berbintik di metadiafisis.",
-  "Metakarpal III: lesi lusen ekspansil dengan korteks sangat menipis dan fraktur patologis, tipikal enkondroma tangan."
+  "Radiograf tibia proksimal proyeksi AP dan lateral (83 tahun): kalsifikasi intrameduler berpola ring-and-arc tanpa ekspansi tulang maupun destruksi korteks.",
+  "Radiograf humerus proksimal (temuan insidental pada radiograf toraks): matriks kondroid berbintik (stippled) di metadiafisis.",
+  "Radiograf metakarpal III: lesi lusen ekspansil dengan korteks yang sangat menipis dan fraktur patologis; gambaran khas enchondroma pada tangan."
  ],
  "enostosis": [
-  "Metakarpal I, dua proyeksi: fokus sklerotik homogen kecil di tulang spongiosa dengan tepi berserabut.",
-  "Kedua tangan PA: fokus sklerotik kecil multipel periartikular (osteopoikilosis = enostosis multipel)."
+  "Radiograf metakarpal I dalam dua proyeksi: fokus sklerotik kecil dan homogen di tulang spongiosa dengan tepi berspikula halus (thorny radiation).",
+  "Radiograf kedua tangan proyeksi PA: fokus sklerotik kecil multipel di daerah periartikular (osteopoikilosis, yaitu enostosis multipel)."
  ],
  "ewing_sarcoma": [
-  "Tungkai bawah lateral (anak): lesi di diafisis tibia (panah)."
+  "Radiograf tungkai bawah proyeksi lateral (anak): lesi di diafisis tibia (panah)."
  ],
  "fibrous_dysplasia": [
-  "Tibia AP dan lateral: lesi litik ekspansil berbatas tegas di diafisis proksimal-tengah dengan matriks ground-glass (panah).",
-  "Kalkaneus lateral (displasia fibrosa poliostotik): lesi dengan densitas ground-glass dan tepi sklerotik.",
+  "Radiograf tibia proyeksi AP dan lateral: lesi litik ekspansil berbatas tegas di diafisis proksimal hingga tengah dengan matriks ground-glass (panah).",
+  "Radiograf kalkaneus proyeksi lateral (fibrous dysplasia poliostotik): lesi berdensitas ground-glass dengan tepi sklerotik.",
   "Toraks lateral: lesi intrameduler ekspansil berlobulasi di iga dengan bagian tengah ground-glass dan korteks menipis (panah)."
  ],
  "giant_cell_tumour_of_bone": [
-  "Pergelangan tangan AP dan lateral: lesi litik ekspansil di radius distal dengan erosi korteks.",
-  "Femur distal AP sebelum terapi: lesi litik ekspansil eksentrik di epimetafisis hingga subkondral dengan cangkang korteks tipis."
+  "Radiograf pergelangan tangan proyeksi AP dan lateral: lesi litik ekspansil di radius distal dengan erosi korteks.",
+  "Radiograf femur distal proyeksi AP sebelum terapi: lesi litik eksentrik dan ekspansil di epimetafisis yang meluas hingga tulang subkondral, dengan cangkang korteks tipis."
  ],
  "intraosseous_ganglion_geode": [
-  "Tibia distal AP (perempuan 37 tahun): lesi osteolitik subkondral dengan tepi sklerotik (ganglion intraoseus).",
-  "Pergelangan kaki AP: lesi kistik berbatas tegas di tibia distal dekat permukaan sendi.",
-  "Pergelangan tangan PA dan lateral: lesi kistik berbatas sklerotik melintasi skafoid dan lunatum."
+  "Radiograf tibia distal proyeksi AP (perempuan, 37 tahun): lesi osteolitik subkondral dengan tepi sklerotik (intraosseous ganglion).",
+  "Radiograf pergelangan kaki proyeksi AP: lesi kistik berbatas tegas di tibia distal dekat permukaan sendi.",
+  "Radiograf pergelangan tangan proyeksi PA dan lateral: lesi kistik dengan tepi sklerotik yang meluas dari os skafoid ke os lunatum."
  ],
  "intraosseous_lipoma": [
-  "Kalkaneus lateral (perempuan 36 tahun): lesi lusen berbatas tegas di segitiga kalkaneus dengan kalsifikasi sentral.",
-  "Kalkaneus lateral (laki-laki 52 tahun): lusensi berbatas sklerotik tipis dengan kalsifikasi sentral kecil.",
-  "Lutut lateral (77 tahun): lesi lusen berbatas tegas di tibia proksimal, ditemukan kebetulan (lemak dikonfirmasi pada CT)."
+  "Radiograf kalkaneus proyeksi lateral (perempuan, 36 tahun): lesi lusen berbatas tegas di daerah segitiga kalkaneus dengan kalsifikasi sentral.",
+  "Radiograf kalkaneus proyeksi lateral (laki-laki, 52 tahun): lesi lusen dengan tepi sklerotik tipis dan kalsifikasi sentral kecil.",
+  "Radiograf lutut proyeksi lateral (77 tahun): lesi lusen berbatas tegas di tibia proksimal yang ditemukan secara insidental (komponen lemak dikonfirmasi dengan CT scan)."
  ],
  "langerhans_cell_histiocytosis": [
-  "Tengkorak lateral (dewasa): defek osteolitik berbatas tegas di tulang temporal kiri.",
-  "Pelvis dan femur kiri: lesi litik multipel dengan penipisan korteks."
+  "Radiograf kranium proyeksi lateral (dewasa): defek osteolitik berbatas tegas di os temporal kiri.",
+  "Radiograf pelvis dan femur kiri: lesi litik multipel disertai penipisan korteks."
  ],
  "non_ossifying_fibroma": [
-  "Tibia distal AP: lesi eksentrik berbasis korteks, multilokuler, dengan tepi sklerotik bergelombang di metafisis.",
-  "Femur distal AP: lesi lusen eksentrik multilokuler berbatas sklerotik di metafisis.",
-  "Femur distal AP (perempuan 20 tahun): lesi eksentrik berbatas sklerotik di metafisis medial."
+  "Radiograf tibia distal proyeksi AP: lesi eksentrik multilokuler yang berpusat di korteks metafisis, dengan tepi sklerotik bergelombang (scalloped).",
+  "Radiograf femur distal proyeksi AP: lesi lusen eksentrik multilokuler dengan tepi sklerotik di metafisis.",
+  "Radiograf femur distal proyeksi AP (perempuan, 20 tahun): lesi eksentrik dengan tepi sklerotik di sisi medial metafisis."
  ],
  "osteoblastoma": [
-  "Vertebra servikal AP dan lateral (perempuan 33 tahun): osteoblastoma spinal."
+  "Radiograf vertebra servikal proyeksi AP dan lateral (perempuan, 33 tahun): osteoblastoma pada vertebra."
  ],
  "osteochondroma": [
-  "Lutut AP dan lateral (47 tahun): osteokondroma bertangkai di femur distal lateral, mengarah menjauhi sendi, korteks dan meduler menyambung dengan tulang induk.",
-  "Lutut AP dan lateral: osteokondroma di tibia proksimal yang menyambung dengan korteks tulang induk.",
-  "Femur distal AP: eksostosis bertangkai di permukaan metafisis."
+  "Radiograf lutut proyeksi AP dan lateral (47 tahun): osteochondroma bertangkai di sisi lateral femur distal yang mengarah menjauhi sendi; korteks dan medulanya berkesinambungan dengan tulang induk.",
+  "Radiograf lutut proyeksi AP dan lateral: osteochondroma di tibia proksimal dengan korteks yang berkesinambungan dengan korteks tulang induk.",
+  "Radiograf femur distal proyeksi AP: eksostosis bertangkai di permukaan metafisis."
  ],
  "osteoid_osteoma": [
-  "Femur proksimal: penebalan korteks fusiform di metadiafisis dengan nidus lusen kecil (panah hitam)."
+  "Radiograf femur proksimal: penebalan korteks berbentuk fusiform di metadiafisis dengan nidus lusen kecil (panah hitam)."
  ],
  "osteomyelitis": [
-  "Tibia distal AP: lesi litik metafisis berbatas sklerotik (abses Brodie, osteomielitis subakut stafilokokus).",
-  "Femur (osteomielitis kronik): sklerosis inhomogen difus dengan penebalan korteks dan fokus opasitas lebih tinggi yang mewakili sekuestrum (panah)."
+  "Radiograf tibia distal proyeksi AP: lesi litik di metafisis dengan tepi sklerotik (abses Brodie pada osteomyelitis subakut akibat stafilokokus).",
+  "Radiograf femur (osteomyelitis kronik): sklerosis difus yang tidak homogen dengan penebalan korteks dan fokus berdensitas lebih tinggi yang sesuai dengan sekuestrum (panah)."
  ],
  "osteosarcoma_conventional": [
   "Tungkai lateral (anak): lesi campuran di metafisis tibia proksimal dengan matriks osteoid dan massa jaringan lunak.",
-  "Femur distal AP: lesi metafisis campuran dengan matriks osteoid, destruksi korteks dan reaksi periosteal (kotak dari penulis gambar)."
+  "Radiograf femur distal proyeksi AP: lesi campuran di metafisis dengan matriks osteoid, destruksi korteks, dan reaksi periosteal (kotak penanda berasal dari sumber gambar)."
  ],
  "osteosarcoma_parosteal": [
-  "Lutut lateral: massa terosifikasi padat menempel di permukaan posterior femur distal (lokasi khas).",
-  "Lutut lateral: massa ossifikasi padat berbatas tegas di permukaan juxtakortikal femur distal."
+  "Radiograf lutut proyeksi lateral: massa terosifikasi padat yang melekat pada permukaan posterior femur distal (lokasi khas).",
+  "Radiograf lutut proyeksi lateral: massa terosifikasi padat berbatas tegas di permukaan jukstakortikal femur distal."
  ],
  "osteosarcoma_telangiectatic": [
-  "Lutut AP dan lateral: lesi litik di sekitar lutut pada osteosarkoma telangiektatik."
+  "Radiograf lutut proyeksi AP dan lateral: lesi litik di sekitar lutut pada telangiectatic osteosarcoma."
  ],
  "paget_disease": [
-  "Pelvis AP (77 tahun): hemipelvis kanan membesar dengan korteks menebal, trabekula kasar, dan sklerosis.",
-  "Pelvis AP (80 tahun): penyakit Paget os koksa kanan dengan penebalan garis iliopektineal dan pola trabekula kasar."
+  "Radiograf pelvis proyeksi AP (77 tahun): hemipelvis kanan membesar dengan penebalan korteks, trabekula kasar, dan sklerosis.",
+  "Radiograf pelvis proyeksi AP (80 tahun): Paget disease pada os koksa kanan dengan penebalan garis iliopektineal dan pola trabekula kasar."
  ],
  "plasmacytoma_myeloma": [
-  "Humerus kiri (laki-laki 62 tahun, mieloma): lesi litik punched-out multipel tanpa sklerosis reaktif.",
-  "Femur kiri (pasien yang sama): lesi litik punched-out multipel di sepanjang diafisis.",
-  "Bahu AP: lesi litik punched-out multipel di humerus, skapula, dan iga (gambaran 'keju Emmental') pada mieloma multipel."
+  "Radiograf humerus kiri (laki-laki, 62 tahun; multiple myeloma): lesi litik punched-out multipel tanpa sklerosis reaktif.",
+  "Radiograf femur kiri (pasien yang sama): lesi litik punched-out multipel di sepanjang diafisis.",
+  "Radiograf bahu proyeksi AP (multiple myeloma): lesi litik punched-out multipel di humerus, skapula, dan iga."
  ],
  "primary_bone_lymphoma": [
-  "Lengan bawah AP: lesi osteolitik besar di radius distal.",
-  "Pelvis AP: destruksi tulang bercak di trokanter femur kanan (limfoma sel T primer tulang).",
-  "Tungkai AP dan lateral (laki-laki 22 tahun): lesi di metafisis tibia proksimal (panah dan lingkaran dari penulis artikel)."
+  "Radiograf lengan bawah proyeksi AP: lesi osteolitik berukuran besar di radius distal.",
+  "Radiograf pelvis proyeksi AP: destruksi tulang berbercak (patchy) di daerah trokanter femur kanan (primary T-cell lymphoma of bone).",
+  "Radiograf tungkai proyeksi AP dan lateral (laki-laki, 22 tahun): lesi di metafisis tibia proksimal (panah dan lingkaran berasal dari sumber gambar)."
  ],
  "simple_bone_cyst": [
-  "Humerus proksimal, dua proyeksi (anak 13 tahun): lesi lusen sentral di metafisis dengan penipisan korteks simetris.",
-  "Humerus proksimal: kista tulang simpel dengan fraktur patologis dan fragmen jatuh (fallen fragment sign).",
-  "Humerus (anak perempuan 9 tahun): kista dengan fraktur patologis dan fallen fragment sign."
+  "Radiograf humerus proksimal dalam dua proyeksi (13 tahun): lesi lusen sentral di metafisis dengan penipisan korteks yang simetris.",
+  "Radiograf humerus proksimal: simple bone cyst dengan fraktur patologis dan fallen fragment sign.",
+  "Radiograf humerus (perempuan, 9 tahun): simple bone cyst dengan fraktur patologis dan fallen fragment sign."
  ],
  "skeletal_tuberculosis": [
-  "Servikal lateral: osteolisis dengan kolaps korpus vertebra C4 (tuberkulosis spinal)."
+  "Radiograf vertebra servikal proyeksi lateral: osteolisis disertai kolaps korpus vertebra C4 (spondilitis tuberkulosis)."
  ],
  "stress_fracture": [
-  "Kaki AP: fraktur stres lama metatarsal II dengan kalus (panah).",
-  "Tibia lateral: reaksi periosteal halus pada fraktur stres (panah)."
+  "Radiograf kaki proyeksi AP: stress fracture lama pada metatarsal II dengan pembentukan kalus (panah).",
+  "Radiograf tibia proyeksi lateral: reaksi periosteal halus pada stress fracture (panah)."
  ]
 }

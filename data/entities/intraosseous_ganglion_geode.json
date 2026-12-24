@@ -4,7 +4,7 @@
  "name_id": "Ganglion intraoseus / kista subkondral (geode)",
  "who_group": "non_neoplastic_or_secondary",
  "behaviour": "non_neoplastic",
- "definition_id": "Lesi kistik subkondral berbatas sklerotik pada dewasa: ganglion intraoseus (tanpa artropati) atau geode (pada osteoartritis, artritis reumatoid, CPPD, osteonekrosis); lesi epifisis jinak tersering pada dewasa.",
+ "definition_id": "Lesi kistik subkondral dengan tepi sklerotik pada dewasa: intraosseous ganglion (tanpa artropati) atau geode (pada osteoartritis, artritis reumatoid, CPPD, atau osteonekrosis); merupakan lesi epifisis jinak tersering pada dewasa.",
  "source_ids": [
   "S-01"
  ],
@@ -45,14 +45,14 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Ganglion intraoseus dapat dijumpai pada remaja; geode degeneratif khas dewasa"
+    "note_id": "Intraosseous ganglion dapat dijumpai pada remaja; geode degeneratif khas pada dewasa"
    },
    "10-19_closed": {
     "weight": -2,
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Ganglion intraoseus dapat dijumpai pada remaja; geode degeneratif khas dewasa"
+    "note_id": "Intraosseous ganglion dapat dijumpai pada remaja; geode degeneratif khas pada dewasa"
    }
   },
   "bone_class": {
@@ -61,7 +61,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Di sekitar panggul, lutut, pergelangan kaki, pergelangan tangan"
+    "note_id": "Di sekitar sendi panggul, lutut, pergelangan kaki, dan pergelangan tangan"
    },
    "flat_bone": {
     "weight": 1,
@@ -257,7 +257,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -308,8 +308,8 @@
   }
  },
  "pitfalls_id": [
-  "Geode disertai tanda artropati di sendi yang sama; ganglion intraoseus tidak.",
-  "Pada dewasa, GCTB dan clear cell chondrosarcoma adalah banding lesi epifisis yang lebih besar."
+  "Geode disertai tanda artropati pada sendi yang sama; intraosseous ganglion tidak.",
+  "Pada dewasa, GCTB dan clear cell chondrosarcoma merupakan diagnosis banding untuk lesi epifisis yang lebih besar."
  ],
  "rules": [],
  "aliases": [],

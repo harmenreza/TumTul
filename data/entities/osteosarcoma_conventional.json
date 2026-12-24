@@ -8,7 +8,7 @@
  ],
  "who_group": "osteogenic",
  "behaviour": "malignant",
- "definition_id": "Sarkoma primer tulang tersering, didefinisikan oleh produksi osteoid oleh sel tumor; puncak pada remaja, metafisis tulang panjang sekitar lutut dan humerus proksimal.",
+ "definition_id": "Sarkoma tulang primer tersering, ditandai oleh produksi osteoid oleh sel tumor; puncak insiden pada remaja, dengan lokasi tersering di metafisis tulang panjang sekitar lutut dan humerus proksimal.",
  "source_ids": [
   "S-01",
   "S-15",
@@ -43,7 +43,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Puncak kedua: osteosarkoma sekunder pada Paget / pasca-radiasi"
+    "note_id": "Puncak kedua: osteosarcoma sekunder pada Paget disease atau pascaradiasi"
    },
    "10-19_unknown": {
     "weight": 3,
@@ -51,7 +51,7 @@
      "S-01",
      "S-05"
     ],
-    "note_id": "Puncak insiden remaja 15–19 tahun"
+    "note_id": "Puncak insiden pada remaja usia 15–19 tahun"
    },
    "10-19_open": {
     "weight": 3,
@@ -59,7 +59,7 @@
      "S-01",
      "S-05"
     ],
-    "note_id": "Puncak insiden remaja 15–19 tahun"
+    "note_id": "Puncak insiden pada remaja usia 15–19 tahun"
    },
    "10-19_closed": {
     "weight": 3,
@@ -67,7 +67,7 @@
      "S-01",
      "S-05"
     ],
-    "note_id": "Puncak insiden remaja 15–19 tahun"
+    "note_id": "Puncak insiden pada remaja usia 15–19 tahun"
    }
   },
   "bone_class": {
@@ -107,7 +107,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Lesi metafisis klasik, dekat fisis yang tumbuh cepat"
+    "note_id": "Lokasi klasik di metafisis, dekat fisis dengan pertumbuhan cepat"
    },
    "metadiaphysis": {
     "weight": 1,
@@ -159,7 +159,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Bentuk permukaan dinilai sebagai entitas terpisah (parosteal/periosteal)"
+    "note_id": "Osteosarcoma permukaan dinilai sebagai entitas terpisah (parosteal atau periosteal osteosarcoma)"
    },
    "juxtacortical_continuous": {
     "weight": -2,
@@ -167,7 +167,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Bentuk permukaan dinilai sebagai entitas terpisah (parosteal/periosteal)"
+    "note_id": "Osteosarcoma permukaan dinilai sebagai entitas terpisah (parosteal atau periosteal osteosarcoma)"
    }
   },
   "density": {
@@ -318,7 +318,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Sunburst dengan densitas bertambah oleh matriks osteoid"
+    "note_id": "Pola sunburst dengan densitas yang meningkat akibat matriks osteoid"
    },
    "codman": {
     "weight": 3,
@@ -326,14 +326,14 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Segitiga Codman klasik untuk osteosarkoma"
+    "note_id": "Segitiga Codman merupakan gambaran klasik osteosarcoma"
    },
    "present_unspecified": {
     "weight": 1,
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -343,7 +343,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Matriks osteoid fluffy/cloud-like adalah ciri khas"
+    "note_id": "Matriks osteoid (fluffy atau cloud-like) merupakan ciri khas"
    },
    "none": {
     "weight": 0,
@@ -369,9 +369,9 @@
   }
  },
  "pitfalls_id": [
-  "Osteomielitis agresif dapat meniru pola periosteal dan destruksi.",
-  "Varian telangiektatik tampak litik ekspansil dan dapat meniru ABC.",
-  "Ketiadaan matriks tidak menyingkirkan osteosarkoma."
+  "Osteomyelitis yang agresif dapat menyerupai pola reaksi periosteal dan destruksi pada osteosarcoma.",
+  "Telangiectatic osteosarcoma tampak litik ekspansil dan dapat menyerupai ABC.",
+  "Matriks yang tidak tampak tidak menyingkirkan osteosarcoma."
  ],
  "rules": [],
  "base_prior": 0,

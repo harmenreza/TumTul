@@ -92,7 +92,7 @@ for e in E:
                 dropped[c["weight"]] += 1
             elif (f, v) not in known:
                 raise SystemExit(f"unknown value {f}:{v} in {e['id']}")
-    ents.append({"id": e["id"], "n": e["name_en"], "ni": e["name_id"], "g": e["who_group"], "b": e["behaviour"],
+    ents.append({"id": e["id"], "n": e["name_en"], "g": e["who_group"], "b": e["behaviour"],
                  "p": e.get("base_prior", 0), "w": row, "x": notes,
                  "r": [{"id": r["id"], "w": r["weight"], "when": r["when"], "note": r.get("note_id", ""),
                         "s": r["source_ids"]} for r in e.get("rules", [])]})

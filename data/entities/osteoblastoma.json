@@ -4,7 +4,7 @@
  "name_id": "Osteoblastoma",
  "who_group": "osteogenic",
  "behaviour": "intermediate_locally_aggressive",
- "definition_id": "Tumor pembentuk tulang jinak-agresif yang secara histologis mirip osteoid osteoma tetapi lebih besar (>2 cm) dan cenderung tumbuh; predileksi elemen posterior vertebra.",
+ "definition_id": "Tumor pembentuk tulang yang jinak tetapi agresif lokal; secara histologis mirip osteoid osteoma, tetapi berukuran lebih besar (>2 cm) dan cenderung terus tumbuh; predileksi pada elemen posterior vertebra.",
  "source_ids": [
   "S-01",
   "S-06",
@@ -68,7 +68,7 @@
     "source_ids": [
      "S-20"
     ],
-    "note_id": "Predileksi elemen posterior vertebra"
+    "note_id": "Predileksi pada elemen posterior vertebra"
    },
    "sacrum": {
     "weight": 1,
@@ -257,7 +257,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -317,7 +317,7 @@
  },
  "pitfalls_id": [
   "Dapat disertai komponen ABC sekunder.",
-  "Edema sumsum dan jaringan lunak luas pada MRI dapat meniru proses agresif (S-20)."
+  "Edema sumsum tulang dan jaringan lunak yang luas pada MRI dapat menyerupai proses agresif (S-20)."
  ],
  "rules": [],
  "aliases": [],

@@ -11,7 +11,7 @@ feat = json.loads((ROOT / "data/features.json").read_text(encoding="utf-8"))
 ents = []
 for p in sorted(glob.glob(str(ROOT / "data/entities/*.json"))):
     e = json.loads(pathlib.Path(p).read_text(encoding="utf-8"))
-    ents.append({"id": e["id"], "name_en": e["name_en"], "name_id": e["name_id"]})
+    ents.append({"id": e["id"], "name_en": e["name_en"]})
 ents.sort(key=lambda e: e["name_en"].lower())
 kb = {"features_version": feat.get("version", feat.get("features_version", "?")), "features": feat["features"], "entities": ents}
 tpl = (ROOT / "web/form_template.html").read_text(encoding="utf-8")

@@ -4,7 +4,7 @@
  "name_id": "Tuberkulosis tulang",
  "who_group": "non_neoplastic_or_secondary",
  "behaviour": "non_neoplastic",
- "definition_id": "Infeksi granulomatosa kronik tulang, tersering spondilitis (Pott) dengan keterlibatan paradiskal dan abses dingin; di tulang panjang destruksi litik yang melintasi fisis dengan sklerosis reaktif dan reaksi periosteal yang mencolok sedikit. Penting di wilayah endemik.",
+ "definition_id": "Infeksi granulomatosa kronik pada tulang, tersering berupa spondilitis tuberkulosis (penyakit Pott) dengan keterlibatan paradiskal dan abses dingin; di tulang panjang tampak sebagai destruksi litik yang melintasi fisis, dengan sklerosis reaktif dan reaksi periosteal yang sangat minimal. Penting di wilayah endemik.",
  "source_ids": [
   "S-01",
   "S-10",
@@ -77,7 +77,7 @@
      "S-38",
      "S-39"
     ],
-    "note_id": "Spondilitis TB: korpus berdekatan dengan destruksi diskus dan abses paravertebral"
+    "note_id": "Spondilitis tuberkulosis: mengenai korpus vertebra yang berdekatan, disertai destruksi diskus intervertebralis dan abses paravertebra"
    },
    "long_bone": {
     "weight": 1,
@@ -95,7 +95,7 @@
      "S-38",
      "S-39"
     ],
-    "note_id": "Dactylitis TB (spina ventosa) pada anak"
+    "note_id": "Daktilitis tuberkulosis (spina ventosa) pada anak"
    },
    "flat_bone": {
     "weight": 1,
@@ -119,7 +119,7 @@
      "S-37",
      "S-38"
     ],
-    "note_id": "Dapat melintasi fisis seperti abses Brodie"
+    "note_id": "Dapat melintasi fisis, seperti abses Brodie"
    },
    "metaphysis": {
     "weight": 2,
@@ -189,7 +189,7 @@
      "S-37",
      "S-38"
     ],
-    "note_id": "Bentuk kronik dapat campuran dengan sklerosis"
+    "note_id": "Bentuk kronik dapat tampak campuran dengan komponen sklerosis"
    },
    "sclerotic": {
     "weight": -2,
@@ -235,7 +235,7 @@
      "S-37",
      "S-38"
     ],
-    "note_id": "TB kronik dapat berbatas sklerotik dan meniru abses Brodie"
+    "note_id": "Tuberkulosis kronik dapat bertepi sklerotik dan menyerupai abses Brodie"
    }
   },
   "cortex": {
@@ -280,7 +280,7 @@
      "S-38",
      "S-39"
     ],
-    "note_id": "Abses dingin, kadang berkalsifikasi, tidak proporsional dengan nyeri/tanda radang"
+    "note_id": "Abses dingin, kadang berkalsifikasi, dengan ukuran yang tidak sebanding dengan nyeri atau tanda radang"
    }
   },
   "periosteal": {
@@ -292,7 +292,7 @@
      "S-38",
      "S-39"
     ],
-    "note_id": "Reaksi periosteal yang minimal adalah ciri pembeda dari osteomielitis piogenik"
+    "note_id": "Reaksi periosteal yang minimal merupakan ciri pembeda dari osteomyelitis piogenik"
    },
    "present_unspecified": {
     "weight": 0,
@@ -300,7 +300,7 @@
      "S-01",
      "S-38"
     ],
-    "note_id": "Reaksi periosteal ringan dapat dijumpai pada TB tulang panjang"
+    "note_id": "Reaksi periosteal ringan dapat dijumpai pada tuberkulosis tulang panjang"
    },
    "solid_thin": {
     "weight": 0,
@@ -374,8 +374,8 @@
   }
  },
  "pitfalls_id": [
-  "Spondilitis TB vs metastasis: TB melibatkan diskus dan dua korpus berdekatan dengan abses paravertebral; metastasis biasanya menyisakan diskus.",
-  "Di tulang panjang, dapat meniru Ewing, LCH, dan osteomielitis piogenik."
+  "Spondilitis tuberkulosis dan metastasis: tuberkulosis melibatkan diskus intervertebralis dan dua korpus vertebra yang berdekatan disertai abses paravertebra, sedangkan metastasis biasanya tidak mengenai diskus.",
+  "Di tulang panjang, dapat menyerupai Ewing sarcoma, LCH, dan osteomyelitis piogenik."
  ],
  "rules": [],
  "aliases": [],

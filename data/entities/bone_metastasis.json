@@ -4,7 +4,7 @@
  "name_id": "Metastasis tulang (karsinoma)",
  "who_group": "non_neoplastic_or_secondary",
  "behaviour": "secondary_malignant",
- "definition_id": "Keganasan tulang tersering pada dewasa >40 tahun; mengikuti distribusi sumsum merah (aksial, pelvis, tulang panjang proksimal), poliostotik pada >90% kasus, litik, sklerotik, atau campuran.",
+ "definition_id": "Keganasan tulang tersering pada dewasa berusia >40 tahun; mengikuti distribusi sumsum merah (skeletal aksial, pelvis, bagian proksimal tulang panjang), poliostotik pada >90% kasus, dan dapat bersifat litik, sklerotik, atau campuran.",
  "source_ids": [
   "S-01"
  ],
@@ -15,7 +15,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Pada anak: neuroblastoma — di luar cakupan v1"
+    "note_id": "Pada anak: metastasis neuroblastoma, di luar cakupan v1"
    },
    "20-39": {
     "weight": -2,
@@ -72,7 +72,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Terutama proksimal; lesi distal siku/lutut jarang"
+    "note_id": "Terutama di bagian proksimal; lesi di distal siku atau lutut jarang"
    },
    "sacrum": {
     "weight": 2,
@@ -137,7 +137,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Metastasis kortikal: khas paru"
+    "note_id": "Metastasis kortikal: khas pada karsinoma paru"
    }
   },
   "density": {
@@ -158,7 +158,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Prostat, payudara, karsinoid, uroepitelial"
+    "note_id": "Tumor primer: prostat, payudara, karsinoid, urotelial"
    }
   },
   "margin_lodwick": {
@@ -211,7 +211,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Ekspansil 'blow-out': ginjal, tiroid"
+    "note_id": "Lesi ekspansil (blow-out): karsinoma ginjal dan tiroid"
    },
    "intact": {
     "weight": 0,
@@ -316,8 +316,8 @@
   }
  },
  "pitfalls_id": [
-  "Lesi soliter pada pasien dengan riwayat kanker tetap perlu biopsi — hingga sepertiga dapat merupakan tumor primer lain.",
-  "Metastasis sklerotik vs enostosis: ambang atenuasi CT dapat membantu (S-01)."
+  "Lesi soliter pada pasien dengan riwayat kanker tetap memerlukan biopsi; hingga sepertiga di antaranya dapat merupakan tumor primer lain.",
+  "Metastasis sklerotik dan enostosis: nilai ambang atenuasi CT dapat membantu membedakan keduanya (S-01)."
  ],
  "rules": [],
  "aliases": [],

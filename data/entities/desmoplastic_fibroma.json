@@ -4,7 +4,7 @@
  "name_id": "Fibroma desmoplastik tulang",
  "who_group": "fibrogenic",
  "behaviour": "intermediate_locally_aggressive",
- "definition_id": "Padanan intraoseus fibromatosis desmoid; tumor fibrosa agresif lokal yang langka pada dewasa muda, tampak litik ekspansil dengan pseudotrabekulasi kasar.",
+ "definition_id": "Padanan intraoseus dari fibromatosis desmoid; tumor fibrosa agresif lokal yang jarang, pada dewasa muda, tampak litik ekspansil dengan pseudotrabekulasi kasar.",
  "source_ids": [
   "S-01",
   "S-13",
@@ -311,7 +311,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -343,8 +343,8 @@
   }
  },
  "pitfalls_id": [
-  "Sinyal rendah pada T2 (kolagen) membantu di MRI.",
-  "Banding: GCTB, ABC, fibrosarkoma, fibrous dysplasia."
+  "Intensitas sinyal rendah pada sekuens T2 (kolagen) membantu diagnosis pada MRI.",
+  "Diagnosis banding: GCTB, ABC, fibrosarcoma, dan fibrous dysplasia."
  ],
  "rules": [],
  "aliases": [],

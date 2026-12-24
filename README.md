@@ -12,7 +12,7 @@ for every statement.
 with standard English (WHO) entity names · **Status:** v0.6.7 — data schema v1.2.0,
 37 entities (v1 scope: long bones + pelvis + spine), web prototype published with the
 "Negatoskop" theme and light/dark mode; four internal validation sets run (no accuracy claim);
-practice-case validation pending. **Knowledge base: KB 0.6.4 (2026-11-22)** — weights, priors and rules unchanged
+practice-case validation pending. **Knowledge base: KB 0.6.5 (2026-12-24, wording only)** — weights, priors and rules unchanged
 since 0.6.0; 41 sources (31 verified, 10 cite-only); `tools/validate_kb.py` prints OK against schema v1.2.0.
 Start a new session from `docs/HANDOFF-SKORING.md` (scoring and sources) or `docs/HANDOFF-UI.md` (interface).
 
@@ -85,6 +85,17 @@ lists, comparison, practice answer, notices). Help texts, definitions, pitfalls,
 sentence and the UI wording stay Indonesian: they exist only in Indonesian and translating them would be new KB
 content. Stored per device like the theme (`tumtul-terms`). Code: `lab()`, `applyTerms()` in `web/template.html`.
 
+Entity names and wording (since 2026-12-24, KB 0.6.5, owner request): entities are named in English only. The pages show
+`name_en` and no longer show `name_id` (the field stays in the data because schema v1.2.0 requires it), and inside the
+Indonesian texts (definitions, pitfalls, weight notes, help texts, captions) every tumour or lesion diagnosis is written
+with its English WHO name ("osteosarcoma", "giant cell tumour of bone", "aneurysmal bone cyst"). The Indonesian around
+those names follows the register of Indonesian scientific papers: "diagnosis banding" instead of "banding" or "mimic",
+"menyerupai" instead of "meniru", "berkesinambungan"/"kontinuitas korteks dan medula", "maturitas skeletal", full
+sentences instead of telegraphic notes, and no "vs", slashes or dashes standing in for words. Established radiological
+sign names stay in English (onion-skin, sunburst, ground-glass, endosteal scalloping, saucerization, fallen fragment
+sign). Captions start with the modality and projection ("Radiograf femur distal proyeksi AP (perempuan, 14 tahun): …").
+Wording only: no weight, prior, rule, source, feature code or schema field changed.
+
 Practice mode (since 2026-12-05): "Latihan" in the bottom nav shows one approved example image (`data/images.json`)
 with its entity, caption and file title hidden (author, repository and licence stay visible under the image). The
 reader fills in the features as usual and opens the answer: entity, caption, full attribution, and where the reader's
@@ -150,7 +161,7 @@ docs/tinjauan-skor-v0.6-hard-constraints.csv   all 322 hard constraints classed 
 tools/apply_source_overrides.py  owner-approved source changes (KB 0.6.1–0.6.4) applied after the generators; proves only source_ids change
 docs/USULAN-SUMBER-v0.7.md    source work log: every candidate read, verdict per claim, what was registered (KB 0.6.1–0.6.4) and what was not, hypothesis candidates — ID
 docs/tinjauan-*-keluaran.txt  full printed output of the two review scripts (repository; project copy since 2026-12-10)
-web/matrix.html               built scoring-matrix page, KB 0.6.4 (repository; project copy since 2026-12-10; published as an artifact)
+web/matrix.html               built scoring-matrix page, KB 0.6.5 (repository; project copy since 2026-12-10; published as an artifact)
 tools/review_scoring.py       read-only analysis behind the review; prints every figure in the report
 tools/review_cases_v1_v4.txt  compact transcription of the 193 coded validation cases, used by review_scoring.py
 docs/TINJAUAN-SUMBER-v0.6.md  full-text source check of KB 0.6.0: does the cited source support the claim? (review only) — ID

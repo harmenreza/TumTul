@@ -4,7 +4,7 @@
  "name_id": "Kordoma",
  "who_group": "notochordal",
  "behaviour": "malignant",
- "definition_id": "Tumor ganas tumbuh lambat dari sisa notokord, pada garis tengah aksial: sakrokoksigeal dan klivus tersering; lesi litik destruktif dengan massa jaringan lunak besar.",
+ "definition_id": "Tumor ganas yang tumbuh lambat dan berasal dari sisa notokorda, terletak di garis tengah skeletal aksial, tersering di sakrokoksigeal dan klivus; tampak sebagai lesi litik destruktif dengan massa jaringan lunak yang besar.",
  "source_ids": [
   "S-01",
   "S-05",
@@ -69,7 +69,7 @@
      "S-01",
      "S-31"
     ],
-    "note_id": "Sakrokoksigeal adalah lokasi tersering"
+    "note_id": "Sakrokoksigeal merupakan lokasi tersering"
    },
    "spine_body": {
     "weight": 2,
@@ -207,7 +207,7 @@
      "S-01",
      "S-31"
     ],
-    "note_id": "Massa presakral besar, sering tidak proporsional dengan destruksi tulang"
+    "note_id": "Massa presakral besar, sering tidak sebanding dengan luas destruksi tulang"
    },
    "absent": {
     "weight": -2,
@@ -238,7 +238,7 @@
      "S-01",
      "S-31"
     ],
-    "note_id": "Kalsifikasi amorf dapat ada; bedakan dari kondrosarkoma"
+    "note_id": "Kalsifikasi amorf dapat dijumpai; bedakan dari chondrosarcoma"
    },
    "osteoid": {
     "weight": -5,
@@ -255,8 +255,8 @@
   }
  },
  "pitfalls_id": [
-  "Kondrosarkoma sakral dan GCTB sakral adalah banding utama.",
-  "Insiden kordoma meningkat dalam data registri (S-05), kemungkinan karena deteksi."
+  "Chondrosarcoma dan GCTB di sakrum merupakan diagnosis banding utama.",
+  "Insiden chordoma meningkat dalam data registri (S-05), kemungkinan karena peningkatan deteksi."
  ],
  "rules": [],
  "aliases": [],

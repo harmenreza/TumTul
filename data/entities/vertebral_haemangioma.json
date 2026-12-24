@@ -4,7 +4,7 @@
  "name_id": "Hemangioma vertebra",
  "who_group": "vascular",
  "behaviour": "benign",
- "definition_id": "Lesi vaskular jinak tersering di korpus vertebra dewasa; trabekula vertikal menebal memberi pola 'corduroy' pada radiograf dan 'polka-dot' pada CT aksial.",
+ "definition_id": "Lesi vaskular jinak tersering di korpus vertebra pada dewasa; penebalan trabekula vertikal memberi pola corduroy pada radiograf dan pola polka-dot pada CT scan potongan aksial.",
  "source_ids": [
   "S-01",
   "S-19",
@@ -68,7 +68,7 @@
     "source_ids": [
      "S-19"
     ],
-    "note_id": "Hemangioma kalvaria: pola sunburst/radier"
+    "note_id": "Haemangioma kalvaria: pola sunburst (radier)"
    },
    "long_bone": {
     "weight": -2,
@@ -107,7 +107,7 @@
      "S-01",
      "S-32"
     ],
-    "note_id": "Trabekula vertikal menebal di antara area lusen"
+    "note_id": "Trabekula vertikal yang menebal di antara area lusen"
    },
    "sclerotic": {
     "weight": 1,
@@ -184,7 +184,7 @@
      "S-01",
      "S-32"
     ],
-    "note_id": "Varian agresif dengan komponen epidural/paraspinal jarang"
+    "note_id": "Varian agresif dengan komponen epidural atau paraspinal jarang dijumpai"
    }
   },
   "periosteal": {
@@ -199,7 +199,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -234,7 +234,7 @@
      "S-19",
      "S-32"
     ],
-    "note_id": "Trabekula vertikal kasar adalah ciri khas"
+    "note_id": "Trabekula vertikal kasar merupakan ciri khas"
    }
   },
   "multiplicity": {
@@ -247,8 +247,8 @@
   }
  },
  "pitfalls_id": [
-  "Hemangioma atipikal (rendah lemak) pada MRI dapat meniru metastasis — CT menunjukkan trabekula vertikal.",
-  "Metastasis dan mieloma adalah banding utama lesi korpus vertebra pada usia ini."
+  "Haemangioma atipikal (miskin lemak) pada MRI dapat menyerupai metastasis; CT scan memperlihatkan trabekula vertikal.",
+  "Metastasis dan plasma cell myeloma merupakan diagnosis banding utama lesi korpus vertebra pada kelompok usia ini."
  ],
  "rules": [],
  "aliases": [],

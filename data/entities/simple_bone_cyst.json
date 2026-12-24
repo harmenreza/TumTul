@@ -8,7 +8,7 @@
  ],
  "who_group": "other_mesenchymal",
  "behaviour": "benign",
- "definition_id": "Rongga berisi cairan serosa di metafisis sentral tulang panjang anak, terutama humerus dan femur proksimal; sering ditemukan setelah fraktur patologis.",
+ "definition_id": "Rongga berisi cairan serosa yang terletak sentral di metafisis tulang panjang pada anak, terutama humerus dan femur proksimal; sering baru ditemukan setelah terjadi fraktur patologis.",
  "source_ids": [
   "S-01",
   "S-06",
@@ -57,7 +57,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Lesi skeletal imatur; menjadi laten setelah maturitas"
+    "note_id": "Lesi pada masa sebelum maturitas skeletal; menjadi laten setelah maturitas skeletal tercapai"
    },
    "10-19_closed": {
     "weight": 1,
@@ -65,7 +65,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Lesi skeletal imatur; menjadi laten setelah maturitas"
+    "note_id": "Lesi pada masa sebelum maturitas skeletal; menjadi laten setelah maturitas skeletal tercapai"
    }
   },
   "bone_class": {
@@ -127,7 +127,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Bermigrasi ke diafisis seiring pertumbuhan"
+    "note_id": "Bergeser ke arah diafisis seiring pertumbuhan tulang"
    },
    "epiphysis_apophysis": {
     "weight": -5,
@@ -248,7 +248,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Penipisan korteks simetris tanpa ekspansi melebihi lebar fisis"
+    "note_id": "Penipisan korteks simetris tanpa ekspansi yang melebihi lebar fisis"
    },
    "focal_breach": {
     "weight": 0,
@@ -256,7 +256,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Fraktur patologis dengan 'fallen fragment' mendukung kista"
+    "note_id": "Fraktur patologis dengan fallen fragment sign mendukung simple bone cyst"
    },
    "destruction": {
     "weight": -5,
@@ -289,7 +289,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Hanya bila ada fraktur patologis"
+    "note_id": "Hanya bila terdapat fraktur patologis"
    },
    "lamellated": {
     "weight": -5,
@@ -317,7 +317,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -352,8 +352,8 @@
   }
  },
  "pitfalls_id": [
-  "ABC lebih eksentrik dan ekspansil; kista simpel sentral dan tidak melebihi lebar fisis.",
-  "Lipoma intraoseus kalkaneus dengan kalsifikasi sentral adalah banding di kalkaneus."
+  "ABC lebih eksentrik dan ekspansil; simple bone cyst terletak sentral dan lebarnya tidak melebihi lebar fisis.",
+  "Intraosseous lipoma dengan kalsifikasi sentral merupakan diagnosis banding di kalkaneus."
  ],
  "rules": [],
  "base_prior": 0,

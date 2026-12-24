@@ -4,7 +4,7 @@
  "name_id": "Infark tulang meduler",
  "who_group": "non_neoplastic_or_secondary",
  "behaviour": "non_neoplastic",
- "definition_id": "Nekrosis iskemik sumsum metafisis/diafisis; pada fase matur tampak sebagai area campuran dengan tepi sklerotik serpiginosa, tanpa ekspansi atau scalloping; sering multipel pada steroid, sickle cell, atau penyakit Caisson.",
+ "definition_id": "Nekrosis iskemik sumsum tulang di metafisis atau diafisis; pada fase matur tampak sebagai area berdensitas campuran dengan tepi sklerotik serpiginosa, tanpa ekspansi tulang maupun endosteal scalloping; sering multipel pada penggunaan kortikosteroid, anemia sel sabit, atau penyakit dekompresi (Caisson).",
  "source_ids": [
   "S-01"
  ],
@@ -66,7 +66,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Infark meduler jarang di tulang pipih"
+    "note_id": "Jarang dijumpai di tulang pipih"
    },
    "spine_body": {
     "weight": -2,
@@ -99,7 +99,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Nekrosis epifisis adalah osteonekrosis/AVN, bukan infark meduler"
+    "note_id": "Nekrosis di epifisis tergolong osteonekrosis (nekrosis avaskular), bukan medullary bone infarct"
    }
   },
   "transverse": {
@@ -161,7 +161,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Tepi sklerotik serpiginosa, bukan lobulated"
+    "note_id": "Tepi sklerotik serpiginosa, bukan berlobulasi"
    },
    "IB": {
     "weight": 0,
@@ -200,7 +200,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Infark tidak men-scallop korteks; ini membedakannya dari enkondroma"
+    "note_id": "Tidak menimbulkan endosteal scalloping; hal ini membedakannya dari enchondroma"
    },
    "expansion_shell": {
     "weight": -5,
@@ -259,7 +259,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -274,7 +274,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Kalsifikasi infark dapat meniru matriks kondroid; pola serpiginosa perifer adalah kuncinya"
+    "note_id": "Kalsifikasi pada infark dapat menyerupai matriks kondroid; pola serpiginosa di perifer merupakan kunci pembeda"
    },
    "osteoid": {
     "weight": -2,
@@ -295,13 +295,13 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Multipel: steroid, sickle cell, penyakit Caisson, pankreatitis"
+    "note_id": "Multipel: penggunaan kortikosteroid, anemia sel sabit, penyakit dekompresi (Caisson), pankreatitis"
    }
   }
  },
  "pitfalls_id": [
-  "Enkondroma adalah mimic terpenting; infark tidak menimbulkan scalloping endosteal dan memiliki tepi serpiginosa.",
-  "Transformasi sarkoma pada infark sangat jarang tetapi dilaporkan."
+  "Enchondroma merupakan diagnosis banding terpenting karena gambarannya serupa; medullary bone infarct tidak menimbulkan endosteal scalloping dan memiliki tepi serpiginosa.",
+  "Transformasi menjadi sarkoma pada infark tulang sangat jarang, tetapi pernah dilaporkan."
  ],
  "rules": [],
  "aliases": [],

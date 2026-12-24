@@ -711,14 +711,14 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       spine_posterior: 'elemen posterior vertebra', sacrum: 'sakrum', clavicle: 'klavikula', calcaneus: 'kalkaneus', patella: 'patela', craniofacial: 'kalvaria/kraniofasial' },
     longitudinal: { epiphysis_apophysis: 'epifisis/apofisis', metaphysis: 'metafisis', metadiaphysis: 'metadiafisis', diaphysis: 'diafisis' },
     transverse: { central: 'letak sentral intrameduler', eccentric: 'letak eksentrik intrameduler', cortical: 'letak intrakortikal', juxtacortical_surface: 'letak jukstakortikal (permukaan)',
-      juxtacortical_continuous: 'letak permukaan (korteks dan meduler menyambung ke tulang induk)' },
+      juxtacortical_continuous: 'letak di permukaan (korteks dan medula berkesinambungan dengan tulang induk)' },
     size_cm: { '<2': 'ukuran terpanjang < 2 cm', '2-5': 'ukuran terpanjang 2–5 cm', '>5': 'ukuran terpanjang > 5 cm' },
     margin_lodwick: { IA: 'margin geografik bertepi sklerotik (Lodwick IA)', IB: 'margin geografik tegas tanpa tepi sklerotik (Lodwick IB)',
       IC: 'margin geografik tidak tegas (zona transisi lebar; Lodwick IC)', II: 'margin moth-eaten (Lodwick II)', III: 'margin permeatif (Lodwick III)' },
-    cortex: { intact: 'korteks utuh', endosteal_scalloping: 'endosteal scalloping', expansion_shell: 'ekspansi korteks dengan penipisan', focal_breach: 'korteks terputus fokal',
+    cortex: { intact: 'korteks utuh', endosteal_scalloping: 'endosteal scalloping', expansion_shell: 'ekspansi dan penipisan korteks', focal_breach: 'korteks terputus fokal',
       destruction: 'destruksi korteks luas', saucerization: 'saucerization korteks' },
     periosteal: { solid_thin: 'reaksi periosteal solid/tipis', shell: 'reaksi periosteal berupa cangkang', lamellated: 'reaksi periosteal lamelar (onion-skin)',
-      spiculated: 'reaksi periosteal spikulasi (hair-on-end/sunburst)', codman: 'segitiga Codman', present_unspecified: 'reaksi periosteal berpola tidak dapat ditentukan' },
+      spiculated: 'reaksi periosteal berspikula (hair-on-end/sunburst)', codman: 'segitiga Codman', present_unspecified: 'reaksi periosteal yang polanya tidak dapat ditentukan' },
     matrix: { osteoid: 'matriks osteoid', chondroid: 'matriks kondroid', ground_glass: 'matriks ground-glass', coarse_trabeculae: 'trabekula kasar vertikal' },
     soft_tissue_mass: { present: 'massa jaringan lunak' },
   };
@@ -832,7 +832,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
     const a = axisA(inp);
     document.getElementById('axis-a').innerHTML = `<span class="badge ${a.cls}">${a.title}${a.pts !== undefined ? ` <span class="mono">${a.pts}/9</span>` : ''}</span>
       <div class="why"><span class="eyebrow">Dasar</span><ul>${a.parts.map(p => `<li>${p}</li>`).join('')}</ul>
-      <span>Sumber: ${srcLinks(['S-01', 'S-08', 'S-10'])}. Pola agresif ≠ ganas: osteomielitis, LCH, dan beberapa lesi jinak dapat tampak agresif.</span></div>`;
+      <span>Sumber: ${srcLinks(['S-01', 'S-08', 'S-10'])}. Pola agresif ≠ ganas: osteomyelitis, LCH, dan beberapa lesi jinak dapat tampak agresif.</span></div>`;
 
     const { live, excl } = rank(inp);
     const filled = Object.keys(inp).length;
@@ -862,7 +862,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       row.innerHTML = `
         <button type="button" class="row-head" aria-expanded="${i === 0}">
           <span class="n mono">${rankOf(r)}${tieCount(r.total) > 1 ? '<span class="tie">seri</span>' : ''}</span>
-          <span class="name"><span class="en">${r.e.name_en}</span><span class="id">${r.e.name_id}</span></span>
+          <span class="name"><span class="en">${r.e.name_en}</span></span>
           <span class="meta"><span class="score mono">${r.total > 0 ? '+' : ''}${r.total}</span>${behaviourPill(r.e.behaviour)}</span>
         </button>
         <div class="bar"><i style="width:${Math.max(0, r.total) / max * 100}%"></i></div>
@@ -1125,7 +1125,7 @@ nav.bottom button[aria-selected="true"] { color: var(--accent); font-weight: 600
       const cmpWith = v.top && v.top.e.id !== id ? v.top.e : null;
       ans = `<div class="prac-ans" role="status">
           <span class="eyebrow">Jawaban</span>
-          <span><span class="nm">${esc(e.name_en)}</span> ${behaviourPill(e.behaviour)}<br><span class="prac-tip">${esc(e.name_id)}</span></span>
+          <span><span class="nm">${esc(e.name_en)}</span> ${behaviourPill(e.behaviour)}</span>
           <p class="prac-tip">${esc(rec.caption_id)}</p>
           <p class="res">${res}</p>
           ${down.length ? `<div><span class="eyebrow">Isian yang menurunkan skornya</span><ul class="pitfalls">${down.map(x => `<li><span class="mono">${x.w}</span> ${x.feat === 'aturan' ? 'Aturan' : `${lab(F[x.feat])}: ${labelOf(x.feat, x.v)}`}${x.note ? ` — ${esc(x.note)}` : ''}</li>`).join('')}</ul></div>` : ''}

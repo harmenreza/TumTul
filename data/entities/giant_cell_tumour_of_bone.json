@@ -8,7 +8,7 @@
  ],
  "who_group": "osteoclastic_giant_cell_rich",
  "behaviour": "intermediate_locally_aggressive",
- "definition_id": "Tumor agresif lokal pada dewasa muda setelah penutupan fisis; lesi litik eksentrik meta-epifisis yang mencapai tulang subkondral, tanpa matriks; diklasifikasikan intermediate oleh WHO 2020.",
+ "definition_id": "Tumor agresif lokal pada dewasa muda setelah fisis menutup; tampak sebagai lesi litik eksentrik di meta-epifisis yang meluas hingga tulang subkondral, tanpa matriks; digolongkan sebagai tumor intermediate oleh WHO 2020.",
  "source_ids": [
   "S-01",
   "S-16",
@@ -29,7 +29,7 @@
      "S-01",
      "S-16"
     ],
-    "note_id": "Puncak 20–40 tahun"
+    "note_id": "Puncak insiden pada usia 20–40 tahun"
    },
    "40-59": {
     "weight": 1,
@@ -58,7 +58,7 @@
      "S-01",
      "S-16"
     ],
-    "note_id": "Hampir selalu setelah penutupan lempeng pertumbuhan"
+    "note_id": "Hampir selalu terjadi setelah fisis menutup"
    },
    "10-19_closed": {
     "weight": 2,
@@ -66,7 +66,7 @@
      "S-01",
      "S-16"
     ],
-    "note_id": "Hampir selalu setelah penutupan lempeng pertumbuhan"
+    "note_id": "Hampir selalu terjadi setelah fisis menutup"
    }
   },
   "bone_class": {
@@ -114,7 +114,7 @@
      "S-01",
      "S-16"
     ],
-    "note_id": "Meluas sampai tulang subkondral"
+    "note_id": "Meluas hingga tulang subkondral"
    },
    "metaphysis": {
     "weight": 1,
@@ -189,7 +189,7 @@
      "S-01",
      "S-16"
     ],
-    "note_id": "Komponen sklerotik tidak khas; dapat dijumpai pada tulang reaktif, pasca-fraktur, atau pasca-denosumab"
+    "note_id": "Komponen sklerotik tidak khas; dapat dijumpai akibat pembentukan tulang reaktif, pascafraktur, atau pascaterapi denosumab"
    },
    "sclerotic": {
     "weight": -5,
@@ -206,7 +206,7 @@
      "S-01",
      "S-16"
     ],
-    "note_id": "Tepi sklerotik tidak khas untuk GCTB, tetapi tepi tipis dapat dijumpai pada lesi laten"
+    "note_id": "Tepi sklerotik tidak khas untuk GCTB, tetapi tepi sklerotik tipis dapat dijumpai pada lesi laten"
    },
    "IB": {
     "weight": 3,
@@ -332,7 +332,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -367,9 +367,9 @@
   }
  },
  "pitfalls_id": [
-  "Komponen ABC sekunder sering.",
-  "Pada skeletal imatur, kondroblastoma adalah banding utama lesi epifisis.",
-  "Transformasi ganas jarang; metastasis paru jinak dapat terjadi."
+  "Sering disertai komponen ABC sekunder.",
+  "Sebelum maturitas skeletal, chondroblastoma merupakan diagnosis banding utama lesi epifisis.",
+  "Transformasi ganas jarang; metastasis paru yang secara histologis jinak dapat terjadi."
  ],
  "rules": [],
  "base_prior": 0,

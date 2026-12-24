@@ -4,7 +4,7 @@
  "name_id": "Osteosarkoma telangiektatik",
  "who_group": "osteogenic",
  "behaviour": "malignant",
- "definition_id": "Varian osteosarkoma derajat tinggi yang didominasi rongga berisi darah; tampak sebagai lesi litik ekspansil metafisis pada remaja sehingga meniru kista tulang aneurismal.",
+ "definition_id": "Varian osteosarcoma derajat tinggi yang didominasi rongga berisi darah; tampak sebagai lesi litik ekspansil di metafisis pada remaja sehingga menyerupai aneurysmal bone cyst.",
  "source_ids": [
   "S-01",
   "S-15"
@@ -212,7 +212,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Ekspansi 'balon' dapat meniru ABC"
+    "note_id": "Ekspansi menyerupai balon (ballooning) dapat menyerupai ABC"
    },
    "focal_breach": {
     "weight": 1,
@@ -293,7 +293,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -310,7 +310,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Fokus osteoid kecil di septa atau komponen padat perifer"
+    "note_id": "Fokus osteoid kecil di septa atau di komponen padat perifer"
    },
    "chondroid": {
     "weight": -5,
@@ -344,7 +344,7 @@
     ]
    },
    "weight": 1,
-   "note_id": "Lesi ekspansil dengan margin agresif: osteosarkoma telangiektatik harus dipertimbangkan sebelum menyebut ABC",
+   "note_id": "Lesi ekspansil dengan margin agresif: telangiectatic osteosarcoma harus dipertimbangkan sebelum menyimpulkan ABC",
    "source_ids": [
     "S-01",
     "S-15"
@@ -352,7 +352,7 @@
   }
  ],
  "pitfalls_id": [
-  "Mimic utama ABC; komponen jaringan padat menyangat pada MRI dan nodularitas septa membedakan.",
+  "ABC merupakan diagnosis banding utama karena gambarannya serupa; komponen jaringan padat yang menyangat pada MRI dan nodularitas septa membedakan keduanya.",
   "Fluid-fluid level tidak spesifik."
  ],
  "aliases": [],

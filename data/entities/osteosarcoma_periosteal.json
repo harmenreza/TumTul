@@ -4,7 +4,7 @@
  "name_id": "Osteosarkoma periosteal",
  "who_group": "osteogenic",
  "behaviour": "malignant",
- "definition_id": "Osteosarkoma permukaan derajat menengah, dominan kondroblastik, pada diafisis tulang panjang remaja dan dewasa muda; erosi permukaan korteks (saucerization) dengan spikula tegak lurus.",
+ "definition_id": "Osteosarcoma permukaan derajat menengah yang dominan kondroblastik, di diafisis tulang panjang pada remaja dan dewasa muda; tampak sebagai erosi permukaan korteks (saucerization) dengan spikula yang tegak lurus terhadap korteks.",
  "source_ids": [
   "S-01",
   "S-15",
@@ -183,7 +183,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Korteks menebal dengan erosi permukaan dangkal (saucerization), tanpa invasi meduler"
+    "note_id": "Korteks menebal dengan erosi permukaan dangkal (saucerization), tanpa invasi medula"
    },
    "focal_breach": {
     "weight": 0,
@@ -213,7 +213,7 @@
      "S-15",
      "S-33"
     ],
-    "note_id": "Erosi permukaan korteks dengan penebalan di bawah massa"
+    "note_id": "Erosi permukaan korteks dengan penebalan korteks di bawah massa"
    }
   },
   "soft_tissue_mass": {
@@ -241,7 +241,7 @@
      "S-15",
      "S-33"
     ],
-    "note_id": "Spikula tegak lurus dari korteks ke dalam massa"
+    "note_id": "Spikula tegak lurus terhadap korteks yang meluas ke dalam massa"
    },
    "codman": {
     "weight": 2,
@@ -276,7 +276,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -312,8 +312,8 @@
   }
  },
  "pitfalls_id": [
-  "Kondroma periosteal: lebih kecil, berbatas tegas dengan penyangga sklerotik, tanpa spikula agresif.",
-  "High-grade surface osteosarcoma: tampak lebih agresif dan dapat menginvasi meduler."
+  "Periosteal chondroma: lebih kecil, berbatas tegas dengan buttress sklerotik, tanpa spikula agresif.",
+  "High-grade surface osteosarcoma: tampak lebih agresif dan dapat menginvasi medula."
  ],
  "rules": [],
  "aliases": [],

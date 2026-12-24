@@ -15,7 +15,7 @@
           "code": "10-19_open",
           "label_id": "10–19 tahun, fisis terbuka",
           "label_en": "10–19 years, open physis",
-          "help_id": "Lempeng pertumbuhan di dekat lesi masih terbuka. Mengunci banding epifisis ke arah kondroblastoma dan menjauh dari GCTB.",
+          "help_id": "Lempeng pertumbuhan (fisis) di dekat lesi masih terbuka. Diagnosis banding lesi epifisis lebih mengarah ke chondroblastoma daripada giant cell tumour of bone (GCTB).",
           "source_ids": [
             "S-01",
             "S-16"
@@ -25,7 +25,7 @@
           "code": "10-19_closed",
           "label_id": "10–19 tahun, fisis tertutup",
           "label_en": "10–19 years, closed physis",
-          "help_id": "Lempeng pertumbuhan sudah menutup. GCTB menjadi mungkin; kondroblastoma masih dapat dijumpai segera setelah penutupan.",
+          "help_id": "Lempeng pertumbuhan (fisis) sudah menutup. Giant cell tumour of bone (GCTB) perlu dipertimbangkan; chondroblastoma masih dapat dijumpai segera setelah fisis menutup.",
           "source_ids": [
             "S-01",
             "S-16"
@@ -35,7 +35,7 @@
           "code": "10-19_unknown",
           "label_id": "10–19 tahun, fisis tidak dapat dinilai",
           "label_en": "10–19 years, physis not assessable",
-          "help_id": "Pilih bila fisis tidak tercakup dalam foto atau tidak dapat dinilai; bobot netral terhadap status fisis.",
+          "help_id": "Pilih bila fisis tidak tercakup dalam radiograf atau tidak dapat dinilai; bobot bersifat netral terhadap status fisis.",
           "source_ids": [
             "S-01"
           ]
@@ -70,7 +70,7 @@
           "code": "multiple",
           "label_id": "Multipel / poliostotik",
           "label_en": "Multiple / polyostotic",
-          "help_id": "Lebih dari satu lesi tulang pada pemeriksaan yang tersedia. Mempersempit banding secara drastis (§3.10).",
+          "help_id": "Terdapat lebih dari satu lesi tulang pada pemeriksaan yang tersedia. Temuan ini sangat mempersempit diagnosis banding (§3.10).",
           "source_ids": [
             "S-01"
           ]
@@ -141,7 +141,7 @@
           "code": "epiphysis_apophysis",
           "label_id": "Epifisis / apofisis",
           "label_en": "Epiphysis / apophysis",
-          "help_id": "Apofisis (trokanter mayor, tuberositas tibia) dianggap setara epifisis.",
+          "help_id": "Apofisis (trokanter mayor, tuberositas tibia) dianggap setara dengan epifisis.",
           "source_ids": [
             "S-01"
           ]
@@ -191,7 +191,7 @@
           "code": "juxtacortical_surface",
           "label_id": "Jukstakortikal / permukaan",
           "label_en": "Juxtacortical / surface",
-          "help_id": "Lesi di permukaan tulang. Catat apakah korteks dan ruang meduler lesi menyambung dengan tulang induk (ciri osteokondroma).",
+          "help_id": "Lesi di permukaan tulang. Nilai apakah korteks dan rongga medula lesi berkesinambungan dengan tulang induk (ciri osteochondroma).",
           "source_ids": [
             "S-01",
             "S-25"
@@ -201,7 +201,7 @@
           "code": "juxtacortical_continuous",
           "label_id": "Permukaan, korteks & meduler menyambung ke tulang induk",
           "label_en": "Surface, corticomedullary continuity with host bone",
-          "help_id": "Korteks dan ruang sumsum lesi menyatu dengan tulang induk — ciri khas osteokondroma. Lesi permukaan tanpa kontinuitas: pilih 'Jukstakortikal / permukaan'.",
+          "help_id": "Korteks dan rongga medula lesi berkesinambungan dengan tulang induk; ciri khas osteochondroma. Untuk lesi permukaan tanpa kontinuitas tersebut, pilih 'Jukstakortikal / permukaan'.",
           "source_ids": [
             "S-01",
             "S-26"
@@ -227,7 +227,7 @@
           "code": "sclerotic",
           "label_id": "Sklerotik (blastik)",
           "label_en": "Sclerotic (blastic)",
-          "help_id": "Untuk lesi sklerotik murni, grading Lodwick tidak dipakai; banding mengikuti cabang sklerotik.",
+          "help_id": "Pada lesi sklerotik murni, klasifikasi Lodwick tidak digunakan; diagnosis banding mengikuti alur lesi sklerotik.",
           "source_ids": [
             "S-01"
           ]
@@ -303,7 +303,7 @@
           "code": "endosteal_scalloping",
           "label_id": "Endosteal scalloping",
           "label_en": "Endosteal scalloping",
-          "help_id": "Erosi permukaan dalam korteks oleh proses intrameduler yang lambat. Kedalaman >2/3 tebal korteks pada lesi kondroid lebih mengarah ke kondrosarkoma daripada enkondroma.",
+          "help_id": "Erosi permukaan dalam korteks oleh proses intrameduler yang tumbuh lambat. Pada lesi kondroid, kedalaman >2/3 tebal korteks lebih mengarah ke chondrosarcoma daripada enchondroma.",
           "source_ids": [
             "S-01",
             "S-18"
@@ -313,7 +313,7 @@
           "code": "expansion_shell",
           "label_id": "Ekspansi dengan cangkang tipis",
           "label_en": "Expansion with thin shell",
-          "help_id": "Korteks menipis dan menggembung tetapi periosteum sempat membentuk tulang baru di sekelilingnya.",
+          "help_id": "Korteks menipis dan terdorong keluar, tetapi periosteum masih mampu membentuk lapisan tulang baru yang menyelubungi lesi.",
           "source_ids": [
             "S-01"
           ]
@@ -332,7 +332,7 @@
           "code": "saucerization",
           "label_id": "Saucerization (erosi cekung permukaan luar korteks)",
           "label_en": "Saucerization (concave erosion of outer cortex)",
-          "help_id": "Lesi permukaan mengerosi korteks dari luar membentuk cekungan, sering dengan tepi sklerotik/penyangga; berbeda dari scalloping endosteal yang dari dalam.",
+          "help_id": "Lesi permukaan mengerosi korteks dari sisi luar sehingga terbentuk cekungan, sering disertai tepi sklerotik atau buttress periosteal; berbeda dengan endosteal scalloping yang mengerosi korteks dari sisi dalam.",
           "source_ids": [
             "S-01",
             "S-25"
@@ -353,7 +353,7 @@
           "code": "present",
           "label_id": "Ada",
           "label_en": "Present",
-          "help_id": "Radiograf kurang sensitif untuk komponen ekstraoseus; isi 'ada' hanya bila terlihat jelas (bayangan jaringan lunak, pergeseran bidang lemak). Massa besar tanpa destruksi korteks nyata mengarah ke tumor sel bulat kecil.",
+          "help_id": "Radiograf kurang sensitif untuk menilai komponen ekstraoseus; pilih 'Ada' hanya bila massa tampak jelas (bayangan jaringan lunak, pergeseran bidang lemak). Massa besar tanpa destruksi korteks yang nyata mengarah ke tumor sel bulat kecil (small round cell tumour).",
           "source_ids": [
             "S-01",
             "S-27"
@@ -374,7 +374,7 @@
           "code": "solid_thin",
           "label_id": "Solid / tipis (non-agresif)",
           "label_en": "Solid / thin (non-aggressive)",
-          "help_id": "Lapisan tulang baru kontinu menempel pada korteks; proses lambat.",
+          "help_id": "Lapisan tulang baru yang kontinu dan melekat pada korteks; menandakan proses yang berjalan lambat.",
           "source_ids": [
             "S-01"
           ]
@@ -391,7 +391,7 @@
           "code": "lamellated",
           "label_id": "Lamelar (onion-skin)",
           "label_en": "Lamellated (onion-skin)",
-          "help_id": "Lapisan konsentris; pertumbuhan intermiten. Agresif.",
+          "help_id": "Lapisan tulang baru yang konsentris; menandakan pertumbuhan intermiten. Tergolong pola agresif.",
           "source_ids": [
             "S-01"
           ]
@@ -400,7 +400,7 @@
           "code": "spiculated",
           "label_id": "Spikulasi (hair-on-end / sunburst)",
           "label_en": "Spiculated (hair-on-end / sunburst)",
-          "help_id": "Spikula tegak lurus korteks (hair-on-end) atau memancar (sunburst). Agresif.",
+          "help_id": "Spikula yang tegak lurus terhadap korteks (hair-on-end) atau memancar (sunburst). Tergolong pola agresif.",
           "source_ids": [
             "S-01",
             "S-15"
@@ -410,7 +410,7 @@
           "code": "codman",
           "label_id": "Segitiga Codman",
           "label_en": "Codman triangle",
-          "help_id": "Periosteum terangkat hanya di tepi lesi; proses cepat. Jika beberapa pola hadir, nilai dari yang paling agresif.",
+          "help_id": "Periosteum terangkat dan tulang baru hanya terbentuk di tepi lesi; menandakan proses yang berjalan cepat. Bila terdapat lebih dari satu pola, pilih pola yang paling agresif.",
           "source_ids": [
             "S-01"
           ]
@@ -419,7 +419,7 @@
           "code": "present_unspecified",
           "label_id": "Ada, pola tidak dapat ditentukan",
           "label_en": "Present, pattern not assessable",
-          "help_id": "Reaksi periosteal terlihat tetapi polanya tidak dapat ditentukan. Bobot kecil: menandai proses aktif tanpa membedakan jinak/ganas.",
+          "help_id": "Reaksi periosteal tampak, tetapi polanya tidak dapat ditentukan. Berbobot kecil: menandakan proses aktif tanpa membedakan lesi jinak dan ganas.",
           "source_ids": [
             "S-01"
           ]
@@ -434,7 +434,7 @@
           "code": "none",
           "label_id": "Tidak tampak",
           "label_en": "None visible",
-          "help_id": "Ketiadaan matriks tidak menyingkirkan tumor pembentuk matriks.",
+          "help_id": "Matriks yang tidak tampak tidak menyingkirkan kemungkinan tumor pembentuk matriks.",
           "source_ids": [
             "S-01"
           ]
@@ -470,7 +470,7 @@
           "code": "coarse_trabeculae",
           "label_id": "Trabekula kasar vertikal (corduroy / honeycomb)",
           "label_en": "Coarse vertical trabeculae (corduroy / honeycomb)",
-          "help_id": "Trabekula yang tersisa menebal dan tersusun vertikal di antara area lusen — ciri hemangioma vertebra; pada tulang panjang pertimbangkan Paget.",
+          "help_id": "Trabekula yang tersisa menebal dan tersusun vertikal di antara area lusen; ciri khas vertebral haemangioma. Pada tulang panjang, pertimbangkan Paget disease of bone.",
           "source_ids": [
             "S-01",
             "S-19"
