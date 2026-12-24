@@ -4,7 +4,7 @@
  "name_id": "Sarkoma Ewing",
  "who_group": "undifferentiated_small_round_cell",
  "behaviour": "malignant",
- "definition_id": "Sarkoma sel bulat kecil dengan fusi gen keluarga FET-ETS; pada anak mengenai diafisis tulang panjang, pada dewasa muda bergeser ke tulang pipih; lesi permeatif dengan massa jaringan lunak besar dan periosteal lamelar.",
+ "definition_id": "Sarkoma sel bulat kecil (small round cell sarcoma) dengan fusi gen kelompok FET–ETS; pada anak mengenai diafisis tulang panjang, sedangkan pada dewasa muda lebih sering mengenai tulang pipih; tampak sebagai lesi permeatif dengan massa jaringan lunak besar dan reaksi periosteal lamelar.",
  "source_ids": [
   "S-01",
   "S-04",
@@ -77,7 +77,7 @@
      "S-01",
      "S-04"
     ],
-    "note_id": "Pelvis dan iga, terutama pada pasien >20 tahun"
+    "note_id": "Pelvis dan iga, terutama pada pasien berusia >20 tahun"
    },
    "spine_body": {
     "weight": 1,
@@ -235,7 +235,7 @@
      "S-01",
      "S-04"
     ],
-    "note_id": "Pertumbuhan permeatif melalui kanal Havers dapat menyisakan korteks relatif utuh"
+    "note_id": "Pertumbuhan permeatif melalui kanalis Havers dapat menyebabkan korteks tampak relatif utuh"
    },
    "focal_breach": {
     "weight": 2,
@@ -289,7 +289,7 @@
      "S-01",
      "S-04"
     ],
-    "note_id": "Onion-skin klasik"
+    "note_id": "Pola onion-skin yang klasik"
    },
    "spiculated": {
     "weight": 2,
@@ -297,7 +297,7 @@
      "S-01",
      "S-04"
     ],
-    "note_id": "Hair-on-end"
+    "note_id": "Pola hair-on-end"
    },
    "codman": {
     "weight": 1,
@@ -332,7 +332,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -379,7 +379,7 @@
     ]
    },
    "weight": 2,
-   "note_id": "Massa jaringan lunak besar tanpa destruksi korteks nyata: pola tumor sel bulat kecil",
+   "note_id": "Massa jaringan lunak besar tanpa destruksi korteks yang nyata: pola tumor sel bulat kecil (small round cell tumour)",
    "source_ids": [
     "S-01"
    ]
@@ -395,15 +395,15 @@
     ]
    },
    "weight": 1,
-   "note_id": "Pada dewasa muda Ewing bergeser ke tulang pipih",
+   "note_id": "Pada dewasa muda, Ewing sarcoma lebih sering mengenai tulang pipih",
    "source_ids": [
     "S-01"
    ]
   }
  ],
  "pitfalls_id": [
-  "Osteomielitis dan LCH adalah mimic tersering pada anak.",
-  "Limfoma tulang menyerupai pola permeatif pada dewasa."
+  "Osteomyelitis dan LCH merupakan diagnosis banding tersering pada anak karena gambarannya serupa.",
+  "Primary lymphoma of bone menunjukkan pola permeatif yang serupa pada dewasa."
  ],
  "aliases": [],
  "base_prior": 0,

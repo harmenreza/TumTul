@@ -4,7 +4,7 @@
  "name_id": "Kondroblastoma",
  "who_group": "chondrogenic",
  "behaviour": "benign",
- "definition_id": "Tumor tulang rawan jinak yang hampir selalu berada di epifisis atau apofisis pasien dengan lempeng pertumbuhan terbuka atau baru menutup.",
+ "definition_id": "Tumor tulang rawan jinak yang hampir selalu terletak di epifisis atau apofisis pada pasien dengan fisis yang masih terbuka atau baru menutup.",
  "source_ids": [
   "S-01",
   "S-06"
@@ -53,7 +53,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Khas pada fisis terbuka; masih mungkin segera setelah penutupan"
+    "note_id": "Khas pada fisis terbuka; masih dapat dijumpai segera setelah fisis menutup"
    },
    "10-19_closed": {
     "weight": 1,
@@ -61,7 +61,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Khas pada fisis terbuka; masih mungkin segera setelah penutupan"
+    "note_id": "Khas pada fisis terbuka; masih dapat dijumpai segera setelah fisis menutup"
    }
   },
   "bone_class": {
@@ -101,7 +101,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Lesi epifisis/apofisis pada skeletal imatur adalah ciri khas"
+    "note_id": "Lesi epifisis atau apofisis sebelum maturitas skeletal merupakan ciri khas"
    },
    "metaphysis": {
     "weight": 0,
@@ -268,7 +268,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Periosteal lamelar kadang dijumpai meski jinak"
+    "note_id": "Reaksi periosteal lamelar kadang dijumpai meskipun lesi jinak"
    },
    "spiculated": {
     "weight": -5,
@@ -289,7 +289,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -347,8 +347,8 @@
   }
  },
  "pitfalls_id": [
-  "Edema sumsum luas pada MRI dapat menimbulkan kesan agresif.",
-  "Pada dewasa dengan fisis tertutup, GCTB dan clear cell chondrosarcoma menjadi banding epifisis."
+  "Edema sumsum tulang yang luas pada MRI dapat menimbulkan kesan agresif.",
+  "Pada dewasa dengan fisis tertutup, GCTB dan clear cell chondrosarcoma menjadi diagnosis banding lesi epifisis."
  ],
  "rules": [],
  "aliases": [],

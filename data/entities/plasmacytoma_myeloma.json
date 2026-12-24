@@ -8,7 +8,7 @@
  ],
  "who_group": "haematopoietic",
  "behaviour": "malignant",
- "definition_id": "Neoplasma sel plasma pada usia lanjut yang mengenai sumsum merah; lesi litik 'punched-out' multipel tanpa sklerosis reaktif, atau lesi ekspansil soliter (plasmasitoma).",
+ "definition_id": "Neoplasma sel plasma pada usia lanjut yang mengenai sumsum merah; tampak sebagai lesi litik punched-out multipel tanpa sklerosis reaktif, atau sebagai lesi ekspansil soliter (solitary plasmacytoma of bone).",
  "source_ids": [
   "S-01",
   "S-24"
@@ -93,7 +93,7 @@
      "S-01",
      "S-24"
     ],
-    "note_id": "Tulang panjang proksimal (sumsum merah)"
+    "note_id": "Bagian proksimal tulang panjang (sumsum merah)"
    },
    "small_tubular_hand_foot": {
     "weight": -2,
@@ -163,7 +163,7 @@
      "S-01",
      "S-24"
     ],
-    "note_id": "Sklerotik hanya pada varian jarang (POEMS)"
+    "note_id": "Sklerotik hanya pada varian yang jarang (sindrom POEMS)"
    }
   },
   "margin_lodwick": {
@@ -173,7 +173,7 @@
      "S-01",
      "S-24"
     ],
-    "note_id": "Punched-out: tegas tanpa tepi sklerotik"
+    "note_id": "Punched-out: berbatas tegas tanpa tepi sklerotik"
    },
    "IC": {
     "weight": 1,
@@ -225,7 +225,7 @@
      "S-01",
      "S-24"
     ],
-    "note_id": "Plasmasitoma dapat ekspansil 'mini-brain'"
+    "note_id": "Plasmacytoma dapat tampak ekspansil dengan gambaran mini-brain"
    },
    "intact": {
     "weight": 0,
@@ -285,7 +285,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -336,8 +336,8 @@
   }
  },
  "pitfalls_id": [
-  "30–50% tulang harus hilang sebelum lesi tampak pada radiograf; skeletal survey negatif tidak menyingkirkan (S-01, S-24).",
-  "Osteoporosis difus dapat menjadi satu-satunya tanda radiografik."
+  "Lesi baru tampak pada radiograf setelah 30–50% massa tulang hilang; skeletal survey yang negatif tidak menyingkirkan diagnosis (S-01, S-24).",
+  "Osteoporosis difus dapat menjadi satu-satunya tanda radiografis."
  ],
  "rules": [],
  "base_prior": 0,

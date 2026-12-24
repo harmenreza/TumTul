@@ -4,7 +4,7 @@
  "name_id": "Enkondroma",
  "who_group": "chondrogenic",
  "behaviour": "benign",
- "definition_id": "Tumor tulang rawan hialin jinak intrameduler; sangat sering di tulang tubular tangan, dan di tulang panjang biasanya temuan insidental dengan matriks kondroid.",
+ "definition_id": "Tumor tulang rawan hialin jinak intrameduler; sangat sering dijumpai di tulang tubular tangan, sedangkan di tulang panjang biasanya merupakan temuan insidental dengan matriks kondroid.",
  "source_ids": [
   "S-01",
   "S-06",
@@ -69,7 +69,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Lokasi tersering; kondrosarkoma jarang di tangan/kaki"
+    "note_id": "Lokasi tersering; chondrosarcoma jarang dijumpai di tangan dan kaki"
    },
    "long_bone": {
     "weight": 1,
@@ -84,7 +84,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Di pelvis, lesi kondroid lebih sering kondrosarkoma"
+    "note_id": "Di pelvis, lesi kondroid lebih sering merupakan chondrosarcoma"
    },
    "spine_body": {
     "weight": -2,
@@ -152,7 +152,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Kondroma permukaan dinilai sebagai kondroma periosteal"
+    "note_id": "Chondroma di permukaan tulang dinilai sebagai periosteal chondroma"
    },
    "juxtacortical_continuous": {
     "weight": -2,
@@ -160,7 +160,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Kondroma permukaan dinilai sebagai kondroma periosteal"
+    "note_id": "Chondroma di permukaan tulang dinilai sebagai periosteal chondroma"
    }
   },
   "density": {
@@ -236,7 +236,7 @@
     "source_ids": [
      "S-18"
     ],
-    "note_id": "Scalloping dangkal lazim; scalloping dalam >2/3 korteks mengarah ke kondrosarkoma"
+    "note_id": "Endosteal scalloping dangkal lazim dijumpai; kedalaman >2/3 tebal korteks mengarah ke chondrosarcoma"
    },
    "expansion_shell": {
     "weight": 1,
@@ -244,7 +244,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Ekspansi lazim hanya di tulang tubular kecil"
+    "note_id": "Ekspansi lazim dijumpai hanya di tulang tubular kecil"
    },
    "focal_breach": {
     "weight": -2,
@@ -311,7 +311,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -364,7 +364,7 @@
     "source_ids": [
      "S-18"
     ],
-    "note_id": "Ukuran >5 cm meningkatkan kekhawatiran kondrosarkoma"
+    "note_id": "Ukuran >5 cm meningkatkan kecurigaan terhadap chondrosarcoma"
    }
   },
   "multiplicity": {
@@ -373,13 +373,13 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Multipel: enkondromatosis (Ollier / Maffucci)"
+    "note_id": "Multipel: enchondromatosis (penyakit Ollier atau sindrom Maffucci)"
    }
   }
  },
  "pitfalls_id": [
-  "Pembedaan enkondroma vs atypical cartilaginous tumour pada tulang panjang sering tidak mungkin dari radiograf saja; nyeri, ukuran, scalloping dalam, dan pertumbuhan adalah penentu (S-18).",
-  "Infark tulang dapat meniru matriks kondroid."
+  "Enchondroma dan atypical cartilaginous tumour pada tulang panjang sering tidak dapat dibedakan hanya dari radiograf; nyeri, ukuran, endosteal scalloping yang dalam, dan pertumbuhan lesi merupakan faktor penentu (S-18).",
+  "Kalsifikasi pada medullary bone infarct dapat menyerupai matriks kondroid."
  ],
  "rules": [],
  "aliases": [],

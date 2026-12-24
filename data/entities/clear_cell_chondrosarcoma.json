@@ -4,7 +4,7 @@
  "name_id": "Kondrosarkoma sel jernih",
  "who_group": "chondrogenic",
  "behaviour": "malignant",
- "definition_id": "Kondrosarkoma derajat rendah langka pada dewasa yang khas mengenai epifisis tulang panjang proksimal (femur, humerus); tampak litik berbatas relatif tegas sehingga meniru kondroblastoma pada pasien yang lebih tua.",
+ "definition_id": "Chondrosarcoma derajat rendah yang jarang, pada dewasa, dan khas mengenai epifisis proksimal tulang panjang (femur, humerus); tampak litik dengan batas relatif tegas sehingga menyerupai chondroblastoma pada pasien yang lebih tua.",
  "source_ids": [
   "S-01",
   "S-18"
@@ -52,7 +52,7 @@
      "S-01",
      "S-18"
     ],
-    "note_id": "Lesi epifisis dewasa; tidak dijumpai pada fisis terbuka"
+    "note_id": "Lesi epifisis pada dewasa; tidak dijumpai pada fisis terbuka"
    },
    "10-19_closed": {
     "weight": -2,
@@ -60,7 +60,7 @@
      "S-01",
      "S-18"
     ],
-    "note_id": "Lesi epifisis dewasa; tidak dijumpai pada fisis terbuka"
+    "note_id": "Lesi epifisis pada dewasa; tidak dijumpai pada fisis terbuka"
    }
   },
   "bone_class": {
@@ -94,7 +94,7 @@
      "S-01",
      "S-18"
     ],
-    "note_id": "Lesi epifisis pada dewasa — pertimbangkan bersama GCTB"
+    "note_id": "Lesi epifisis pada dewasa: pertimbangkan bersama GCTB"
    },
    "metaphysis": {
     "weight": 0,
@@ -281,7 +281,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -316,8 +316,8 @@
   }
  },
  "pitfalls_id": [
-  "Kondroblastoma pada dewasa dengan fisis tertutup: pertimbangkan clear cell chondrosarcoma.",
-  "GCTB epifisis adalah banding utama lain."
+  "Gambaran chondroblastoma pada dewasa dengan fisis tertutup: pertimbangkan clear cell chondrosarcoma.",
+  "GCTB di epifisis merupakan diagnosis banding utama lainnya."
  ],
  "rules": [],
  "aliases": [],

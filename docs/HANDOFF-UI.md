@@ -8,6 +8,11 @@ Dokumen ini untuk memulai sesi baru tanpa kehilangan konteks. Baca bersama `clau
   (hanya sumber; bobot, prior dan aturan sama dengan 0.6.0), skema data v1.2.0, 37 entitas. Untuk pekerjaan skor dan
   sumber, baca `docs/HANDOFF-SKORING.md`.
 - Tema "Negatoskop" (terang/gelap/sistem).
+- Nama entitas dan bahasa (2026-12-24, KB 0.6.5, hanya kata-kata): nama entitas hanya dalam Bahasa Inggris (`name_en`);
+  `name_id` tetap ada di data karena diwajibkan skema, tetapi tidak ditampilkan. Di dalam teks Indonesia (definisi,
+  jebakan, catatan bobot, teks bantuan, keterangan gambar) nama diagnosis ditulis dengan nama WHO berbahasa Inggris,
+  dan kalimatnya mengikuti ragam makalah ilmiah Indonesia. Aturan gaya ada di README bagian "Entity names and
+  wording"; ikuti aturan itu untuk teks baru. Bobot, prior, aturan, sumber dan skema tidak berubah.
 - Ditambahkan di versi 21–24 (2026-12-05, pull request #4, digabung ke `main` 2026-12-12; hanya tampilan, KB, bobot,
   skor dan skema tidak berubah):
   - versi 21: tata letak desktop dua kolom (≥ 1024 px), kode kasus dan tautan "Bagikan" (`#<kode>`), perbaikan baris

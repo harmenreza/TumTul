@@ -5,6 +5,9 @@ dan `docs/HANDOFF-UI.md` (pekerjaan UI; masih berlaku, langkah berikutnya di san
 
 ## 1. Ringkas
 
+- **KB 0.6.5 (2026-12-24)** hanya mengubah kata-kata teks Indonesia (nama entitas berbahasa Inggris, ragam makalah
+  ilmiah); bobot, prior, aturan dan sumber sama dengan 0.6.4. Teks diubah langsung di kedua generator dan di
+  `data/features.json`.
 - **KB 0.6.4.** Sejak 0.6.0 hanya daftar sumber (`source_ids`) dan `data/sources.json` yang berubah. Bobot, prior,
   aturan, fitur, dan UI **identik dengan 0.6.0** (aturan isian v0.6.3, tema v0.6.7).
 - **41 sumber** (S-01 … S-41): 31 `verified`, 10 `cite_only`.

@@ -4,7 +4,7 @@
  "name_id": "Lipoma intraoseus",
  "who_group": "other_mesenchymal",
  "behaviour": "benign",
- "definition_id": "Tumor lemak jinak intrameduler, klasik di kalkaneus dan femur proksimal intertrokanter; lesi lusen berbatas sklerotik tipis, sering dengan kalsifikasi distrofik sentral akibat nekrosis lemak.",
+ "definition_id": "Tumor lemak jinak intrameduler, klasik di kalkaneus dan regio intertrokanter femur proksimal; tampak sebagai lesi lusen dengan tepi sklerotik tipis, sering disertai kalsifikasi distrofik sentral akibat nekrosis lemak.",
  "source_ids": [
   "S-01"
  ],
@@ -59,14 +59,14 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Kalkaneus: banding klasik lesi lusen berbatas tegas"
+    "note_id": "Kalkaneus: diagnosis banding klasik untuk lesi lusen berbatas tegas"
    },
    "long_bone": {
     "weight": 2,
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Femur proksimal intertrokanter"
+    "note_id": "Regio intertrokanter femur proksimal"
    },
    "flat_bone": {
     "weight": 0,
@@ -131,7 +131,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Varian intrakortikal dilaporkan"
+    "note_id": "Varian intrakortikal pernah dilaporkan"
    },
    "juxtacortical_surface": {
     "weight": -5,
@@ -257,7 +257,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -289,8 +289,8 @@
   }
  },
  "pitfalls_id": [
-  "Kista simpel kalkaneus dan pseudocyst (penipisan trabekula segitiga Ward) adalah banding utama.",
-  "CT/MRI mengonfirmasi lemak."
+  "Simple bone cyst di kalkaneus dan pseudokista (penipisan trabekula di segitiga Ward) merupakan diagnosis banding utama.",
+  "CT scan atau MRI mengonfirmasi komponen lemak."
  ],
  "rules": [],
  "aliases": [],

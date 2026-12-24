@@ -71,7 +71,8 @@ URL and "CC BY-NC-SA 3.0".
 
 Registry: `data/images.json`; files: `web/img/`. Every image carries, directly under it in the app:
 source title with link, author(s), repository, licence with link, and changes made ("diperkecil", or
-"dipotong ke panel radiograf, diperkecil"). Captions are our own words, not the source captions.
+"dipotong ke panel radiograf, diperkecil"). Captions are our own words, not the source captions (reworded
+2026-12-24: English entity names, Indonesian scientific register; sources, authors and licences unchanged).
 
 | Licence class | Images (approved, 2026-12-23, typical-only, ≥500 px; 79 total) | Obligation |
 |---|---|---|

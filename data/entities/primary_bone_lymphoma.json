@@ -4,7 +4,7 @@
  "name_id": "Limfoma tulang primer",
  "who_group": "haematopoietic",
  "behaviour": "malignant",
- "definition_id": "Limfoma non-Hodgkin (umumnya sel B besar difus) yang berasal dari tulang; lesi permeatif pada dewasa paruh baya dengan massa jaringan lunak besar yang tidak proporsional terhadap destruksi korteks.",
+ "definition_id": "Non-Hodgkin lymphoma (umumnya diffuse large B-cell lymphoma) yang berasal dari tulang; tampak sebagai lesi permeatif pada dewasa paruh baya dengan massa jaringan lunak besar yang tidak sebanding dengan destruksi korteks.",
  "source_ids": [
   "S-01"
  ],
@@ -59,7 +59,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Femur tersering"
+    "note_id": "Paling sering di femur"
    },
    "flat_bone": {
     "weight": 2,
@@ -156,7 +156,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Pola sklerotik/campuran dapat dijumpai"
+    "note_id": "Pola sklerotik atau campuran dapat dijumpai"
    }
   },
   "margin_lodwick": {
@@ -197,7 +197,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Korteks relatif utuh meski massa besar: pertumbuhan melalui kanal Havers"
+    "note_id": "Korteks relatif utuh meskipun massa besar: pertumbuhan tumor melalui kanalis Havers"
    },
    "focal_breach": {
     "weight": 1,
@@ -274,7 +274,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -325,15 +325,15 @@
     ]
    },
    "weight": 2,
-   "note_id": "Massa jaringan lunak besar tanpa destruksi korteks nyata: pola tumor sel bulat kecil",
+   "note_id": "Massa jaringan lunak besar tanpa destruksi korteks yang nyata: pola tumor sel bulat kecil (small round cell tumour)",
    "source_ids": [
     "S-01"
    ]
   }
  ],
  "pitfalls_id": [
-  "Radiograf dapat hampir normal meski MRI menunjukkan penggantian sumsum luas.",
-  "Banding pada dewasa: metastasis, mieloma, Ewing dewasa."
+  "Radiograf dapat tampak hampir normal meskipun MRI menunjukkan penggantian sumsum tulang yang luas.",
+  "Diagnosis banding pada dewasa: metastasis, plasma cell myeloma, dan Ewing sarcoma pada dewasa."
  ],
  "aliases": [],
  "base_prior": -1,

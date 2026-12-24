@@ -244,7 +244,7 @@ function pickEntity(idx) {
   const e = D.ents[idx];
   const tops = e.w.map((w, i) => [w, i]).filter(x => x[0] === 3).map(x => `${D.short[D.cols[x[1]][0]]}: ${D.cols[x[1]][2]}`);
   show(`${esc(e.n)}`,
-    `${esc(e.ni)}. ${esc(D.beh[e.b])}, ${esc(groupName[e.g])}. Prior ${fmt(e.p)}. ${hardCount(e)} hard constraints, ${e.r.length} special rule${e.r.length === 1 ? '' : 's'}.` +
+    `${esc(D.beh[e.b])}, ${esc(groupName[e.g])}. Prior ${fmt(e.p)}. ${hardCount(e)} hard constraints, ${e.r.length} special rule${e.r.length === 1 ? '' : 's'}.` +
     (tops.length ? ` Hallmarks (+3): ${esc(tops.join('; '))}.` : ''));
 }
 function rules() {

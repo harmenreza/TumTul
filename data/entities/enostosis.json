@@ -4,7 +4,7 @@
  "name_id": "Enostosis (bone island)",
  "who_group": "non_neoplastic_or_secondary",
  "behaviour": "non_neoplastic",
- "definition_id": "Fokus tulang kompak matur di dalam tulang spongiosa; lesi sklerotik homogen kecil dengan tepi berserabut (thorny radiation) yang menyatu dengan trabekula sekitar; temuan insidental tersering di antara lesi sklerotik.",
+ "definition_id": "Fokus tulang kompak matur di dalam tulang spongiosa; tampak sebagai lesi sklerotik kecil dan homogen dengan tepi berspikula halus (thorny radiation) yang menyatu dengan trabekula di sekitarnya; merupakan temuan insidental tersering di antara lesi sklerotik.",
  "source_ids": [
   "S-01"
  ],
@@ -151,7 +151,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Sklerotik homogen, setara densitas korteks"
+    "note_id": "Sklerotik homogen dengan densitas setara korteks"
    },
    "mixed": {
     "weight": -5,
@@ -230,7 +230,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -239,7 +239,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Bukan matriks tumor: tulang kompak homogen dengan tepi berserabut"
+    "note_id": "Bukan matriks tumor: tulang kompak homogen dengan tepi berspikula halus"
    },
    "osteoid": {
     "weight": -2,
@@ -272,7 +272,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Giant bone island >2 cm dilaporkan; pertumbuhan >25% dalam 6 bulan perlu evaluasi"
+    "note_id": "Giant bone island (>2 cm) pernah dilaporkan; pertambahan ukuran >25% dalam 6 bulan memerlukan evaluasi lebih lanjut"
    },
    ">5": {
     "weight": -2,
@@ -296,13 +296,13 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Dengan riwayat keganasan, metastasis sklerotik harus disingkirkan (ambang atenuasi CT, sidik tulang)"
+    "note_id": "Bila terdapat riwayat keganasan, metastasis sklerotik harus disingkirkan (nilai ambang atenuasi CT, sidik tulang)"
    }
   }
  },
  "pitfalls_id": [
-  "Metastasis sklerotik (prostat, payudara) adalah banding utama; rerata atenuasi CT >885 HU mendukung enostosis (S-01).",
-  "Osteoid osteoma dan osteoma terletak di korteks/permukaan, bukan spongiosa."
+  "Metastasis sklerotik (prostat, payudara) merupakan diagnosis banding utama; rerata atenuasi CT >885 HU mendukung enostosis (S-01).",
+  "Osteoid osteoma dan osteoma terletak di korteks atau permukaan tulang, bukan di tulang spongiosa."
  ],
  "rules": [],
  "aliases": [],

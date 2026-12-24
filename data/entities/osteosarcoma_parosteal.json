@@ -4,7 +4,7 @@
  "name_id": "Osteosarkoma parosteal",
  "who_group": "osteogenic",
  "behaviour": "malignant",
- "definition_id": "Osteosarkoma permukaan derajat rendah pada dewasa muda; massa padat terosifikasi menempel lebar di permukaan metafisis (klasik femur distal posterior) dengan celah tipis antara massa dan korteks.",
+ "definition_id": "Osteosarcoma permukaan derajat rendah pada dewasa muda; tampak sebagai massa terosifikasi padat yang melekat dengan dasar lebar pada permukaan metafisis (klasik di sisi posterior femur distal), dengan celah lusen tipis di antara massa dan korteks.",
  "source_ids": [
   "S-01",
   "S-15"
@@ -68,7 +68,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Femur distal posterior tersering"
+    "note_id": "Paling sering di sisi posterior femur distal"
    },
    "flat_bone": {
     "weight": -2,
@@ -150,7 +150,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Massa menempel pada korteks tanpa kontinuitas meduler"
+    "note_id": "Massa melekat pada korteks tanpa kontinuitas medula"
    }
   },
   "density": {
@@ -160,7 +160,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Massa padat terosifikasi, lebih padat di pusat daripada tepi (kebalikan miositis osifikans)"
+    "note_id": "Massa terosifikasi padat, lebih padat di pusat daripada di tepi (kebalikan dari myositis ossificans)"
    },
    "mixed": {
     "weight": 1,
@@ -184,7 +184,7 @@
      "S-01",
      "S-15"
     ],
-    "note_id": "Celah radiolusen tipis antara massa dan korteks (string sign) pada tahap awal"
+    "note_id": "Celah radiolusen tipis di antara massa dan korteks (string sign) pada tahap awal"
    },
    "focal_breach": {
     "weight": 0,
@@ -285,8 +285,8 @@
   }
  },
  "pitfalls_id": [
-  "Miositis osifikans: zona osifikasi matur di tepi, bukan di pusat, dan terpisah dari korteks.",
-  "Osteokondroma sesil: ada kontinuitas meduler; parosteal osteosarkoma tidak."
+  "Myositis ossificans: zona osifikasi matur terletak di tepi, bukan di pusat, dan terpisah dari korteks.",
+  "Osteochondroma sesil: terdapat kontinuitas medula dengan tulang induk; pada parosteal osteosarcoma tidak."
  ],
  "rules": [],
  "aliases": [],

@@ -4,7 +4,7 @@
  "name_id": "Kondroma periosteal (jukstakortikal)",
  "who_group": "chondrogenic",
  "behaviour": "benign",
- "definition_id": "Tumor tulang rawan jinak di permukaan tulang di bawah periosteum; mengerosi korteks membentuk cekungan dangkal dengan tepi sklerotik dan penyangga tulang di ujungnya.",
+ "definition_id": "Tumor tulang rawan jinak di permukaan tulang, di bawah periosteum; mengerosi korteks sehingga terbentuk cekungan dangkal (saucerization) dengan tepi sklerotik dan buttress periosteal di kedua ujungnya.",
  "source_ids": [
   "S-01",
   "S-25",
@@ -190,7 +190,7 @@
      "S-01",
      "S-25"
     ],
-    "note_id": "Cekungan dangkal (saucerization) berbatas sklerotik dengan penyangga periosteal di tepi"
+    "note_id": "Cekungan dangkal (saucerization) bertepi sklerotik dengan buttress periosteal di tepinya"
    },
    "focal_breach": {
     "weight": -2,
@@ -219,7 +219,7 @@
      "S-01",
      "S-25"
     ],
-    "note_id": "Cekungan korteks dengan tepi sklerotik/penyangga adalah ciri khas"
+    "note_id": "Cekungan korteks dengan tepi sklerotik atau buttress merupakan ciri khas"
    }
   },
   "soft_tissue_mass": {
@@ -245,7 +245,7 @@
      "S-01",
      "S-25"
     ],
-    "note_id": "Penyangga (buttress) tulang matur di tepi lesi"
+    "note_id": "Buttress tulang matur di tepi lesi"
    },
    "none": {
     "weight": 1,
@@ -280,7 +280,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -333,13 +333,13 @@
     "source_ids": [
      "S-18"
     ],
-    "note_id": "Lesi permukaan kondroid >5 cm lebih mengarah ke kondrosarkoma periosteal"
+    "note_id": "Lesi kondroid permukaan berukuran >5 cm lebih mengarah ke periosteal chondrosarcoma"
    }
   }
  },
  "pitfalls_id": [
-  "Osteosarkoma periosteal dan kondrosarkoma periosteal adalah banding utama lesi kondroid permukaan.",
-  "Tidak ada kontinuitas meduler (beda dengan osteokondroma)."
+  "Periosteal osteosarcoma dan periosteal chondrosarcoma merupakan diagnosis banding utama lesi kondroid permukaan.",
+  "Tidak terdapat kontinuitas medula dengan tulang induk (berbeda dengan osteochondroma)."
  ],
  "rules": [],
  "aliases": [],

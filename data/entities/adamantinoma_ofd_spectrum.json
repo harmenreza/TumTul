@@ -8,7 +8,7 @@
  ],
  "who_group": "other_mesenchymal",
  "behaviour": "intermediate_locally_aggressive",
- "definition_id": "Spektrum lesi fibro-oseus berbasis korteks anterior diafisis tibia: displasia osteofibrosa (jinak, anak), adamantinoma mirip-OFD, dan adamantinoma klasik (ganas derajat rendah, dewasa muda). Radiograf menunjukkan lesi multilokuler campuran dengan ekspansi dan bowing anterior.",
+ "definition_id": "Spektrum lesi fibro-oseus yang berpusat di korteks anterior diafisis tibia: osteofibrous dysplasia (OFD; jinak, pada anak), OFD-like adamantinoma, dan adamantinoma klasik (ganas derajat rendah, pada dewasa muda). Radiograf menunjukkan lesi multilokuler berdensitas campuran dengan ekspansi tulang dan pembengkokan tibia ke anterior (anterior bowing).",
  "source_ids": [
   "S-01",
   "S-13"
@@ -20,14 +20,14 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "OFD mendominasi pada dekade pertama"
+    "note_id": "OFD paling sering dijumpai pada dekade pertama"
    },
    "20-39": {
     "weight": 3,
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Adamantinoma klasik: dekade ke-2–3"
+    "note_id": "Adamantinoma klasik: dekade kedua hingga ketiga"
    },
    "40-59": {
     "weight": 1,
@@ -66,7 +66,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Tibia pada 80–85% kasus; kadang fibula ipsilateral"
+    "note_id": "Tibia pada 80–85% kasus; kadang disertai lesi di fibula ipsilateral"
    },
    "flat_bone": {
     "weight": -5,
@@ -204,7 +204,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Ekspansi dan bowing anterior tibia"
+    "note_id": "Ekspansi tulang dan anterior bowing tibia"
    },
    "intact": {
     "weight": 1,
@@ -264,7 +264,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -295,8 +295,8 @@
   }
  },
  "pitfalls_id": [
-  "Radiograf tidak dapat membedakan OFD dari adamantinoma secara andal; usia >20 tahun, nyeri, destruksi korteks, dan komponen jaringan lunak mendukung adamantinoma.",
-  "Fibrous dysplasia tibia biasanya intrameduler sentral, bukan kortikal anterior."
+  "Radiograf tidak dapat membedakan OFD dari adamantinoma secara andal; usia >20 tahun, nyeri, destruksi korteks, dan komponen jaringan lunak lebih mendukung adamantinoma.",
+  "Fibrous dysplasia pada tibia biasanya terletak sentral intrameduler, bukan di korteks anterior."
  ],
  "rules": [],
  "base_prior": -2,

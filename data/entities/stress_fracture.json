@@ -4,7 +4,7 @@
  "name_id": "Fraktur stres / insufisiensi",
  "who_group": "non_neoplastic_or_secondary",
  "behaviour": "non_neoplastic",
- "definition_id": "Fraktur akibat beban berulang pada tulang normal (fatigue) atau beban normal pada tulang lemah (insufficiency); pada radiograf tampak garis lusen kortikal tegak lurus dengan sklerosis dan periosteal solid yang dapat meniru tumor.",
+ "definition_id": "Fraktur akibat beban berulang pada tulang normal (fatigue fracture) atau akibat beban normal pada tulang yang lemah (insufficiency fracture); pada radiograf tampak sebagai garis lusen di korteks yang tegak lurus terhadap korteks, disertai sklerosis dan reaksi periosteal solid yang dapat menyerupai tumor.",
  "source_ids": [
   "S-01"
  ],
@@ -33,7 +33,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Insufisiensi pada osteoporosis"
+    "note_id": "Fraktur insufisiensi pada osteoporosis"
    },
    "10-19_unknown": {
     "weight": 2,
@@ -67,14 +67,14 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Fraktur insufisiensi sakrum pada lansia"
+    "note_id": "Fraktur insufisiensi sakrum pada usia lanjut"
    },
    "spine_posterior": {
     "weight": 1,
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Spondilolisis pars"
+    "note_id": "Spondilolisis (pars interartikularis)"
    },
    "flat_bone": {
     "weight": 1,
@@ -207,7 +207,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Garis fraktur kortikal"
+    "note_id": "Garis fraktur di korteks"
    },
    "destruction": {
     "weight": -5,
@@ -242,7 +242,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Periosteal solid/fusiform di sekitar garis fraktur"
+    "note_id": "Reaksi periosteal solid atau fusiform di sekitar garis fraktur"
    },
    "none": {
     "weight": 1,
@@ -273,7 +273,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -304,8 +304,8 @@
   }
  },
  "pitfalls_id": [
-  "Kalus agresif pada fase penyembuhan dapat meniru osteosarkoma; garis fraktur linier dan riwayat beban adalah kunci.",
-  "Pada pasien kanker, fraktur insufisiensi vs fraktur patologis memerlukan MRI."
+  "Kalus yang tampak agresif pada fase penyembuhan dapat menyerupai osteosarcoma; garis fraktur linier dan riwayat pembebanan berulang merupakan kunci diagnosis.",
+  "Pada pasien kanker, pembedaan fraktur insufisiensi dari fraktur patologis memerlukan MRI."
  ],
  "rules": [],
  "aliases": [],

@@ -9,7 +9,7 @@
  ],
  "who_group": "osteoclastic_giant_cell_rich",
  "behaviour": "benign",
- "definition_id": "Lesi fibrosa jinak berbasis korteks di metafisis tulang panjang anak dan remaja; berbatas sklerotik, mengalami osifikasi dan menghilang setelah pubertas. Disebut fibrous cortical defect bila <2 cm.",
+ "definition_id": "Lesi fibrosa jinak yang berpusat di korteks metafisis tulang panjang pada anak dan remaja; memiliki tepi sklerotik, mengalami osifikasi, dan menghilang setelah pubertas. Disebut fibrous cortical defect bila berukuran <2 cm.",
  "source_ids": [
   "S-01",
   "S-06",
@@ -30,7 +30,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Pada dewasa muda biasanya sudah sklerotik/menyembuh"
+    "note_id": "Pada dewasa muda biasanya sudah sklerotik atau dalam fase penyembuhan"
    },
    "40-59": {
     "weight": -2,
@@ -77,7 +77,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Femur distal dan tibia tersering"
+    "note_id": "Paling sering di femur distal dan tibia"
    },
    "flat_bone": {
     "weight": -5,
@@ -196,7 +196,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Fase penyembuhan: homogen sklerotik"
+    "note_id": "Fase penyembuhan: sklerotik homogen"
    }
   },
   "margin_lodwick": {
@@ -206,7 +206,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Tepi sklerotik bergelombang adalah ciri khas"
+    "note_id": "Tepi sklerotik bergelombang (scalloped) merupakan ciri khas"
    },
    "IB": {
     "weight": 1,
@@ -325,7 +325,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -360,8 +360,8 @@
   }
  },
  "pitfalls_id": [
-  "Lesi 'jangan disentuh' klasik — biopsi tidak diperlukan bila tipikal.",
-  "Fraktur patologis dapat terjadi pada lesi besar."
+  "Tergolong 'don't touch lesion' klasik: biopsi tidak diperlukan bila gambarannya tipikal.",
+  "Fraktur patologis dapat terjadi pada lesi berukuran besar."
  ],
  "rules": [],
  "base_prior": 0,

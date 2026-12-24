@@ -9,7 +9,7 @@
  ],
  "who_group": "chondrogenic",
  "behaviour": "malignant",
- "definition_id": "Tumor tulang rawan ganas intrameduler pada dewasa paruh baya; WHO 2020 menamai lesi derajat 1 apendikular sebagai atypical cartilaginous tumour dan yang aksial sebagai kondrosarkoma derajat 1.",
+ "definition_id": "Tumor tulang rawan ganas intrameduler pada dewasa paruh baya; WHO 2020 menamai lesi derajat 1 di skeletal apendikular sebagai atypical cartilaginous tumour dan lesi di skeletal aksial sebagai chondrosarcoma derajat 1.",
  "source_ids": [
   "S-01",
   "S-18",
@@ -76,7 +76,7 @@
      "S-01",
      "S-18"
     ],
-    "note_id": "Pelvis: lesi kondroid di sini jauh lebih sering ganas"
+    "note_id": "Pelvis: lesi kondroid di lokasi ini jauh lebih sering ganas"
    },
    "long_bone": {
     "weight": 2,
@@ -248,7 +248,7 @@
      "S-01",
      "S-18"
     ],
-    "note_id": "Scalloping dalam adalah tanda penting kondrosarkoma low-grade"
+    "note_id": "Endosteal scalloping yang dalam merupakan tanda penting chondrosarcoma derajat rendah"
    },
    "expansion_shell": {
     "weight": 1,
@@ -329,7 +329,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -387,8 +387,8 @@
   }
  },
  "pitfalls_id": [
-  "Kondrosarkoma low-grade dapat tampak geografik dengan korteks utuh (margin IB) — pengecualian penting dari aturan 'margin tegas = jinak'.",
-  "Dediferensiasi: komponen litik agresif bersebelahan dengan matriks kondroid."
+  "Chondrosarcoma derajat rendah dapat tampak geografik dengan korteks utuh (margin IB); hal ini merupakan pengecualian penting dari kaidah 'margin tegas berarti jinak'.",
+  "Dediferensiasi: komponen litik agresif yang berdampingan dengan matriks kondroid."
  ],
  "rules": [],
  "base_prior": 0,

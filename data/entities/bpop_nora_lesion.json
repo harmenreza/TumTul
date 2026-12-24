@@ -7,7 +7,7 @@
  ],
  "who_group": "other_mesenchymal",
  "behaviour": "benign",
- "definition_id": "Proliferasi osteokartilaginosa reaktif di permukaan tulang, klasik di tulang tubular tangan dan kaki pada dewasa muda; massa termineralisasi menempel pada korteks tanpa kontinuitas korteks–meduler dan dengan korteks induk yang utuh.",
+ "definition_id": "Proliferasi osteokartilaginosa reaktif di permukaan tulang, klasik pada tulang tubular tangan dan kaki dewasa muda; massa termineralisasi melekat pada korteks tanpa kontinuitas korteks dan medula dengan tulang induk, sedangkan korteks tulang induk tetap utuh.",
  "source_ids": [
   "S-01",
   "S-25"
@@ -152,7 +152,7 @@
      "S-01",
      "S-25"
     ],
-    "note_id": "Tidak ada kontinuitas korteks–meduler (beda dengan osteokondroma)"
+    "note_id": "Tidak terdapat kontinuitas korteks dan medula (berbeda dengan osteochondroma)"
    }
   },
   "density": {
@@ -185,7 +185,7 @@
      "S-01",
      "S-25"
     ],
-    "note_id": "Korteks induk utuh; tidak ada kontinuitas meduler (beda dengan osteokondroma)"
+    "note_id": "Korteks tulang induk utuh; tidak terdapat kontinuitas medula (berbeda dengan osteochondroma)"
    },
    "destruction": {
     "weight": -5,
@@ -295,8 +295,8 @@
   }
  },
  "pitfalls_id": [
-  "Parosteal osteosarkoma: lebih besar, di tulang panjang, dengan string sign.",
-  "Osteokondroma: kontinuitas korteks dan meduler dengan tulang induk."
+  "Parosteal osteosarcoma: lebih besar, terletak di tulang panjang, dengan string sign.",
+  "Osteochondroma: terdapat kontinuitas korteks dan medula dengan tulang induk."
  ],
  "rules": [],
  "base_prior": -2,

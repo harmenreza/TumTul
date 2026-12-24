@@ -4,7 +4,7 @@
  "name_id": "Penyakit Paget tulang",
  "who_group": "non_neoplastic_or_secondary",
  "behaviour": "non_neoplastic",
- "definition_id": "Gangguan remodeling tulang pada usia lanjut dengan fase litik, campuran, dan sklerotik; tulang membesar dengan korteks menebal dan trabekula kasar; pada tulang panjang dimulai subartikular dan maju sebagai front berbentuk api.",
+ "definition_id": "Gangguan remodeling tulang pada usia lanjut dengan fase litik, campuran, dan sklerotik; tulang membesar dengan korteks menebal dan trabekula kasar; pada tulang panjang, proses dimulai di subartikular dan meluas ke arah diafisis dengan batas depan berbentuk nyala api (flame-shaped).",
  "source_ids": [
   "S-01"
  ],
@@ -66,21 +66,21 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Vertebra 'picture frame'"
+    "note_id": "Picture-frame vertebra"
    },
    "long_bone": {
     "weight": 2,
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Femur dan tibia; bowing"
+    "note_id": "Femur dan tibia; disertai bowing"
    },
    "craniofacial": {
     "weight": 2,
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Osteoporosis circumscripta → cotton wool"
+    "note_id": "Osteoporosis circumscripta, kemudian gambaran cotton-wool"
    },
    "sacrum": {
     "weight": 1,
@@ -108,7 +108,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Front litik berbentuk api (flame-shaped) maju ke diafisis"
+    "note_id": "Lesi litik dengan batas depan berbentuk nyala api (flame-shaped) yang meluas ke arah diafisis"
    },
    "metadiaphysis": {
     "weight": 1,
@@ -175,7 +175,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Front litik tegas berbentuk baji/api pada fase litik"
+    "note_id": "Batas depan lesi litik tegas, berbentuk baji atau nyala api, pada fase litik"
    },
    "IA": {
     "weight": 0,
@@ -208,7 +208,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Korteks menebal dengan tulang membesar — fitur kunci"
+    "note_id": "Penebalan korteks disertai pembesaran tulang merupakan gambaran kunci"
    },
    "expansion_shell": {
     "weight": 1,
@@ -222,7 +222,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Destruksi baru atau massa: curigai sarkoma Paget"
+    "note_id": "Destruksi yang baru timbul atau massa: curigai transformasi sarkomatosa (Paget sarcoma)"
    }
   },
   "soft_tissue_mass": {
@@ -263,7 +263,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal tidak lazim untuk entitas ini"
+    "note_id": "Reaksi periosteal tidak lazim pada entitas ini"
    }
   },
   "matrix": {
@@ -296,7 +296,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Trabekula kasar dan menebal pada fase campuran/sklerotik"
+    "note_id": "Trabekula kasar dan menebal pada fase campuran atau sklerotik"
    }
   },
   "multiplicity": {
@@ -310,8 +310,8 @@
   }
  },
  "pitfalls_id": [
-  "Fase litik murni (osteoporosis circumscripta, front api) dapat meniru keganasan; pembesaran tulang dan penebalan korteks membedakannya.",
-  "Metastasis blastik dan limfoma adalah banding fase sklerotik."
+  "Fase litik murni (osteoporosis circumscripta, lesi litik flame-shaped) dapat menyerupai keganasan; pembesaran tulang dan penebalan korteks membedakannya.",
+  "Metastasis osteoblastik dan lymphoma merupakan diagnosis banding pada fase sklerotik."
  ],
  "rules": [],
  "aliases": [],

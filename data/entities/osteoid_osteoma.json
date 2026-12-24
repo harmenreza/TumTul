@@ -7,7 +7,7 @@
  ],
  "who_group": "osteogenic",
  "behaviour": "benign",
- "definition_id": "Tumor pembentuk tulang jinak berukuran kecil (<2 cm) dengan nidus lusen dikelilingi sklerosis reaktif; khas nyeri malam yang membaik dengan NSAID.",
+ "definition_id": "Tumor pembentuk tulang jinak berukuran kecil (<2 cm) dengan nidus lusen yang dikelilingi sklerosis reaktif; gejala khas berupa nyeri malam yang membaik dengan NSAID.",
  "source_ids": [
   "S-01",
   "S-06"
@@ -124,7 +124,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Lesi berbasis korteks dengan penebalan fusiform"
+    "note_id": "Lesi yang berpusat di korteks dengan penebalan korteks berbentuk fusiform"
    },
    "juxtacortical_surface": {
     "weight": 1,
@@ -240,7 +240,7 @@
      "S-01",
      "S-06"
     ],
-    "note_id": "Periosteal solid regular / penebalan korteks fokal"
+    "note_id": "Reaksi periosteal solid yang teratur atau penebalan korteks fokal"
    },
    "none": {
     "weight": 0,
@@ -275,7 +275,7 @@
     "source_ids": [
      "S-01"
     ],
-    "note_id": "Reaksi periosteal menandai proses aktif; pola tidak diketahui"
+    "note_id": "Reaksi periosteal menandakan proses aktif; polanya tidak dapat ditentukan"
    }
   },
   "matrix": {
@@ -342,8 +342,8 @@
   }
  },
  "pitfalls_id": [
-  "Sklerosis padat dapat menyembunyikan nidus pada radiograf; CT tipis menampilkan nidus.",
-  "Stress fracture dan abses Brodie dapat menyerupai."
+  "Sklerosis padat dapat menutupi nidus pada radiograf; CT scan irisan tipis dapat memperlihatkan nidus.",
+  "Stress fracture dan abses Brodie dapat memberi gambaran serupa."
  ],
  "rules": [],
  "base_prior": 0,
